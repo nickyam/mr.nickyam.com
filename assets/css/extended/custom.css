@@ -103,6 +103,204 @@
 }
 
 /* -------------------------------------------------------------------------
+   Homepage redesign (2026-11-29)
+   Problems it fixes:
+   1. The site name appeared twice on screen — once as the nav logo, once as the
+      page H1 — so the first thing a visitor read was "Mr.Yam, Mr.Yam".
+   2. The tagline sat as a bare paragraph jammed under that H1, visually colliding
+      with whatever the browser floats nearby.
+   3. Post cards were flat white rectangles on a light-gray page: the 1px
+      rgb(238,238,238) border was invisible, so the list read as one long wall.
+   The new hero is editorial (kicker → serif headline → sub → meta), and cards
+   get a real hairline, a slightly larger radius and a restrained hover lift.
+   Everything is driven by CSS variables so the dark theme follows automatically.
+   ------------------------------------------------------------------------- */
+:root {
+  --card-border: rgba(17, 24, 39, 0.09);
+  --card-border-hover: rgba(17, 24, 39, 0.22);
+  --card-shadow: 0 1px 2px rgba(17, 24, 39, 0.04), 0 10px 26px -14px rgba(17, 24, 39, 0.22);
+  --hero-accent: #b45309;
+}
+:root[data-theme="dark"] {
+  --card-border: rgba(255, 255, 255, 0.09);
+  --card-border-hover: rgba(255, 255, 255, 0.22);
+  --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 30px -16px rgba(0, 0, 0, 0.85);
+  --hero-accent: #e0a35c;
+}
+
+/* --- Hero ---------------------------------------------------------------- */
+.home-hero {
+  padding: 1.25rem 0 0.5rem;
+}
+.home-hero p {
+  margin: 0;
+}
+.hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--hero-accent);
+}
+.hero-kicker::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.6;
+}
+/* Serif headline, same stack as the article body — the homepage should feel
+   like the cover of the same publication, not a different product. */
+.hero-title {
+  margin: 0.9rem 0 0.85rem !important;
+  font-family: Charter, "Bitstream Charter", Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 5.4vw, 40px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--primary);
+  text-wrap: balance;
+}
+.hero-sub {
+  max-width: 31em;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--secondary);
+}
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.15rem 0;
+  margin-top: 1.15rem !important;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  opacity: 0.8;
+}
+/* Interpuncts between facts, so the line wraps on word boundaries instead of
+   leaving a stray "· 2006" alone on a second line on narrow phones. */
+.hero-meta span + span::before {
+  content: "·";
+  margin: 0 0.5em;
+  opacity: 0.6;
+}
+
+/* --- Section label ("Latest writing") ------------------------------------ */.home-section-label {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 2rem 0 1.1rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+.home-section-label::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--border);
+}
+
+/* List / taxonomy pages (Crypto, Tech, World, Tags): the theme leaves only
+   --content-gap (20px) under a 40px H1, which made the first card crowd it.
+   This is the non-homepage counterpart of the hero spacing above. */
+.main > .page-header {
+  margin-bottom: 28px;
+}
+
+/* --- Post cards ---------------------------------------------------------- */
+/* The theme gives .first-entry a 320px min-height and a 40px title, which read
+   as an oversized empty card once it lost its transparent background. Both
+   classes now share one card shell; the first card keeps only a modestly
+   larger title as the hierarchy cue. */
+.main .post-entry,
+.main .first-entry {
+  position: relative;
+  display: block;
+  min-height: 0;
+  margin: 0 0 14px;
+  padding: 22px 24px 20px;
+  background: var(--entry);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.main .post-entry:hover,
+.main .post-entry:focus-within,
+.main .first-entry:hover,
+.main .first-entry:focus-within {
+  transform: translateY(-2px);
+  border-color: var(--card-border-hover);
+  box-shadow: var(--card-shadow);
+}
+
+.main .entry-header h2,
+.main .first-entry .entry-header h2 {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.012em;
+  color: var(--primary);
+}
+.main .first-entry .entry-header h2 {
+  font-size: 26px;
+  line-height: 1.28;
+}
+.main .entry-content,
+.main .first-entry .entry-content {
+  margin: 9px 0 0;
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--secondary);
+}
+/* The excerpt clamp leaves a ragged last line on short summaries; a slight
+   text-wrap hint keeps the two lines visually even. */
+.main .entry-content p {
+  text-wrap: pretty;
+}
+.main .entry-footer,
+.main .first-entry .entry-footer {
+  margin-top: 15px;
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  color: var(--secondary);
+  opacity: 0.8;
+}
+
+@media screen and (max-width: 600px) {
+  .home-hero {
+    padding-top: 0.75rem;
+  }
+  .hero-sub {
+    font-size: 0.97rem;
+  }
+  /* "Writing since 2006" is the least useful of the three facts and the one
+     most likely to wrap badly — drop it rather than let it dangle. */
+  .hero-meta-since {
+    display: none;
+  }
+  .main .post-entry,
+  .main .first-entry {
+    padding: 18px 18px 16px;
+    border-radius: 10px;
+  }
+  .main .first-entry .entry-header h2 {
+    font-size: 22px;
+  }
+  .main .entry-header h2 {
+    font-size: 19px;
+  }
+}
+
+/* -------------------------------------------------------------------------
    Mobile nav (2026-11-25): PaperMod turns .menu into a horizontal scroller
    (overflow-x:auto + nowrap), but as a flex child it keeps its default
    min-width:auto, so with 8-9 menu items its min-content width pushed the

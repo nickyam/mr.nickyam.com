@@ -11,11 +11,22 @@
 {{- partial "index_profile.html" . }}
 {{- else }} {{/* if not profileMode */}}
 
-{{- if or .IsHome (and (not .IsHome) .Title) }}
+{{- if .IsHome }}
+{{- /* Homepage hero replaces the theme's page-header. The site name already
+       sits in the nav logo, so repeating it as the H1 just read as a duplicate;
+       the H1 now carries the topic keywords instead (better for the page that
+       ranks for the site as a whole). Style lives in assets/css/extended/custom.css. */}}
+<header class="home-hero">
+  <p class="hero-kicker">East Tells West</p>
+  <h1 class="hero-title">Notes on Bitcoin, crypto and the technology around them</h1>
+  <p class="hero-sub">Long-form commentary written from Hangzhou — mostly translated out of the Chinese-language crypto conversation, and occasionally argued with.</p>
+  <p class="hero-meta"><span>Nick Yam</span><span>Hangzhou, China</span><span class="hero-meta-since">Writing since 2006</span></p>
+</header>
+{{- else if .Title }}
 <header class="page-header">
-  {{- if not .IsHome }}{{- partial "breadcrumbs.html" . }}{{- end }}
+  {{- partial "breadcrumbs.html" . }}
   <h1>
-    {{- if .IsHome }}{{ site.Title }}{{- else }}{{ .Title }}{{- end }}
+    {{ .Title }}
     {{- if and (or (eq .Kind `term`) (eq .Kind `section`)) (.Param "ShowRssButtonInSectionTermList") }}
     {{- with .OutputFormats.Get "rss" }}
     <a href="{{ .RelPermalink }}" title="RSS" aria-label="RSS">
@@ -29,11 +40,7 @@
     {{- end }}
     {{- end }}
   </h1>
-  {{- if .IsHome }}
-  <div class="post-description">
-    Bitcoin, crypto, Web3 and technology commentary — written from an Eastern perspective for a global audience. East Tells West.
-  </div>
-  {{- else if .Description }}
+  {{- if .Description }}
   <div class="post-description">
     {{ .Description | markdownify }}
   </div>
@@ -60,6 +67,10 @@
 
 {{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}
 {{- partial "home_info.html" . }}
+{{- end }}
+
+{{- if and .IsHome (eq $paginator.PageNumber 1) }}
+<div class="home-section-label">Latest writing</div>
 {{- end }}
 
 {{- $term := .Data.Term }}
