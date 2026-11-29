@@ -9,35 +9,33 @@ tags:
 url: "/Tech/Device-shots"
 ---
 
-Device shots is an online tool for making screenshots with shells. You just need to drag the screenshots onto the web page. It supports multi brand mobile phones, tablets, computers, TVs, monitors, smart watches and other devices.
+Device Shots is an online tool for putting screenshots inside device frames. You drag the image onto the page and it drops into the shell. It covers phones, tablets, laptops, desktops, TVs, monitors and smart watches across most brands.
 
-Screenshots with shells can make them look more specific, but in fact, they are mainly more beautiful.
+A framed screenshot is more specific, though mostly it just looks better.
 <!--more-->
-It's easy to use with a lot of screenshots on the phone. The feature of device shots is that it supports many devices, including mobile phones, computers, tablets, smart watches, TVs and other devices.
+It is quick to use with a phone full of screenshots, and the selling point is breadth: phones, computers, tablets, watches, TVs.
 
-Including but not limited to the following equipments:
+Supported hardware includes, but is not limited to:
 
-- Apple iPhone series
-- Pixel series
-- Samsung series
-- IPad series
-- Surface series
-- MacBook series
-- IMac series
-- XPS series
-- Apple watch series
+- iPhone
+- Pixel
+- Samsung phones
+- iPad
+- Surface
+- MacBook
+- iMac
+- Dell XPS
+- Apple Watch
 - Sony SmartWatch 3
-- Apple Pro XDR display
-- Dell ultrasharp display
+- Apple Pro Display XDR
+- Dell UltraSharp
 - Samsung Frame
 - Sony W850C
-  
-It is easy to use the tool. 
 
-First select the device type, then select the specific device, and then drag the screenshot in.
+Using it takes three steps: pick the device type, pick the device, drag the screenshot in.
 
-Device shots are also built-in to accommodate many social platform sizes, such as Facebook, twitter, instagram, pinterest, dribble, snapchat, Google play, etc.
+There are also presets for the sizes social platforms want — Facebook, Twitter, Instagram, Pinterest, Dribbble, Snapchat, Google Play.
 
-Finally, adjust the background color and transparency.
+Then set the background color and transparency.
 
-The link is below: [https://deviceshots.com/?ref=nickyam](https://deviceshots.com/?ref=nickyam)
+The link: [https://deviceshots.com/?ref=nickyam](https://deviceshots.com/?ref=nickyam)

@@ -12,21 +12,21 @@ aliases:
   - "/Crypto/Reasons_for_BTC_Surpassing_$100,000_Before_the_2024_Halving.html"
 ---
 
-Yesterday, Blockstream's founder and renowned cryptographer Adam Back, in an interview with Bloomberg, mentioned that Bitcoin could potentially surpass \$100,000 before the halving event in the first half of 2024.[^1]
+Yesterday Adam Back — Blockstream's founder, and a cryptographer with a reputation — said in a Bloomberg interview that bitcoin could pass \$100,000 before the halving in the first half of 2024.[^1]
 
 ![](https://yun.nickyam.com/file/81322d4e61303610296bb.png)
 
-Surpassing the previous high before the halving event is an unprecedented occurrence in the Bitcoin's development history of the past decade.
+Clearing the old high before a halving has not happened once in the ten years bitcoin has existed.
 
 <!--more-->
 
-However, this cycle is not typical. This is because the previous high was relatively "low." The difference of more than twice from the current value of around \$30,000 to the previous high of \$69,000 is remarkable. The introduction of a spot ETF could generate enough demand impact.
+Then again, this cycle is not typical, because the old high was low. From around \$30,000 today to \$69,000 is a gap of more than double, and a spot ETF could supply that much demand.
 
-In a post on August 5th, Adam Back quoted an article from Cointelegraph, stating that "After the April 2024 halving, the price of Bitcoin needs to exceed \$98,000 to prevent miners from operating at a loss" [^2], and he made a calculation: If the network's hash rate continues to grow at the rate of 6.3% per month as it did in the first half of 2023, it would reach 633 EH/s by April 2024. Currently, the fee income is about 0.16 BTC per block, in addition to the block reward of 3.285 BTC. This implies that a mining facility with a power consumption of 30 J/TH and an electricity cost of 6 cents per kWh would require a Bitcoin price of \$58,000 to achieve breakeven.[^3]
+On 5 August Back quoted a Cointelegraph piece — "After the April 2024 halving, the price of Bitcoin needs to exceed \$98,000 to prevent miners from operating at a loss"[^2] — and did the arithmetic himself. If hash rate keeps growing at 6.3% a month, as it did through the first half of 2023, it reaches 633 EH/s by April 2024. Fee income runs about 0.16 BTC a block, and once the halving lands the subsidy is 3.125 BTC, so 3.285 BTC in all. A facility running at 30 J/TH with power at 6 cents a kWh would then need \$58,000 to break even.[^3]
 
-\$58,000 is the cost price. With a premium, exceeding the previous high of \$69,000 and even surpassing \$100,000 is not out of the realm of possibility. When compared to the current production cost of approximately \$7,200 to \$18,900[^4], the market price is currently almost \$30,000.
+\$58,000 is the cost price. Add a premium, and clearing the old high of \$69,000 — or even \$100,000 — is not out of the question. Set that against current production costs of roughly \$7,200 to \$18,900[^4] and a market price near \$30,000.
 
-Why is the market willing to pay such a high premium for miners? Just as Satoshi Nakamoto mentioned on a forum on February 21st, 2010, "This indicates that people estimate the present value to be higher than the current production cost." The present value represents the discounted future expectations, and the higher the expectations for the future, the higher the discount.
+Why will the market pay miners so much more than it costs them to produce? Satoshi, on a forum on 21 February 2010: "This indicates that people estimate the present value to be higher than the current production cost." Present value is the future discounted back. The higher the expectation, the wider the gap.
 
 [^1]: https://twitter.com/adam3us/status/1691799693943021978
 [^2]: https://cointelegraph.com/news/bitcoin-miners-btc-price-98k-halving
