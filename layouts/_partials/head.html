@@ -5,6 +5,11 @@
   .Summary, producing descriptions up to 760 chars (and multi-line TL;DR
   blocks with literal newlines) that Google truncates anyway.
   If PaperMod is upgraded, re-copy the theme file and re-apply that one change.
+
+  2026-11-30: `trim " "` was replaced by `strings.TrimSpace`. Under Hugo v0.166
+  the bare `trim` resolves to TrimSpace, which takes no argument, so `trim " "`
+  consumed the pipeline value as its input and returned an empty string —
+  every post then rendered <meta name="description" content="">.
 */ -}}
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -27,7 +32,7 @@
     {{- range $i, $e := .Params.tags }}{{ if $i }}, {{ end }}{{ $e }}{{ end }} {{- end -}}">
 {{- end }}
 <meta name="description" content="{{- with .Description }}{{ . }}{{- else }}{{- if or .IsPage .IsSection}}
-    {{- .Summary | default (printf "%s - %s" .Title  site.Title) | plainify | htmlUnescape | replaceRE `\s+` " " | trim " " | truncate 155 }}{{- else }}
+    {{- .Summary | default (printf "%s - %s" .Title  site.Title) | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 155 }}{{- else }}
     {{- with site.Params.description }}{{ . }}{{- end }}{{- end }}{{- end -}}">
 <meta name="author" content="{{ (partial "author.html" . ) }}">
 <link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else -}} {{ .Permalink }} {{- end }}">
