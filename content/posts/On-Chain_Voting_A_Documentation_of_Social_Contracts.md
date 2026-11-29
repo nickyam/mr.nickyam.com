@@ -12,30 +12,30 @@ url: "/Crypto/On-Chain_Voting_A_Documentation_of_Social_Contracts"
 
 ![](https://yun.nickyam.com/file/5f50b3ff760d1243ef0c0.jpg)
 
-The discussion in this article is not about using blockchain as a voting technology to fulfill certain voting requirements in the external world, such as conducting elections for a state governor in the United States on the blockchain or creating prediction markets where people can vote on whether the US will default on its debt or reach an agreement at the last moment to avoid default. These examples merely utilize blockchain to facilitate voting on external matters. The focus of this article is on the issue of decentralized organizations conducting on-chain voting themselves, which may involve a blockchain-based DAO voting on governance proposals or even governing the blockchain itself.
+The subject here is not the blockchain as a voting machine for the outside world — a state governorship decided on a chain, or a prediction market on whether the US defaults on its debt or reaches a deal at the last minute to avoid it. Those put a vote about something else into a ledger. The subject is a decentralised organisation voting on its own affairs: a DAO deciding a governance proposal, or a chain governing itself.
 
 <!--more-->
 
-The key distinction here is reflexivity.
+What separates the two cases is reflexivity.
 
-In the latter scenario, voting as a means of collective governance has a feedback effect on itself.
+In the second, voting on collective governance feeds back into the thing being governed.
 
-Initially, in the Bitcoin whitepaper, Satoshi Nakamoto discussed the concept of [Proof of Work](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition), stating that the essence of Proof of Work is "one CPU, one vote." Here, "CPU" should be understood as a unit of computational power, meaning that the more computational power one possesses, the greater their voting power.
+The Bitcoin whitepaper has Satoshi on [Proof of Work](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition) as "one CPU, one vote", where CPU means a unit of computational power, so more power means more votes.
 
-This represents a form of implicit voting or an automated process. The purpose of voting is to make decisions regarding the system itself, particularly on matters crucial to the system's consensus, which is fundamental for its survival and avoidance of collapse. It is a form of reflexive voting or, in other words, autonomous voting.
+That is implicit voting, and it is automatic. What it decides is the system itself, above all the consensus the system needs in order to survive, and it is therefore reflexive — the system voting on its own continuation.
 
-This brings up the issue of "governance attacks." In the case of Bitcoin's longest chain decision, if malicious computational power exceeds a certain proportion, meaning they have a significant voting power, there is a chance of reversing the majority consensus.
+Which raises the governance attack. In Bitcoin, the longest chain decides. Malicious hash power past a certain share is a large block of votes, and a large block of votes can reverse the majority.
 
-The difference here lies in the concept of a "governance attack." In the context of Bitcoin's longest chain decision, if malicious computational power controls just over 10% of the total computational power (voting power), there is a close to 0.1% chance of reversing consensus within six confirmed blocks. With the commonly accepted requirement of three confirmed blocks, there is a 5% chance of reversal. If malicious power controls over 30% of the voting power, even with six confirmed blocks, there is a significant 17.7% chance of reversal. Reversing the proof-of-work longest chain can be seen as a successful governance attack, enabling the occurrence of "double spending."
+The numbers are specific. With just over 10% of total hash power, the chance of reversing consensus inside six confirmations is close to 0.1%. At the three confirmations people usually wait for, it is 5%. Above 30%, six confirmations still leave a 17.7% chance of reversal. Reversing the proof-of-work longest chain is a successful governance attack, and what it buys is double spending.
 
-Therefore, successful on-chain voting requires a majority consensus. However, more importantly, it is essential to prevent interest groups capable of coordinating off-chain actions from controlling enough computational power to overturn the majority consensus.
+So a vote on-chain only works with majority consensus. What matters more is that no coordinated off-chain interest group can assemble enough hash power to overturn that majority.
 
-Is off-chain coordination always considered a governance attack? If a severe bug were to occur in Bitcoin, necessitating the coordination and unified upgrade of all miners to resolve it, would this coordinated action constitute an attack on Bitcoin? Technically speaking, it does. Any form of coordination can be technically defined as a governance attack because it violates the rule of the longest chain. However, if this "attack" reflects a strong off-chain consensus within the entire community or society, it becomes moral and permissible.
+Is off-chain coordination always an attack? Suppose a serious bug turns up in Bitcoin and every miner has to upgrade together to fix it. Is that coordination an attack on Bitcoin? Technically, yes. Any coordination breaks the longest-chain rule, and by that rule anything breaking it is a governance attack. But if the attack expresses a strong off-chain consensus across the whole community, it is moral, and therefore permitted.
 
-This aligns with a famous quote in the field of law: "Law serves as the basis for condemnation, while ethics serves as the basis for exoneration." If an act that violates the law is allowed by the prevailing moral standards of society, it cannot be considered a crime.
+A line from law fits: law is the basis for condemnation, ethics is the basis for exoneration. An act that breaks the law, if the prevailing morality of the society allows it, is not a crime.
 
-When discussing the issue of shared governance in future organizations, we can draw insightful reflections from the exploration of Bitcoin.
+Anyone thinking about how future organisations will be governed should read the exploration of Bitcoin closely. The lessons are there.
 
-While voting in an organization does not necessarily need to be conducted on-chain, voting in a decentralized organization like a DAO does require utilizing a blockchain. This is because individuals' identities, assets, and particularly the organization's capital exist on the blockchain. Through on-chain governance, the aforementioned entities can be automatically executed. Therefore, the governance voting of a DAO exhibits reflexivity. For example, if a DAO votes to divide and distribute its own capital, akin to what the character Pigsy often says in "Journey to the West" about everyone taking their share and going their separate ways, then the DAO would effectively destroy itself.
+Voting inside an organisation need not happen on-chain. Voting inside a DAO does, because identities, assets and above all the organisation's capital live on the chain. On-chain governance lets those things execute themselves, which is why DAO voting is reflexive. A DAO that votes to divide its own treasury and go separate ways, the way Pigsy in *Journey to the West* keeps proposing, has voted itself out of existence.
 
-Thus, [on-chain data](/Crypto/Bitcoin-Unrealized-Profit-Pullback-Warning) is simply a "physicalization" of real-life existence and human nature in the off-chain world. The essence of on-chain voting is not merely about programs, logic, and rules, but rather the on-chain mapping and evidence of a social contract formed by a living community of individuals.
+Which makes [on-chain data](/Crypto/Bitcoin-Unrealized-Profit-Pullback-Warning) a physicalisation of off-chain life and human nature. On-chain voting is not finally about programs, logic and rules. It is the record, on the chain, of a social contract among people who are still alive to argue about it.
