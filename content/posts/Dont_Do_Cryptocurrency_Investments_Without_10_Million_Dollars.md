@@ -12,44 +12,44 @@ aliases:
   - "/Crypto/Don't_Do_Cryptocurrency_Investments_Without_10_Million_Dollars.html"
 ---
 
-Overnight, Bitcoin slightly dipped below $30,000 but quickly rebounded, currently sliding along the $30,000 mark.
+Bitcoin dipped below $30,000 overnight, bounced, and is now sliding along the $30,000 mark.
 
-A discussion about the entry barrier for cryptocurrency investment has sparked a debate in the overseas crypto community. It began when a newcomer asked a prominent figure how someone with just a few thousand dollars could start investing in crypto. Should they invest in Bitcoin, Ethereum, meme coins, or altcoins that outperform Bitcoin? Is it reliable?
+A debate about the entry barrier to crypto investing has been running in the overseas community. It started when a newcomer asked a well-known figure how someone with a few thousand dollars gets started. Bitcoin, Ethereum, meme coins, or the altcoins that beat bitcoin? Which one is reliable?
 
 <!--more-->
 
-The prominent figure responded succinctly: "Go find a job."
+The answer was short: "Go find a job."
 
-Why? As mentioned in the previous "[Earnings ability is the best alpha](https://mr.nickyam.com/Crypto/Earning_Ability_is_the_Best_Alpha/)" article.
+Why, is covered in the earlier piece on [earning ability being the best alpha](/Crypto/Earning_Ability_is_the_Best_Alpha/).
 
-The conversation seemed to be on track until another KOL, a former partner at a crypto fund, made a statement that stirred the waters.
+That seemed to settle it, until another KOL — a former partner at a crypto fund — stirred the water.
 
-He stated that you might need over $10 million USD to quit your job and independently start investing. Perhaps you could survive with less money, but your safety margin would decrease. It's better to work while investing.
+He said you probably need more than $10 million to quit your job and invest on your own. You can survive on less, but your margin of safety shrinks. Better to invest while you work.
 
-The $10 million USD entry barrier indeed caused a sensation. Especially considering that a few years ago, there was a statistic claiming over 600 million Chinese people earned less than 1,000 RMB per month.
+Ten million dollars as an entry ticket did cause a stir, especially against a statistic from a few years back claiming that over 600 million Chinese earn less than 1,000 RMB a month.
 
-For someone like me, who can't even spare 1,000 RMB per month, talking about a $10 million USD entry seems out of reach.
+For someone like me, who cannot spare 1,000 RMB a month, a $10 million entry is not a door.
 
-However, the individual clarified that this is the standard for full-time independent investment. For most newcomers, it's best to focus on earning money through work.
+He clarified: that is the number for investing full-time and independently. For most newcomers the right move is to earn money by working.
 
-Turning 1,000 RMB into 2,000 RMB might require a 100% investment return, which is difficult for many newcomers to achieve.
+Turning 1,000 RMB into 2,000 RMB through investment means a 100% return, which most newcomers will not get.
 
-But increasing your off-work earnings is relatively easier. It's like raising your monthly income from 1,000 RMB to 2,000 RMB, which is not as challenging.
+Raising your income outside the market is easier. Going from 1,000 RMB a month to 2,000 is work, not a miracle.
 
-Thus, when your capital is limited, it's not worth quitting your job to invest full-time in cryptocurrencies. Small capital means higher risk, and high leverage can lead to liquidation. Profits might not be significant, and it would consume a significant amount of energy, resulting in more losses than gains.
+So with limited capital it is not worth quitting to trade crypto full-time. Little capital means more risk, leverage means liquidation, the profit is small and the effort is enormous. More lost than gained.
 
-The best strategy at this point is as follows: focus on improving your earning ability and skills outside of the crypto market.
+The better strategy is to put the effort into your earning ability and your skills, outside the market.
 
-Many investors in the crypto community quit their jobs early to trade full-time. However, this might not be the best approach.
+Plenty of people in this community quit early to trade full-time. It is usually a mistake.
 
-But does one truly need over $10 million USD as an independent investor?
+But do you really need $10 million to invest on your own?
 
-The key lies in financial independence. According to the FIRE (Financial Independence, Retire Early) theory, as long as your assets exceed 4% of your living expenses, you can consider yourself financially independent and retire early.
+The question is financial independence. Under the FIRE idea — financial independence, retire early — once your assets reach 25 times your annual spending, a 4% withdrawal rate, you can call yourself financially independent and stop working for money.
 
-For example, if your total annual expenses are $200,000, you would need assets of $5 million to achieve FIRE.
+If your expenses run $200,000 a year, $5 million does it.
 
-Even if you're fully committed to crypto investment, it doesn't mean you should engage in it non-stop. Often, the more you trade, the fewer profits you make, and you might accidentally fall into the harvesting range designed by predators.
+And even if you are fully committed to crypto, that does not mean trading constantly. The more you trade the less you tend to make, and the easier it is to wander into the harvesting zone the predators have laid out.
 
-If you treat crypto investment as a professional endeavor, it may require a high entry barrier. However, if you view it as a wealth management tool, don't dismiss it just because your initial capital is small. Wealth management often requires an early start and consistent efforts to accumulate results over time.
+Treat crypto investing as a profession and the barrier is high. Treat it as a way to manage wealth and a small starting stake is no reason to stay out. Wealth management rewards an early start and steady accumulation.
 
-We believe that the power of crypto lies in making finance more inclusive. Bitcoin's vision is not about the mutual exploitation among a few wealthy individuals. The true strength comes from widespread adoption, allowing even the poor to participate and benefit from it, which is the true source of currency's new power.
+Crypto's power is that it makes finance more inclusive. Bitcoin's vision is not a few rich people exploiting each other. The strength is in wide adoption, the poor included and better off for it. That is where the new power of money actually comes from.

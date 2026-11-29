@@ -13,42 +13,42 @@ url: "/Crypto/Buffett_Outperforms_Bitcoin"
 
 <!-- more -->
 
-The stock guru Warren Buffett has always been known for his staunch anti-cryptocurrency stance.
+Warren Buffett has never made a secret of where he stands on crypto.
 
-In 2019, the Oracle of Omaha said on a television interview, "All cryptocurrencies will eventually come to a bad ending."
+In 2019, on television, the Oracle of Omaha said: "All cryptocurrencies will eventually come to a bad ending."
 
-In 2021, Warren Buffett's partner, Charlie Munger, publicly criticized Bitcoin during a shareholders' meeting, calling it "disgusting and contrary to the interests of civilization." Warren Buffett himself has also publicly referred to Bitcoin as "rat poison" in the past.
+In 2021 his partner Charlie Munger attacked bitcoin at the shareholders' meeting, calling it "disgusting and contrary to the interests of civilization." Buffett himself had already called it rat poison.
 
-In 2022, Warren Buffett criticized Bitcoin at a shareholder meeting, stating that it is not a productive asset and suggesting that "all the Bitcoin in the world is only worth $25."
+In 2022, at another shareholder meeting, he said bitcoin is not a productive asset, and that "all the Bitcoin in the world is only worth $25."
 
-So, how did Warren Buffett's Berkshire Hathaway and Bitcoin perform relative to each other during the bull and bear market cycle of 2021-2022?
+So how did Berkshire Hathaway and bitcoin do against each other across the bull and bear cycle of 2021-2022?
 
-Starting from January 3, 2021, and ending on October 27, 2023, which is approximately 2 years and 10 months, the market capitalization of Berkshire Hathaway has temporarily surpassed the total market capitalization of Bitcoin.
+From 3 January 2021 to 27 October 2023 — two years and ten months — Berkshire's market capitalisation has, for the moment, passed bitcoin's total market value.
 
 ![](https://yun.nickyam.com/file/2a62c69931971fc24b649.png)
 
-If we only consider the total market capitalization in terms of US dollars, we are still using the US dollar as the measuring tool for wealth. Let's change our perspective and use Bitcoin as a more openly transparent and reliable measuring tool.
+If the yardstick is the dollar, we are still measuring wealth in dollars. Change the yardstick. Use bitcoin, which is more transparent and harder to inflate.
 
-Since the total market capitalization of Berkshire Hathaway is higher than that of Bitcoin, and practically speaking, it's not possible to sell all of Berkshire's stocks and buy Bitcoin entirely. If such an operation were attempted, Berkshire's stock price would experience a significant discount during the selling process, while Bitcoin's price would skyrocket.
+Berkshire is now worth more than bitcoin, and in practice you cannot sell all of Berkshire and buy bitcoin: the stock would be discounted on the way out and bitcoin would run on the way in.
 
-Let's assume that Warren Buffett takes 1% of Berkshire's market capitalization and uses it to acquire Bitcoin. This way, we can assume that the operation will not affect the market prices of both assets.
+So assume Buffett takes 1% of Berkshire's market value and buys bitcoin, at a size that leaves both prices where they are.
 
-So, in the current month of October 2023, 1% of Berkshire's $733 billion total market capitalization is $7.33 billion, divided by the current price of Bitcoin, which is approximately $34,000, is roughly equivalent to 215,000 BTC.
+In October 2023, 1% of Berkshire's $733 billion is $7.33 billion. At roughly $34,000 a bitcoin, that is about 215,000 BTC.
 
-This is equivalent to 1.1% of the total Bitcoin supply mined so far, which is 19.52 million BTC.
+Which is 1.1% of all the bitcoin mined so far — 19.52 million.
 
-In other words, if Warren Buffett were to allocate 1% of his managed asset portfolio to Bitcoin at this point, he would own 1.1% of the total wealth measured in Bitcoin.
+In other words, if Buffett put 1% of what he manages into bitcoin today, he would own 1.1% of all wealth measured in bitcoin.
 
-What about going back to January 2021? At that time, Berkshire Hathaway had a total market capitalization of $543 billion, and the price of Bitcoin was $32,000.
+Now go back to January 2021. Berkshire was worth $543 billion and bitcoin was $32,000.
 
 ![](https://yun.nickyam.com/file/5449065b9d2280d80b5c6.png)
 
-So, going back to January 2021, with 1% of $543 billion, which is $5.43 billion, divided by the price of Bitcoin at that time, $32,000, is roughly equivalent to 170,000 BTC. Now, let's calculate the percentage of the total Bitcoin supply that this represents at that time.
+One percent of $543 billion is $5.43 billion, which at $32,000 buys about 170,000 BTC. What share of the supply did that represent at the time?
 
-We can use the formula 6.25 * 6 * 24 * (365 * 2 + 30 * 10) to calculate the incremental Bitcoin mined during the 2 years and 10 months, which is approximately 927,000 BTC. Using this information, we can deduce that the total mined Bitcoin supply in January 2021 was roughly 1,859.8 million BTC, which means the percentage of Bitcoin that Warren Buffett's 1% represents at that time is about 0.9%.
+The coins mined over those two years and ten months come from 6.25 × 6 × 24 × (365 × 2 + 30 × 10), which is about 927,000 BTC. Take that off today's total and the supply in January 2021 was roughly 18.598 million BTC, which puts Buffett's 1% at about 0.9%.
 
-In other words, not only did Warren Buffett increase the absolute quantity of Bitcoin he can exchange, but he also increased his percentage from 0.9% of the total Bitcoin supply to 1.1%. His wealth accumulation rate is faster than the rate at which new Bitcoins are being created. In other words, Bitcoin is concentrating in Warren Buffett's hands at a faster rate, and when measured using Bitcoin as a fair benchmark, the result is that wealth inequality is increasing.
+So not only does he command more bitcoin in absolute terms, his share of the supply went from 0.9% to 1.1%. His wealth has been compounding faster than new coins are created. Measured against a fair benchmark — bitcoin — the concentration is increasing.
 
-If you want to bring Warren Buffett's percentage back to the 0.9% level at the beginning of 2021, assuming other parameters remain the same, the price of Bitcoin would need to be approximately $42,000.
+To push his share back to 0.9%, holding everything else constant, bitcoin would need to be around $42,000.
 
-In this current strong US dollar cycle that is redistributing global wealth, Warren Buffett, who understands the rules of wealth transfer and applies them effectively, is undoubtedly a big winner in the "set and win" game.
+In a strong-dollar cycle that redistributes wealth around the world, Buffett, who understands how value transfers and acts on it, is plainly one of the big winners — a man who takes a seat and lets the rules do the work.

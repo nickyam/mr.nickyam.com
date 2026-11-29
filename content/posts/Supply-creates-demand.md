@@ -10,32 +10,32 @@ tags:
 url: "/Crypto/Supply-creates-demand"
 ---
 
-Overnight, Bitcoin continues to fluctuate above $29,000. The volatility index (30-day implied volatility of option prices) has further decreased, indicating exhaustion from both the bullish and bearish sides.
+Bitcoin is still moving above $29,000 overnight. The volatility index — 30-day implied volatility on options — has fallen further, which says both sides are exhausted.
 
-According to reports, Bitcoin mining equipment manufacturers are shifting their focus from the saturated U.S. market to the mining market in Russia. Luxor Technologies, a mining infrastructure service provider, stated that more machines are flowing into Russia than any other place in the world.
+Reports say mining hardware makers are moving their attention from a saturated US market to Russia. Luxor Technologies, which sells mining infrastructure, says more machines are flowing into Russia than anywhere else.
 
 <!--more-->
 
-Since the setbacks in mid-2021, the total network hash rate of Bitcoin has experienced rapid growth.
+Since the disruption in mid-2021, total network hash rate has grown fast.
 
-This market seems to have a hint of supply economics: when the mining industry becomes an interest group, it promotes the sale of mining machines and mining businesses worldwide, continuously expanding the scale of mining and approaching the maximum mining capacity, which in turn drives the mining cost closer to the leading Bitcoin price.
+There is a hint of supply-side economics here. Once mining becomes an interest group, it pushes machines and mining businesses out into the world, the scale of mining keeps expanding toward the maximum the network will bear, and mining cost gets dragged up toward the leading price of bitcoin.
 
-If the purpose of production is to make money (capitalist production), then mining Bitcoin with mining machines is just one industry competing with many other categories of production. One boss, who may not even know about Bitcoin mining, might be mining coal. Another boss, though aware of Bitcoin mining, may struggle to buy enough mining machines and end up opening a restaurant. Selling mining machines to them at this time is empowering them with the ability to make money through another attractive means - Bitcoin mining.
+If the point of production is to make money — capitalist production — then mining bitcoin is one industry competing with every other kind. One boss, who may never have heard of bitcoin mining, is mining coal. Another has heard of it but cannot get enough machines, so he opens a restaurant. Selling either of them a miner hands them a second way to make money, and an attractive one.
 
-As long as there is enough profit, businesses can achieve things beyond imagination. This is not the magic of business, but the result of mobilizing human subjectivity.
+Given enough profit, businesses will do things that look impossible. That is not the magic of business; it is human subjectivity being mobilised.
 
-Just as the story of selling a comb to a monk goes, with clever thinking, an excellent salesperson can sell anything to anyone.
+It is the comb sold to the monk. A good salesman, thinking clearly, can sell anything to anyone.
 
-Henry Ford once made a good analogy by saying that before people saw cars, everyone wanted a faster horse.
+Henry Ford put it well: before people saw a car, they all wanted a faster horse.
 
-Before having the ability to mine Bitcoin, every boss wanted to mine coal or open a restaurant.
+Before they could mine bitcoin, every boss wanted a coal mine or a restaurant.
 
-However, the way Satoshi Nakamoto designed Bitcoin mining made it different from the production of other industries. The mining cost of Bitcoin automatically adjusts with changes in hash power, ensuring that all participants in production receive a fixed total output in a unit of time, regardless of their input costs.
+What Satoshi designed, though, makes bitcoin mining unlike production anywhere else. Mining cost adjusts automatically to hash power, so everyone in the business receives a fixed total output per unit of time, whatever they spent to get it.
 
-In theory, they should conspire together and collectively reduce hash power to lower mining costs. However, the prisoner's dilemma game forces them to compete with each other, constantly increasing costs, improving mining technology, and seeking low-cost electricity to gain a competitive advantage over others.
+In theory they should conspire to cut hash power together and lower everyone's cost. The prisoner's dilemma makes them compete instead — raising costs, improving machines, hunting cheap electricity for an edge.
 
-Because mining machines, as hardware, wear out and need reproduction, and mining Bitcoin requires continuous consumption of massive electricity (OPEX), any existing leader cannot maintain a stable advantage and is always susceptible to being replaced by other strong competitors. This makes Bitcoin different from [PoS](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition) mining projects, where token lock-up creates only fixed costs (CAPEX) and operating costs (OPEX) are low, allowing existing leaders to have an almost unbreakable advantage, forming a trust-like oligopoly or a cartel-like interest alliance.
+And because machines are hardware that wears out and has to be replaced, and because mining burns enormous amounts of electricity as an operating cost, no incumbent can hold a stable advantage. Anyone can be displaced by a stronger competitor. This is where bitcoin differs from [PoS](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition) projects, where locked tokens turn costs into capital expenditure, CAPEX, while operating costs, OPEX, stay low, so incumbents become almost impossible to dislodge and the result is a trust-like oligopoly or a cartel.
 
-This characteristic makes it impossible for Bitcoin production to experience the common practice of dumping in capitalist production, as we have seen in the textile industry or other industries, where excessive production floods the market with cheap goods, improving people's lives. Because the production of Bitcoin is always constant, dumping mining machines cannot lead to excessive production of Bitcoin and subsequently dumping Bitcoin.
+Which means bitcoin production cannot do what capitalist production usually does: overproduce and dump. Textiles did it, and so did plenty of others — cheap goods flooding the market and raising the standard of living. Bitcoin's output is constant. Dumping mining machines cannot overproduce bitcoin, so it cannot dump bitcoin.
 
-It can be seen that Bitcoin itself has inherent characteristics of anti-monopoly and anti-dumping, which naturally allows it to counteract the weaknesses of capitalist production and prevent Bitcoin prices from collapsing as a result (like pouring milk into the Mississippi River).
+Bitcoin therefore carries its own anti-monopoly and anti-dumping properties. They cancel the usual weaknesses of capitalist production and keep the price from collapsing the way milk goes into the Mississippi.
