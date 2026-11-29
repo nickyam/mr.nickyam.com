@@ -10,41 +10,40 @@ tags:
 url: "/Tech/Apple-Unveils-the-Most-Powerful-Device-for-Metaverse-as-Web3-Experts-Transition-to-AI"
 ---
 
-The first few months of 2023 marked a turning point for the metaverse. Just as web3 experts were transitioning to AI, Apple unveiled its groundbreaking device, the Vision Pro, for the metaverse. While renowned figures like Bill Gates had previously advocated for Microsoft to go all-in on the metaverse but then shifted their focus to AI, Mark Zuckerberg, who renamed his company Meta to align with the metaverse, admitted strategic missteps and announced layoffs for a transition. Influential voices and experts who were once avid supporters of Web3 and the metaverse quickly rebranded themselves as AI enthusiasts, proclaiming AI as the future to attract followers.
+The first half of 2023 was a turning point for the metaverse, though not the one its promoters had in mind. Just as the web3 crowd was packing up, Apple announced the Vision Pro. Bill Gates had spent years telling Microsoft to go all in on the metaverse, then quietly moved to AI. Mark Zuckerberg, who renamed his company after the concept, admitted the strategy had been a mistake and cut staff to fund the pivot. The voices loudest about Web3 and the metaverse rebranded as AI people within weeks, declared AI the future, and waited for the followers to arrive.
 <!--more-->
-These well-known figures, who seemed to chase every trend, became indicators of the industry's direction and often ended up heading in the opposite direction. As they were abandoning web3 and the metaverse, Apple made a significant move during its product launch event. After learning about some firsthand experiences with the Vision Pro, it became evident that this was no ordinary announcement—it was a game-changer.
+The people who chase every trend make reliable reverse indicators. Whichever way they run, the industry tends to go the other way — and they were walking away from web3 and the metaverse at the moment Apple made its move. Read the first-hand accounts from people who have tried the Vision Pro and the conclusion is hard to avoid: this was not a product launch, it was a reset.
+
 ![](https://yun.nickyam.com/file/be522ad168b06f0ef2ab5.jpg)
 
-If it took major tech companies, including Google, several months to develop somewhat satisfactory products to compete with ChatGPT, an AI capable of engaging conversations, Apple's Vision Pro would likely leave internet giants and smartphone manufacturers trailing for at least a year or two.
+Google and the rest needed months to ship something passable against ChatGPT. On this, Apple has probably put the internet giants and the phone makers a year or two behind.
 
-Without exaggeration, Apple's Vision Pro has redefined the metaverse.
+It is not an exaggeration to say the Vision Pro redefines what the metaverse means.
 
-While other companies blindly rushed into VR, and Zuckerberg's VR devices demonstrated graphics reminiscent of 20-year-old animations, the enthusiasm surrounding the metaverse concept that peaked in 2021 was extinguished by these underwhelming products from manufacturers.
+Everyone else rushed into VR headlong, and the graphics on Zuckerberg's headsets looked like animation from twenty years ago. The enthusiasm that peaked in 2021 died on contact with those products.
 
-Apple, known for its understated approach, took seven years to craft a revolutionary device that not only surpassed but also surpassed all expectations for the metaverse, similar to how the iPhone redefined smartphones under Steve Jobs' leadership.
+Apple, which says little and ships late, spent seven years on it. The result does to the metaverse what the iPhone did to the phone under Steve Jobs: it resets the category and the expectations that come with it.
 
-Firstly, Apple embraced a unique strategic approach by prioritizing AR as the primary technology. When AR transitions into a closed, virtual environment, it becomes VR, but when it overlays the real world, it achieves augmented reality (AR) fusion.
+The strategic choice that matters is that Apple built the device around AR first. Close AR off into a sealed environment and you have VR. Lay it over the real world and you get the two fused.
 
-Imagine wearing the Vision Pro and immersing yourself in a cinematic experience. In reality, you are sitting on your couch at home, but in the virtual world, you are surrounded by picturesque landscapes. Mountains in the distance, water nearby. As you turn your head, you can see the virtual scenery around you. In front of you is a virtual screen displaying a movie menu (featuring eye-tracking technology!). When you find a movie you like, a slight pinch of your thumb and index finger initiates playback.
+Put the headset on and you are in a cinema. In the room you are on your own couch; in the headset you are somewhere with mountains behind you and water in front. Turn your head and the landscape turns with you. A virtual screen hangs in front of you showing a film menu, driven by eye tracking. Find something you like, pinch thumb and index finger, and it plays.
 
-These experiences only scratch the surface of VR. As you sit there, a virtual butterfly flies towards you. You extend your hand (in the real world), bringing it up to your face, and extend your index finger towards the butterfly hovering in front of you. The butterfly dances around before finally landing on your fingertip. A slight flick of your finger, and the butterfly flies away (this feature is part of Vision Pro's boot-up demo).
+That is only the VR half. Sit still for a moment and a butterfly comes toward you. You raise your hand in the real world, bring it to your face, and extend a finger. The butterfly circles, then lands on your fingertip. Flick, and it is gone. This is part of the demo the device runs the first time you put it on.
 
-This is where AR comes into play. At this moment, the boundaries between the virtual and real world blur. Just like Zhuangzi's dream of being a butterfly, it becomes unclear who has entered whose dream.
+Which is where AR enters. At that moment the line between virtual and real stops being useful. Zhuangzi dreamed he was a butterfly and could not tell afterwards who had dreamed whom.
 
-Suddenly, your partner arrives home. They approach and sit on the other end of the couch, speaking to you (in the real world). You hear their voice and turn your head towards the sound. At that moment, the Vision Pro's outer shell reveals your eyes to your partner (real-time AR rendering). Simultaneously, their image emerges within your virtual world, allowing you to see them.
+Then your partner comes home. They sit at the other end of the couch and say something. You hear the voice and turn toward it. The front of the headset renders your eyes so they can see them, in real time, and at the same moment their image appears inside your virtual room.
 
-Vision Pro can render AR in two directions. One is from the inside out, presenting your eyes to the real world, and the other is from outside in, displaying your partner's image in your virtual world. This enables natural conversation and interaction without the need to remove the device. Meanwhile, you can continue to focus on the virtual world, whether it's the butterfly or the movie.
+Vision Pro renders in both directions at once: outward, showing your eyes to the room; inward, bringing the room in. You can hold a conversation without taking it off, and keep watching the butterfly, or the film, while you do.
 
-The seamless integration of the real and virtual worlds is a perfect fusion.
+Scan yourself and you get a realistic avatar. Render someone else and they are standing in the room with you — a friend on another continent, or someone who has died. Put a doorway on your living room wall: one side is your actual living room, the other opens onto Jurassic Park. The dinosaurs can walk through into your room. All of it, Apple says, is already working.
 
-Moreover, imagine scanning your image to create a highly realistic digital avatar (VR) or rendering someone else's digital avatar (such as a friend in a distant location or a deceased loved one) in front of you (VR). Imagine having a simulated portal on your living room wall, where one side represents your actual living room (reality), and the other side transports you to Jurassic Park (virtual). Dinosaurs could even cross the wall into your living room (AR). All of this becomes effortlessly achievable with Vision Pro.
+It reads like science fiction. Going by the accounts of people who have used the device, none of it is.
 
-Sounds like something out of a science fiction novel, right? However, according to feedback from those who have experienced the device firsthand, all of the above capabilities have already been realized with Vision Pro.
+Which points to a future where the computer as an object disappears. You need a couch, a desk, a cup of coffee, and the headset. It gives you one large screen or five: market charts on one, a block explorer on another, WeChat on a third, a browser on a fourth, and [Uniswap](/Crypto/The_Scarcer_Ability_Asking_the_Right_Questions) on the fifth. In the middle, Vim, for code or for writing.
 
-Looking ahead, one can envision a future where computers become unnecessary for work. Instead, all you need is a comfortable sofa, a desk, a cup of coffee, and Vision Pro, which can provide a large, expansive screen or multiple screens. One screen can display stock market charts, another can show a blockchain browser, a third can handle WeChat conversations, and the fourth can be dedicated to browsing the web or opening [Uniswap](/Crypto/The_Scarcer_Ability_Asking_the_Right_Questions). In the center, you can open Vim to write code or compose articles... all while feeling at ease!
+For the nearsighted, myself included: the Vision Pro takes prescription inserts, so you do not have to jam a pair of glasses inside the housing. The shape of the lens, apparently, has requirements.
 
-For nearsighted individuals like myself, Vision Pro allows for the insertion of prescription lenses, eliminating the need to struggle with fitting glasses frames inside the device. However, there may be specific requirements for the lens shape...
+So goodbye to the desktop, the television, the cinema. The phone survives a while longer — two hours of battery, and the way it looks on your face outdoors, are arguments for keeping one in your pocket.
 
-Goodbye to computers, televisions, and movie theaters. As for smartphones, Vision Pro's short battery life (only 2 hours) and its unconventional appearance when worn outdoors may still require smartphones as beneficial supplements for the time being.
-
-Priced at $3,499, the question remains: Is it exorbitantly expensive, delightfully appealing, or a combination of both?
+At $3,499 the question is not whether it is expensive. It is whether expensive and irresistible can be the same thing.

@@ -9,44 +9,34 @@ tags:
 url: "/Crypto/What-is-Web3-Privacy-How-is-its-Current-Development"
 ---
 
-Generally speaking, internet privacy primarily concerns the invisibility of users' data information, such as their identities, behaviors, and activities. In the era of the internet, all our information and actions are presented in a digital form. However, once any system storing digital information is connected to the network, it becomes a potential target for hackers. This is especially critical when it comes to sensitive information related to finance and personal health. The privacy and security of data become even more important.
+Internet privacy, broadly, is about keeping a user's identity, behaviour and activity out of sight. Everything we do online exists as data, and any system that holds data and touches the network is a target. Financial records and health records raise the stakes and the cost of getting it wrong.
 <!--more-->
-Based on the development of the internet, it has gone through different privacy storage channels from Web 1.0 to the current Web 3.0:![](https://yun.nickyam.com/file/dddba150b351a51438c85.jpg)
+The storage model has changed at each stage of the web.
 
-Web 1.0 was a static internet where the main applications were network media. Websites provided content, and users could only passively browse through text, images, and videos. They couldn't actively participate in the creation process.
+![](https://yun.nickyam.com/file/dddba150b351a51438c85.jpg)
 
-Web 2.0 is the interactive internet, the stage we are currently in. The main applications include social networks, video platforms, e-commerce, etc. Users can independently create and upload content for interaction on these platforms. It can be observed that the data and privacy in the first two stages were stored and controlled by centralized institutions, similar to how traditional banking models protect necessary and valuable privacy information.
+Web 1.0 was static. Sites published, users read: text, images, video, no part in making any of it.
 
-In the present Web 3.0, the main features include public and transparent blockchain ledgers and decentralization. The blockchain is used to record [on-chain data](/Crypto/Bitcoin-Unrealized-Profit-Pullback-Warning), which includes our transactions and the information contained within them. Specifically, this usually includes the sender, recipient, and amount of the transaction. If users do not want to disclose this on-chain data, it becomes the aspect of user privacy that needs protection in Web3. But how can user privacy be safeguarded?
+Web 2.0 is interactive, and it is where we still live — social networks, video platforms, e-commerce. Users produce and upload. In both stages the data sat with a central institution, which guarded it the way a bank guards what is valuable and worth guarding.
 
-In the tenth chapter of the Bitcoin whitepaper, Satoshi Nakamoto dedicated the entire chapter to describing the privacy model of the Bitcoin blockchain network. The model goes from "banks to the Bitcoin network." The Bitcoin blockchain solves this issue through asymmetric encryption. After users have control over their privacy information through blockchain privacy technologies, they can create and lead content and applications. This leads to user co-creation and decentralized governance (DAO, decentralized autonomous organization) while also allowing users to share the value of platforms/protocols.
+Web 3.0 adds a public ledger. The chain records [on-chain data](/Crypto/Bitcoin-Unrealized-Profit-Pullback-Warning) — transactions and what they carry: sender, recipient, amount. A user who does not want that on display has a privacy problem, and it is the defining problem of Web3.
 
-According to data, identity, and computation privacy, the Web3 privacy sector has developed numerous applications. If we break it down, it can be divided into four main categories: privacy tokens, privacy computation protocols, privacy transaction protocols, and privacy applications. Here are the specifics:
+Chapter ten of the Bitcoin whitepaper is devoted to it. Satoshi sets out the network's privacy model, moving from the traditional banking model, where access is limited to the parties and a trusted third party, to a public chain where asymmetric encryption does the work instead. Once a user controls their own privacy through these techniques they can build and lead with content and applications — which is where co-creation and DAO governance come from, along with a share of the value the protocol produces.
 
-1. Privacy Assets:
-Privacy assets refer to encrypted assets that natively support privacy. External parties cannot view specific transaction types, amounts, and other information about the parties involved. They usually do not support smart contracts or related applications. The earliest projects in this area emerged in 2011.
+Privacy work in Web3 runs along three axes — data, identity, computation — and lands in four groups.
 
-The most well-known project is Zcash. It is the first blockchain system to utilize the Zk-SNARK zero-knowledge proof mechanism, aiming to completely address the issue of transaction tracing and user privacy exposure.
+1. Privacy assets. Coins private by default: outsiders cannot see the transaction type, the amount, or who was involved. They generally do not run smart contracts. The first appeared in 2011. Zcash is the best known — the first chain built on zk-SNARKs, with the aim of making transactions untraceable and users unexposed.
 
-2. Privacy Computation Protocols:
-Privacy computation protocols primarily protect privacy throughout the stages of data generation, collection, storage, analysis, utilization, and destruction. Apart from common use cases in DeFi and NFT scenarios, these protocols can also integrate deeply with the big data and AI industries as technology advances.
+2. Privacy computation. Protocols that protect data through its whole life: generation, collection, storage, analysis, use, destruction. Beyond DeFi and NFTs, these are meant to plug into big data and AI as the tooling matures. In practice the use cases are thin and development has been middling.
 
-However, the practical application scenarios of privacy computation protocols are currently relatively limited, and their development is somewhat average.
+3. Privacy transactions. These handle on-chain transaction data itself. Zero-knowledge proofs and related techniques let a user transact privately, details hidden from outsiders, and build other private applications on top. There are Layer 1 and Layer 2 variants. Few are on mainnet, and overall progress is middling.
 
-3. Privacy Transaction Protocols:
-Privacy transaction protocols focus on the privacy-oriented processing of on-chain transaction data. Through technologies like zero-knowledge proofs, these protocols natively support users in conducting private transactions, ensuring that their privacy data is not visible to external parties. They also support the development of various types of privacy applications within the protocol.
+4. Privacy applications. Built on L1 or L2, they add privacy to one activity — trading, payments, email — for users or for the DApps on top. Plenty of projects, few with real traction.
 
-Privacy transaction networks include Layer1 privacy protocols and Layer2 privacy protocols, but there are not many mainnet deployments currently, and overall development is average.
+Web3's decentralization does give the individual more room: more choice about what to reveal, more control over it.
 
-4. Privacy Applications:
-Privacy applications are built on Layer1 or Layer2 protocols and provide privacy protection functionalities for users or DApps in different application scenarios, such as transactions, payments, emails, etc.
+Still, the sector is small. Security is where the attention goes, wallets especially. Privacy remains a niche within crypto by users and by volume, and most of the infrastructure is still being built.
 
-Currently, there are also many projects developing privacy applications, but few have gained significant traction.
+Against that, there is an argument that privacy is what institutional capital is waiting for. It protects financial data and trade secrets, which makes it infrastructure rather than a feature — a precondition for the next wave of adoption.
 
-The decentralized nature of Web3 empowers individuals with greater autonomy and privacy protection, giving us more choices and control.
-
-However, currently, industry security is still highly valued, particularly in the development of various wallets. The privacy sector still appears to be a niche market, with relatively lower user and usage volumes compared to other sectors within the crypto community. Most privacy infrastructure and applications are still in the development and construction phase.
-
-Nevertheless, some people believe that privacy solutions have strong appeal in attracting more institutional capital to participate in the crypto ecosystem. Privacy ensures the protection of important financial data and trade secrets, making it an essential infrastructure for the next wave of crypto adoption.
-
-Whether encrypted privacy can attract more users in future use cases is still worth monitoring and observing.
+Whether that argument holds is worth watching.
