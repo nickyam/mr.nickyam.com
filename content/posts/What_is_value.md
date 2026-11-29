@@ -10,76 +10,72 @@ tags:
 url: "/Crypto/What_is_value"
 ---
 
-Overnight, BTC continues to consolidate above 30k. It's a garbage time for traders but a golden time for hodlers. The longer it consolidates, the more fear it instills in many people. The more afraid they become, the less inclined they are to accumulate more or even consider reducing their holdings for safety. There is a superstitious saying among technical analysis enthusiasts, "Consolidation leads to a drop." That saying makes little sense. Drop? In which direction will it drop? If that were true, wouldn't a 1/BTC candlestick chart indicate a rise after prolonged consolidation? It shows that technical analysis, if not entirely useless, is at least largely ineffective.
+Overnight BTC kept consolidating above 30k. For traders this is dead time. For holders it is something else. The longer the consolidation runs, the more fear it puts into people, and the less willing they become to add — or they start thinking about selling down for safety. Among chart readers there is a superstition: "long consolidation means a drop." It makes no sense. A drop in which direction? If it were true, then a 1/BTC chart would show a rise after long consolidation, and the whole method collapses on itself. Technical analysis, if not useless, is at best weak.
 
 <!--more-->
 
 ## First, what does "value" even mean?
 
-Some may scoff and ask: If technical analysis is useless, does that mean we should focus on value investing? Well, let's hear your opinion. What value does BTC have?
+Someone will scoff: so technical analysis is useless, and we should do value investing instead? Fine. What value does BTC have?
 
-To answer the question of "What value does BTC have?", we must first ask a more fundamental question: What is value?
+To answer that, you have to answer something more basic first. What is value?
 
-Essentially, the answers to this question constitute the entire field of economics. Different answers and the supporting theories form different economic schools of thought. However, we won't delve into the profound and abstract economic theories here; this is simply a brief attempt to share some thoughts and understanding on the question.
+Whole schools of economics are built on different answers to that question. We are not going into the theory here. What follows is a short attempt to think it through.
 
 ## Use value versus exchange value
 
-Firstly, in the most basic language, when we say that something has value to someone, we mean that it is beneficial to their interests. For example, bread has value to Zhang San because eating it can alleviate hunger, or Zhang San can sell the bread and make money. Similarly, Xiao Li has value to Lao Wang because Xiao Li can take care of Lao Wang's daily needs, or Xiao Li can work for Lao Wang and help him sell products to earn money.
+In the plainest language: something has value to a person when it serves their interests. Bread has value to Zhang San because eating it ends his hunger, or because he can sell it. Xiao Li has value to Lao Wang because Xiao Li can look after him, or because Xiao Li can work for him and help sell his goods.
 
-The ability to be eaten and taken care of, such as bread and Xiao Li's services, constitutes non-economic value. The ability to be sold or exchanged, such as bread being sold for money or Xiao Li earning money, constitutes economic value. Some economic schools refer to non-economic value as "use value" or "practical value," and economic value as "exchange value." However, can't we consider the value of Lao Wang employing Xiao Li as a form of use value? Therefore, the value derived from Lao Wang's employment of Xiao Li can also be called use value. It's evident that the ambiguity of language often confuses people. No wonder Ludwig Wittgenstein said that language is the limit of human reason.
+Being eaten, being looked after — that is non-economic value. Being sold, earning money — that is economic value. Some schools call the first "use value" and the second "exchange value". But is Lao Wang hiring Xiao Li not also a use? Then the value of that employment is use value too. Language is ambiguous, and the ambiguity is what trips people up. Hence Wittgenstein: language marks the limit of human reason.
 
-Some economic schools focus on non-economic value and discover the principle of diminishing marginal utility. However, this principle doesn't hold true for economic value. Eating bread can satisfy hunger, and non-economic value diminishes or disappears as it is satisfied. However, no one would complain about having too much money. People's pursuit of economic value is insatiable, and there is no diminishing marginal utility in this context.
+Schools that focus on non-economic value discover diminishing marginal utility. That principle does not carry over to economic value. Bread fills you up, and its use value falls to zero as you eat. Nobody complains about having too much money. The appetite for economic value does not diminish.
 
-Deep down, humans tend to prioritize economic value over non-economic value, even though, ironically, all economic value must ultimately be tied to some form of non-economic value, or else it devolves into financial speculation. In a family, the person who works full-time at home often receives less recognition, while the one who goes out to work and earns money often has a higher status. In a company, those involved in product technology often have less say, while the top-performing salesperson who directly generates revenue can influence major decisions. In a country, the hardworking lower-class people have little social status, while the idle capitalist players suffering from depression are listed on the rich list and admired by the world.
+Underneath all of it, people rank economic value above non-economic value — even though every bit of economic value has to hang on some non-economic value, or it degenerates into pure financial speculation. At home, the person working full time in the house is often valued less than the one who goes out and earns. In a company, the engineers have less say than the salesperson who brings in revenue. In a country, the people doing the hard physical work have little standing, while idle capitalists who are depressed get onto the rich list and are admired.
 
 ## Why we benefit strangers: interdependence, not kindness
 
-Secondly, economic value is highly regarded because we need to benefit others. What does it mean to benefit others? It means enabling someone to gain value. Why do we benefit others? The fundamental reason is that we have needs that can only be fulfilled by others.
+Economic value also ranks high because benefiting others is how we get what we need. To benefit someone is to let them gain value. Why do it? Because we have needs that only other people can meet.
 
-I have five pieces of bread. After eating three pieces, I am no longer hungry. The remaining two pieces have no non-economic value to me. Overall, the value of three pieces of bread is reduced to zero.
+I have five pieces of bread. I eat three and I am full. The other two have no non-economic value to me. The value of three pieces has been used up.
 
-But if I give the remaining two pieces of bread to Xiao Wang, he eats them and is no longer hungry. The two pieces of bread regain their non-economic value in Xiao Wang's hands. The entire "society" realizes the value of all five pieces of bread (non-economic value) collectively.
+Give the other two to Xiao Wang, and he eats them and is full. Those two pieces have use value again, in his hands. Society as a whole has now realized the use value of all five.
 
-Let's denote non-economic value as vn and economic value as ve.
+Write non-economic value as vn and economic value as ve.
 
-In the case of me eating the bread, it contributes overall: vn(three pieces of bread) = vn(3).
+If I eat alone: vn(three pieces) = vn(3).
 
-In the case of Xiao Wang and me eating the bread together, it contributes overall: vn(three pieces of bread) + vn(two pieces of bread) = vn(3) + vn(2) = vn(5). Sharing maximizes the non-economic value of the bread.
+If Xiao Wang and I eat together: vn(3) + vn(2) = vn(5). Sharing gets the most use value out of the bread.
 
-However, this kind of gratuitous sharing is limited to a network of acquaintances or even family. In primitive tribal societies, it could extend to a tribe or a few neighboring tribes at most. If we want to share on a larger scale, it becomes impossible because we cannot guarantee that others will not become selfish individuals who only take without giving.
+But free sharing stops at acquaintances, or family. A tribe, maybe a few neighbouring tribes. Beyond that it fails, because you cannot guarantee the other side will not simply take and never give.
 
-Thus, if Xiao Wang and I are not related, I would have to exchange the two pieces of bread for something he has that I need. The common medium
+So if Xiao Wang and I are strangers, I have to trade the two pieces for something of his that I need. The medium we use for that today is money.
 
- of exchange we use today is currency.
+Once the trade happens, the bread picks up another layer: economic value, ve. Total: vn(3) + ve(2) + vn(2) = v(7).
 
-Once economic exchange occurs, the bread gains an additional layer of economic value, ve. Overall, it contributes: vn(three pieces of bread) + ve(two pieces of bread) + vn(two pieces of bread) = vn(3) + ve(2) + vn(2) = v(7).
+Can vn(3) and ve(2) simply be added? Mathematically no — different dimensions. Psychologically yes. I feel I have come away with the value of five pieces of bread, having quietly conflated use value with economic value.
 
-Can we simply add vn(3) and ve(2) together? Mathematically, we cannot directly add values with different dimensions. However, psychologically, we can add them together. I feel that I have gained the total value of five pieces of bread (although I have confused non-economic value with economic value, as mentioned earlier).
+The ve(2) created by the trade is society's debt to whoever holds the money. It only becomes real later, when you exchange that amount for something you actually want. That is the logic under the debt-based money we use now, and the dollar is the largest example of it.
 
-The creation of ve(2) value through economic exchange represents the indebtedness of society to the recipient of the currency. This value is only realized when, at some future time, you can exchange the currency equivalent to ve(2) for something you desire. This is the logic behind the dominant debt-based monetary system in today's world. The US dollar is the largest and most widely used debt-based currency globally.
+Suppose the medium were dried fish instead of debt. Then I trade for something I can hold: N dried fish, which carry both the use value of eating them and the economic value of trading them onward.
 
-What if we didn't use debt-based currency? Instead, we used dried fish as a medium of exchange equivalent to ve(2). In this case, I would exchange for a tangible value: the actual N dried fish I receive represents a combination of the non-economic value I derive from eating them and the economic value of being able to trade them for the goods I need from others.
+Bitcoin is that dried fish. It does not rot. It divides. It can be identified, and it travels over the internet. A better dried fish.
 
-Bitcoin is that dried fish—never decaying, easily divisible, easily identifiable, and can be sent via the Internet—a better form of dried fish.
-
-Regardless, our willingness to engage in exchange and maximize value is not due to our kindness or pure altruism, but because we are interdependent and need each other to fulfill our needs.
+None of this rests on kindness. We trade because we depend on each other.
 
 ## Ownership and property rights
 
-Thirdly, merely needing each other is not enough; there must also be clear and inalienable ownership rights. Ownership and property rights are closely related to sovereignty.
+Needing each other is not enough either. There has to be clear ownership that cannot be taken away. Ownership and property rights sit next to sovereignty.
 
-Humans have a need for pigs (to eat pork), but they don't engage in economic exchange with pigs. In the novel "Journey to the West," monsters have a need to eat humans, but they also don't engage in economic exchange with humans most of the time.
+People need pigs. They do not trade with pigs. The monsters in Journey to the West need to eat people, and mostly they do not trade with them either.
 
-When you lose ownership rights over yourself, you lose sovereignty; when you lose ownership rights over your property, you lose property rights. When you lose sovereignty and property rights, you also lose the value of exchanging with others.
+Lose ownership of yourself and you lose sovereignty. Lose ownership of your property and you lose property rights. Lose both, and you have nothing left to exchange.
 
-We are not just talking about personal ownership, such as the advocacy of "personal sovereignty." Individual power is too weak when faced with organized groups or powerful Leviathans, making it unable to defend itself. Therefore, modern individuals must rely on the protection of the state to safeguard their ownership rights and engage in fair trade on that foundation.
+This is not only about personal sovereignty. An individual is weak next to an organised group, or next to a Leviathan, and cannot defend himself alone. Modern people therefore lean on the state to protect their ownership, and trade on that footing.
 
-From the moment the first human picked up a tree branch or a stone from the ground and used it as a weapon, they established ownership over that branch or stone through their labor. This acquisition of ownership is natural.
+The first human who picked up a branch or a stone and used it as a weapon established ownership of it through labour. That acquisition is natural. No one can take the branch out of his hand by force, so they have to offer something else in exchange. Ownership comes out of that exchange.
 
-Because another person cannot violently seize the branch or stone from his hand, they must offer something else they own in exchange. Ownership rights emerge from this exchange.
+Bitcoin does the same thing with cryptography and computing power: your keys are your coins. No individual and no organisation can take them from you. That is what makes ownership of Bitcoin a right rather than a permission.
 
-Bitcoin ensures that your private keys are your coins through cryptography and powerful computational power. No matter how powerful an individual or organization may be, they cannot seize your coins from you. Only in this way can your ownership of Bitcoin be a truly secure right.
+When ownership is gone, exchange is gone with it.
 
-When ownership is lost, economic exchange ceases to exist.
-
-This whole chain — value as social relationship, then exchange, then price — is the same argument I trace from the other direction in [the origin of demand](/Crypto/the-origin-of-demand-why-bitcoin-holds-value). And if the point of a store of value is to survive the erosion of arbitrary money creation, [why a fixed supply is a feature rather than a flaw](/Crypto/Bitcoin-Fixed-Supply-Feature-Not-a-Flaw) is the natural next read.
+This whole chain — value as a social relation, then exchange, then price — is the same argument I trace from the other direction in [the origin of demand](/Crypto/the-origin-of-demand-why-bitcoin-holds-value). And if the point of a store of value is to survive the erosion of arbitrary money creation, [why a fixed supply is a feature rather than a flaw](/Crypto/Bitcoin-Fixed-Supply-Feature-Not-a-Flaw) is the natural next read.

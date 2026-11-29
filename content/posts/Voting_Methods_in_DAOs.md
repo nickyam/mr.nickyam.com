@@ -12,100 +12,114 @@ url: "/Crypto/Voting_Methods_in_DAOs"
 
 ![](https://yun.nickyam.com/file/043ad74d2fe80a746f0c2.png)
 
-During the recent six months of practicing DAOs (Decentralized Autonomous Organizations), the basic form of organizational governance, namely voting, has been frequently pondered upon.
+Six months of working inside DAOs — decentralized autonomous organizations — left me thinking about one thing more than any other: voting, the basic act of governance.
 
 <!--more-->
 
-Voting is a form of decision-making, a collective decision-making method in which multiple individual members make decisions on a particular issue.
+## Voting is collective decision-making, even when it is silent
 
-From nations to companies, decisions are required everywhere. Unless it's a dictatorship where one person makes all the decisions, there is a need for a collective decision-making mechanism, which is where voting comes in.
+Voting is how a group of people decides something together.
 
-Sometimes, we may not have the explicit form of voting or there may be manipulated or false explicit forms, but we cannot eliminate the existence of implicit voting, also known as "voting with our feet."
+Nations decide. Companies decide. Unless one person decides everything — a dictatorship — you need a mechanism for deciding collectively, and that mechanism is voting.
 
-When you, as a manager, convene your leadership team for a decision-making meeting but fail to reach a consensus and impose your decision, the subsequent execution is likely to deviate, and this is when "voting with our feet" comes into play.
+Sometimes there is no formal vote, or the formal vote is a sham. That does not remove the implicit one. People vote with their feet.
 
-Countless companies have spent countless resources and invited numerous trainers in an attempt to train managers to adhere to a behavior guideline: express opinions during the meeting but retain them afterward. Regardless of the conclusions reached in the meeting, whether understood or not, one must firmly execute according to those conclusions.
+You convene your leadership team, fail to reach agreement, and impose your decision. Execution then drifts away from what was decided. That is voting with feet.
 
-However, once you have managed for a few days, you will realize that this is contrary to human nature. It is impossible to achieve because it is contrary to human nature, and because it is impossible to achieve, trainers continue to have business.
+Companies have spent enormous sums on trainers trying to install one rule: say what you think in the meeting, then drop it. Whatever the meeting concludes, you execute, whether you understood it or not.
 
-Raising a child. When you expect a child to "obey" and they don't comply with your wishes, you understand that an adult is nothing more than a grown-up child. It is human nature to disobey decisions that contradict one's own interests. Many times, the body can determine faster than the mind whether something is in one's self-interest or contrary to it.
+Manage people for a few days and you see that this runs against human nature. It cannot be done. And because it cannot be done, the trainers stay in business.
 
-To reach a decision that everyone truly accepts and forms a genuine consensus from the bottom of their hearts, and spontaneously acts and executes according to that consensus, is extremely challenging.
+Watch a child. You tell them to obey, and they don't. An adult is just a grown-up child. Refusing a decision that goes against your own interest is human nature, and the body often works out where its interest lies faster than the mind does.
 
-Therefore, even if we use democratic methods to allow everyone to vote and make decisions collectively, it cannot solve this problem. Unfortunately, this is not possible, as Arrow's impossibility theorem has proven that there is no absolute fair voting rule. In 1951, Arrow wrote "Social Choice and Individual Values" using a mathematical axiomatic approach to study voting, and his conclusion was that under a democratic system, it is impossible to achieve a result that satisfies everyone when there are multiple alternative options and diverse preferences among the social members.
+Getting a decision that everyone actually accepts — a real consensus, acted on without being pushed — is very hard.
 
-Arrow's impossibility theorem states that it is impossible, based on a simple majority voting principle, to select a common unanimous order from various individual preferences. Therefore, a reasonable determination of public goods can only come from a competent public authority. It is generally impossible to achieve coordinated and consistent collective choice results through the voting process.
+Democratic voting does not solve it. Arrow's impossibility theorem rules out any absolutely fair voting rule. In 1951 Arrow published "Social Choice and Individual Values," studying voting axiomatically, and concluded that under a democratic system you cannot get an outcome everyone accepts when there are multiple options and divergent preferences.
 
-For example, the voting paradox proposed by Condorcet as early as the 18th century: there are three options, a, b, c, and three voters, A, B, C. Each of them has a different ranking: A: a > b > c; B: b > c > a; C: c > a > b.
+The theorem: from individual preference orderings you cannot derive a single consistent social ordering by simple majority rule. Public goods can only be determined by some competent authority. The vote will not produce a coherent collective choice.
 
-In a vote between a and b, A and C favor a, while B favors b, and a wins.  
+Condorcet had the example in the 18th century. Three options, a, b, c. Three voters:
 
-In a vote between b and c, A and B favor b, while C favors c, and b wins.  
-In a vote between a and c, B and C favor c, while A favors a, and c wins.  
-The ultimate social preference order cannot be determined in the end. Instead, the voting results are determined by how the voting procedure is arranged. At this point, whoever controls the agenda has the potential to influence the final outcome. Procedural justice does not necessarily lead to substantive justice.
+A: a > b > c
 
-At the national level, voting is often based on the principle of one person, one vote. However, in corporate shareholder voting, it is based on the proportion of shares or agreed-upon multiple voting rights, granting different "voice" to stakeholders. The former is more like "majority rule," while the latter is "money talks" or "influence based on interests." What is the rationale behind this?
+B: b > c > a
 
-The state is a tool of class rule, a machine for one class to rule and oppress another. Corporations, on the other hand, are tools for capital accumulation, mechanisms for investment and profit extraction.
+C: c > a > b
 
-The economic foundation of the state is taxation (in ancient times, it was tributes). The economic foundation of companies is profit (i.e., surplus value).
+a versus b: A and C prefer a, B prefers b. a wins.
 
-However, they both emerge based on the progress of productive forces and the generation of surplus. Once there is surplus production, capable of supporting some non-laboring individuals, they will evolve into ruling classes and then deprive the working class of resistance forces, including physical and ideological weapons, thus establishing lasting domination and giving rise to the state.
+b versus c: A and B prefer b, C prefers c. b wins.
 
-When capital accumulates surplus and requires effective investment and return, it gives rise to those who facilitate capital growth: financiers, entrepreneurs, and their representatives, such as managers. Through accounting and legal safeguards, they construct a fictional entity for economic activity and profit creation – the corporation.
+a versus c: B and C prefer c, A prefers a. c wins.
 
-The scope of democracy or voting eligibility is inevitably limited to a particular class or group. For the state, it is citizens (the ruling class). For corporations, it is shareholders.
+No final order. The result depends on the order of the votes, so whoever controls the agenda controls the outcome. Procedural fairness does not produce substantive fairness.
 
-You are a citizen of a country simply because you were born there. When you arrive, you have nothing but yourself. When you die, you cannot take anything with you. Therefore, voting rights are calculated on a per capita basis, one person, one vote, and everyone is equal.
+## Why states vote by head and companies by share
 
-Shareholders in corporations are different. Corporations embody capital. As a shareholder, the person is not important; what matters is the capital injected into the company. Hence, voting rights are calculated based on shareholdings. The more capital injected, the more shares held, the greater the voting and decision-making power.
+Nations vote one person, one vote. Shareholders vote by shares, or by agreed multiples of voting rights, which gives different stakeholders different amounts of voice. The first is majority rule. The second is money talks.
 
-The "one person, one vote" approach has been discussed by Arrow. Majority rule can lead to the tyranny of the majority, depriving the minority of living space and weakening the overall flexibility and adaptability. When the external environment changes, national fortunes decline.
+Why the difference?
 
-The issue of capital determining voice can easily lead to an oligarchic dictatorship, significantly increasing the strategic risks of the entire organization. Relying on individuals' enlightenment, without systemic correction mechanisms, a single misstep can result in a total loss.
+The state is a tool of class rule, a machine by which one class rules and suppresses another. The corporation is a tool for accumulating capital, a mechanism for investing and extracting profit.
 
-So, is DAO an investment tool?
+The state rests economically on taxation, or on tribute in older societies. The company rests on profit, which is surplus value.
 
-Based on some early industry practices, DAO is indeed closer to an investment tool. For example, the well-known ConstitutionDAO aimed to crowdfund the original US Constitution. When people invested money, they formed a DAO in form.
+Both appear when productive forces advance far enough to throw off a surplus. Once surplus production can support people who do not work, they turn into a ruling class, strip the working class of its means of resistance — physical and ideological — and establish lasting domination. Hence the state.
 
-But were these investors truly buying the original constitution, waiting for appreciation or future exhibition income, or simply "donating" to support an interesting endeavor? Or was the auction and the item being auctioned just a starting point, triggering speculation on DAO tokens?
+When capital accumulates a surplus and needs somewhere to invest and return from, people appear to make that happen: financiers, entrepreneurs, and their representatives, the managers. Accounting and law build them a fictional entity to do the business in. The corporation.
 
-In fact, the auction was not successful, and after a voluntary refund, those who did not request a refund held onto the DAO token, PEOPLE, which became highly traded on the market.
+So the franchise is always limited to a class. For the state, citizens. For the corporation, shareholders.
 
-In a sense, PEOPLE had turned into a meme.
+You are a citizen because you were born there. You arrive with nothing but yourself, and you leave with nothing. So the vote is counted per head. One person, one vote, everyone equal.
 
-In that case, do all those who purchase and hold SHIB (another previously hot meme token) have any expectation of appreciation? Will they still have it after the price drops and the market cools down?
+Shareholders are different. A corporation embodies capital. What a shareholder is as a person does not matter; what matters is the capital put in. So votes are counted by shares. More capital, more shares, more power.
 
-"Free is not really free. All gifts have a hidden price tag. Behind the fair launch, early schemers profit greatly from their early positioning. From the perspective of these schemers, harvesting the "leeks" (referring to inexperienced investors) is a form of "secondary market financing." However, will this financing be used for value creation and production? Probably not. There are no mechanisms to constrain them from doing otherwise. In the end, they will only squander and consume the capital gained from harvesting, serving as the raw material for the next round of manipulation.
+One person, one vote has the problem Arrow described. Majority rule can turn into tyranny of the majority, squeezing the minority and costing the whole system flexibility. When the environment changes, the country declines.
 
-If DAO evolves towards becoming an investment tool, moving in the direction of companies, it is highly likely to transform into a meme. And meme coins, fundamentally, are tools for consuming value rather than creating value.
+Capital deciding voice tends toward oligarchy, which raises the strategic risk of the whole organisation. If everything rests on the enlightenment of individuals and there is no correction mechanism, one bad call is a total loss.
 
-The phenomenon of memes proves that our human society may have entered an era of excessive capital. It requires rapid liquidation or zeroing out to eliminate the surplus capital held by all the "leeks."
+## Is a DAO an investment vehicle?
 
-Excessive capital is concentrated. The advent of AI further enhances productivity and capital efficiency, reducing the need for human labor. It's a double-edged sword. On one hand, capitalists have too much money in their hands; on the other hand, capitalists are unwilling to pay wages and employ human labor, leading to massive layoffs, job losses, and unemployment.
+From what the industry has done so far, it is closer to one than not. ConstitutionDAO crowdfunded a bid on an original copy of the US Constitution. People put money in, and a DAO existed in form.
 
-AI is driving us into an era of labor surplus. This surplus may not only be quantitative but also qualitative. Large technology companies lay off a significant number of highly educated employees who then have to seek reemployment in jobs such as truck driving or dishwashing. While the unemployment rate may not be high in statistical terms, labor is being wasted unintentionally.
+But were those investors buying the Constitution to hold for appreciation, or for exhibition income? Or were they donating to something interesting? Or was the auction simply a hook for speculation on the DAO token?
 
-DAO should become a new species in the era of labor surplus, a new mode of production. It should gather surplus labor, create new value increments, and distribute them fairly and reasonably.
+The auction failed. After the voluntary refunds, the people who did not ask for their money back were left holding PEOPLE, which then traded heavily.
 
-DAO should be the "lost paradise" of free individuals in the post-AI era. DAO is the free association of free individuals.
+In a sense PEOPLE had become a meme.
 
-The economic basis of DAO remains surplus value. However, the distribution of surplus value is determined collectively by all those who contribute to it. What participants bring into DAO is merely productivity. Therefore, voting rights, decision-making power, and the right to speak are based on the contributed productivity. Capital can also enter, but capital must first purchase productivity in the market and contribute it to DAO.
+Do the people who bought and still hold SHIB, another hot meme token from that period, expect appreciation? Will they still hold it after the price falls and the market cools?
 
-The decision-making form of DAO should not be based on the "one person, one vote" principle of national governance or the dominance of equity in corporate governance. It should consider both. For example, a dual-layer voting system can be adopted: in the first layer, the number of supporters among participants needs to exceed two-thirds; in the second layer, the sum of tokens held by supporters should exceed 40%.
+Nothing is free. Every gift carries a price. Behind a fair launch, early schemers do well out of being early. From their side, harvesting retail investors is a form of secondary-market financing. Will that money go into building anything? Probably not — nothing constrains them. It gets spent, and becomes the raw material for the next round.
 
-In this way, it can prevent large holders from unilaterally proposing actions that harm the majority, as well as prevent a group of retail investors from banding together to propose actions that harm large holders.
+If a DAO drifts toward being an investment vehicle, toward being a company, it very likely becomes a meme. And a meme coin consumes value rather than creating it.
 
-Applying the voting paradox described above, although it does not solve the voting paradox and cannot derive deterministic results, it can avoid two situations: assuming token holdings follow a power-law distribution of 1:2:7, where A holds 10%, B holds 20%, and C holds 70%. A and B cannot unite to pass proposal B that is unfavorable to C, and C cannot independently pass proposal C that is most favorable to themselves.
+Memes tell us something about the society we are in: there is too much capital. It has to be cleared out, or zeroed, to burn off the excess sitting in retail hands.
 
-If A can strive to set the agenda for voting on proposals A and B, they will get the best result they want. If C can use their influence to set the agenda for voting on proposals A and C, they will get the most favorable result for themselves.
+Excess capital concentrates. AI raises productivity and capital efficiency and reduces the need for labour — a double-edged sword. Capitalists end up with too much money and no wish to pay wages; the layoffs follow.
 
-Either A gets the best or worst outcome, B only gets a mediocre result, and C will always get an upper-moderate result.
+AI is pushing us into an era of labour surplus, and not only in quantity. Large tech companies let go of highly educated people who then look for work driving trucks or washing dishes. The unemployment rate may not look bad in the statistics. Labour is being wasted anyway.
 
-If B chooses to ally with A, it will allow A to get the best result while getting the worst result for themselves. If B chooses to ally with C, they will get a moderate result while C gets an upper-moderate result.
+A DAO should be a new species for that era, a new mode of production: gather the surplus labour, create new value, distribute it fairly.
 
-If B and C ally, they will certainly set the agenda for voting on proposals A and C. As a result, they will inevitably obtain outcome C. This outcome is the worst for A, mediocre for B, and the best for C.
+A DAO should be the lost paradise of free individuals after AI. A free association of free people.
 
-If the distribution of 1:2:7 represents the distribution of wealth, then the deduction above can be translated as: the rich unite to oppress the middle class and the poor.
+Its economic base is still surplus value, but the distribution is decided by everyone who contributes to it. What a participant brings is productivity. So voting power, decision power and voice follow contributed productivity. Capital can come in, but it has to buy productivity in the market first and then contribute it.
 
-If the distribution of 1:2:7 represents the contribution of labor, then it can be translated as: contributors ruling over non-contributors.
+Which means neither the one-person-one-vote of a state nor the share-weighted vote of a company will do. Both. A two-layer vote, for instance: first, supporters must be more than two-thirds of the participants; second, supporters must hold more than 40% of tokens.
+
+That stops a large holder from pushing through something that hurts the majority, and stops a crowd of small holders from combining to hurt a large holder.
+
+Run the Condorcet paradox through it. It does not remove the paradox and it does not give a determinate answer, but it rules out two outcomes. Suppose holdings follow a power law of 1:2:7 — A holds 10%, B holds 20%, C holds 70%. A and B cannot combine to pass a proposal against C, and C cannot pass alone the proposal that suits C best.
+
+If A can set the agenda to a vote between A and B, A gets the best result available. If C can use their influence to set the agenda to a vote between A and C, C gets the best result for C.
+
+Either A gets the best or the worst, B only ever gets middling, C always gets upper-middle.
+
+If B allies with A, A gets the best and B gets the worst. If B allies with C, B gets middling and C gets upper-middle.
+
+If B and C ally, they will set the agenda to A versus C, and C wins. Worst for A, middling for B, best for C.
+
+Read 1:2:7 as the distribution of wealth and the deduction says: the rich combine to hold down the middle and the poor.
+
+Read it as the distribution of contribution and it says: contributors rule over non-contributors.

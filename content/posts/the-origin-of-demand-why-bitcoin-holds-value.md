@@ -14,110 +14,108 @@ url: "/Crypto/the-origin-of-demand-why-bitcoin-holds-value"
 
 ## Introduction
 
-Whenever the topic of the value of BTC (Bitcoin) is discussed, people often find themselves in endless debates. Even with the use of the three treasures - left-hand Austrian, right-hand Marxian - and reciting Keynes, it seems that the problem remains unresolved.
+Bring up the value of BTC and the argument never ends. You can hold Austrian economics in one hand and Marx in the other, quote Keynes until you are hoarse, and still get nowhere.
 
 Some say BTC is worthless garbage.
 
-Some say BTC has no intrinsic value but has a price.
+Some say it has no intrinsic value, only a price.
 
-Some say BTC has value because it is [scarce](/Crypto/Bitcoin-Fixed-Supply-Feature-Not-a-Flaw/).
+Some say it has value because it is [scarce](/Crypto/Bitcoin-Fixed-Supply-Feature-Not-a-Flaw/).
 
-Some say BTC has value because it is the product of immense electrical energy condensation.
+Some say its value comes from the sheer electrical energy condensed into it.
 
-Some say BTC has value because miners provide significant computational power for security.
+Some say it comes from the computational power miners put into security.
 
-Some say BTC has value due to gray demands such as money laundering by criminals.
+Some say it comes from grey demand — criminals laundering money.
 
-Some say BTC has value because it satisfies the needs of storing and transferring value for people.
+Some say it satisfies a human need to store and transfer value.
 
-Some say BTC has value because it works as money rather than mere currency — a distinction I have argued elsewhere in [why hoarding Bitcoin matters](/Crypto/The-Essential-Significance-of-Hoarding-Bitcoin).
+Some say it holds value because it works as money and not merely as currency, a distinction I argued in [why hoarding Bitcoin matters](/Crypto/The-Essential-Significance-of-Hoarding-Bitcoin).
 
-The opinions vary, and there is no consensus.
+Everyone has an answer. Nobody agrees.
 
-Some approach the issue from the perspective of production and supply, while others look at it from the viewpoint of consumption and demand, and still others analyze it through the lens of transactions and price discovery. Does value come from production, or does it come from demand? We cannot stay on the surface; instead, we need to delve deeper and explore the origin of demand.
+Some come at it from production and supply. Some from consumption and demand. Some through transactions and price discovery. Does value come from production, or from demand? Staying on the surface will not help. You have to go down to where demand comes from.
 
 ## Meaning of Demand
 
-In economics, the term "demand" is typically considered in relation to its counterpart, "supply."
+In economics, "demand" is normally defined against "supply."
 
-The existence of these two terms presupposes the presence of a market.
+Both words presuppose a market.
 
-To delve into the original logic, we cannot start with the assumption that the market already exists and only examine what happens afterward. However, many people may limit their thinkings to the idea that the market naturally exists after its birth, which is naive and childish.
+If you want the original logic, you cannot start from a market that already exists and only look at what happens afterwards. Plenty of people do exactly that, treating the market as something that is simply there. It is naive.
 
-Friends familiar with how the internet works might know about a famous debate in the product management field, the distinction between "need" and "want."
+Anyone who has worked on internet products knows a debate from product management: the difference between a need and a want.
 
-Chinese word formation provides us with insight: "demand" is composed of "need" and "request." "Need" is the self-requirement, a kind of desire. "Request" is the method of obtaining satisfaction for that desire. This method is "request," not "grab," not "steal," and not "deceive."
+Chinese is useful here. The word for demand is built from two characters, one meaning need and one meaning to seek. Need is the requirement inside you, a desire. Seeking is how you get it satisfied — the method is seeking, not grabbing, not stealing, not cheating.
 
-Product managers focus on the "need" part to explain the intrinsic motivation behind human behavior. Here, Maslow's hierarchy of needs is often brought up. Freud's psychoanalysis and libido are also guiding principles for the early development of explicit content business on the internet.
+Product managers work on the need side, explaining why people act. Maslow's hierarchy comes up. So do Freud's psychoanalysis and the libido, which guided the early adult-content business on the internet.
 
-Economics does not concern itself with the "need" part but only with the "request" part. As the Austrian economic master Mises said, economics is only concerned with purposeful human action, not the forces and factors that prompt someone to act, nor the purpose of the action, whether it is right or wrong, noble or base. (Mises, "Human Action," Chapter 1, Human Action)
+Economics does not touch the need side. It handles only the seeking side. As Mises put it, economics is concerned only with purposeful human action — not with the forces that prompt a person to act, and not with whether the purpose is right or wrong, noble or base. (Mises, "Human Action," Chapter 1.)
 
-Therefore, the focus of demand lies in the word "request." People seek because of their needs. "Need" relates to one's own needs, while "request" is about external requisition. "Need" is the relationship between things and people, while "request" is the relationship between people. Just as rice can satisfy my desire to eat and defines the use value of rice, it is a "need." However, when I open an app and order takeout from a restaurant, seeking rice from the restaurant, it is a relationship between me and the restaurant, a "request."
+So the weight sits on seeking. People seek because they need. Need is a relation between a thing and a person; seeking is a relation between people. Rice satisfies my hunger and defines the use value of rice — that is need. Opening an app and ordering rice from a restaurant is a relation between me and the restaurant — that is seeking.
 
-The relationship between things and people defines the use value of things, just as rice fills my stomach, defining the use value of rice. The relationship between people defines the exchange value of things, just as the relationship between a restaurant and me defines the exchange value of rice and takeout. What we call value is economic value, exchange value. (Marx, "Capital," Volume 1, Chapter 1, Commodities)
+The relation between a thing and a person defines use value: rice fills my stomach. The relation between people defines exchange value: the restaurant and I set the exchange value of the rice. What we normally call value is economic value, exchange value. (Marx, "Capital," Volume 1, Chapter 1, Commodities.)
 
-Thus, there must be society first, then social relationships between people, and finally, the birth of value. Without society, without social relationships, there is no value to speak of. In this sense, relationships are value, and value is relationships.
+So: society first, then relations between people, then value. No society, no relations, no value. In that sense, relations are value, and value is relations.
 
-With society established, value created, and markets formed, one of the significant functions of the market is price discovery, reflecting value as a monetary measure. At this point, money becomes a sacred totem, and the quantity of money becomes the best proof of value.
+Once there is society, value and a market, one function of the market is price discovery — value expressed as a quantity of money. Money becomes a totem, and the amount of money becomes the proof of value.
 
-When you work overtime to complete a perfect task, and your boss, after reviewing it, pats you on the shoulder and says, "Young man, you did a great job. The work outcome has great value!" Your boss is not praising the neatness of your code, the beauty of your documentation, or the attractiveness of your data. The true, subconscious meaning is undoubtedly: this thing will definitely make the company a lot of money.
+You finish a piece of work and your boss looks it over and says, good job, this has real value. He is not praising the neatness of your code, the beauty of your documentation, or how good the data looks. What he means, below the words, is that this will make the company money.
 
-One common reason for the psychological distress of employees is often due to the misalignment between their evaluation criteria for work and their boss's criteria. If what you perceive as beautiful and perfect cannot help your boss make a fortune, it is considered worthless.
+A common reason employees are miserable is that their standard for good work and their boss's standard are not the same standard. If what you think is beautiful cannot make your boss money, it counts as worthless.
 
-The only value of employees is in how much money they can make for their bosses.
+The only value an employee has is the money they make for the boss.
 
-In the eyes of the boss, there is only money; otherwise, they wouldn't be a qualified boss and would eventually be eliminated by the market. Money has long transformed into value itself.
+To the boss there is only money. Otherwise he would not be a boss, and the market would remove him. Money has become value itself.
 
-The market provides everyone with the strictest judgment criterion: demand. If what you create cannot meet market demand, you won't make money, and you have no value.
+The market hands everyone the harshest possible test: demand. If what you make does not meet demand, you do not make money, and you are worth nothing.
 
-The brilliant Sir Keynes focused on demand itself. By printing money to stimulate demand, companies can make money, creating an illusion that our products are still valuable. This drives the entire economic machine. This is the Keynesianism widely adopted in the world today.
+Keynes, brilliant, went straight at demand itself. Print money, stimulate demand, let companies earn, and everyone can keep believing their product is valuable. That is the engine. It is the Keynesianism the world runs on.
 
-Keynes's Inner OS: As long as money is printed frantically, even dog feces can soar.
+Keynes's inner monologue: print enough money and even dog shit goes up.
 
-Regardless of what people claim to be their economic philosophy, when it comes to real market investments with real money and real risks, they all fall at the feet of Keynes. Otherwise, why do investors worldwide always pay the utmost attention to the monetary policy of the [Federal Reserve](/Crypto/The-Feds-Swan-Song)!
+Whatever economic philosophy people claim, when real money and real risk are on the table, they all bow to Keynes. Why else would investors everywhere hang on every move of the [Federal Reserve](/Crypto/The-Feds-Swan-Song)?
 
 ## Prerequisites of Demand
 
-Through the analysis above, we understand that the prerequisites of demand are society, value, and market.
+So demand presupposes society, value and a market.
 
-If everyone is a superman, capable of doing everything on their own without needing help from others, there would be no society, and value would be meaningless.
+If everyone were a superman, able to do everything alone, there would be no society, and value would mean nothing.
 
-If there is no peaceful environment, no legal norms, and it is easier to rob, steal, and deceive than to engage in fair exchange, there would be no market, and demand would have no roots.
+Without peace, without law, where robbing and cheating are easier than fair exchange, there is no market, and demand has nowhere to take root.
 
-For example, if a tiger wants to eat a rabbit, is this demand? Clearly not.
+A tiger wants to eat a rabbit. Is that demand? No.
 
-But if you want to eat chicken, it is a demand. Why? Not because you cannot defeat a chicken but because the chicken has an owner. Your relationship with the chicken owner is a social relationship that defines value and demand. This is the essence and significance of property rights.
+You want to eat chicken. That is demand. Not because you cannot beat a chicken, but because the chicken has an owner. Your relation to the owner is a social relation, and that relation defines the value and the demand. This is what property rights are for.
 
-If you say you can kill the chicken owner and then eat his chicken, you also kill demand, kill the value of the chicken. When the property rights of the chicken owner over the chicken are destroyed, the chicken loses its value and only the use value of being eaten remains.
+If you say you will just kill the owner and eat the chicken, you have killed the demand too, and the value of the chicken. Once the owner's property right is gone, the chicken has only its use value as food.
 
-Peace requires constraints on violence, and laws are built on the foundation of the deterrent power of punishment. This requires stronger violence beyond the capabilities of individuals to deter and punish individuals who use violence to destroy property rights and undermine value. Hence, the state is born.
+Peace requires constraints on violence, and law rests on the deterrent of punishment. That takes stronger violence than any individual can muster, enough to deter and punish the individuals who use violence to destroy property rights and undermine value. Hence the state.
 
-The reason demand arises lies in repeated evaluations, not using unfair exchange means but employing other methods
+Demand arises because people weigh the alternatives and find that robbing, stealing and cheating cost more and carry more risk than trading, which sends them back to the rules of the market.
 
- such as robbing, stealing, and cheating, which have higher costs and greater risks, leading back to the rules of the market.
+Lose those prerequisites, or lose some of them, and the robbers, thieves and fraudsters take over. Market demand and consumers stop existing.
 
-If all the above prerequisites are lost, even if only some are lost, robbers, thieves, and fraudsters will flood the land. The so-called market demand and consumers will cease to exist.
+Economics mostly studies what happens inside the market. That habit leads people who study it to overlook the preconditions outside and above the market, and leaves blind spots.
 
-Most of the time, economics focuses on what happens inside the market. This often causes people who study economics, intentionally or unintentionally, to overlook various prerequisites outside and above the market, creating blind spots in their thinking.
+Bitcoin's computational power is a special kind of violence. Bitcoin's cryptography is a special kind of law. Both sit outside the market.
 
-Bitcoin's immense computational power is a form of special violence, and Bitcoin's cryptographic mathematics is a form of special law. These things precisely exist beyond the market.
-
-This is why the more someone claims to be well-versed in economics, the more they may fail to understand Bitcoin. Because Bitcoin has too much, too many things that fall within the blind spots of their thinking.
+Which is why the more thoroughly someone knows economics, the less they may understand Bitcoin. Bitcoin has too much of what falls into their blind spots.
 
 ## Human Demand and Value of Bitcoin
 
-In summary, we have a rough understanding of the origin of demand.
+So, roughly, where demand comes from.
 
-So why do people have a genuine demand for Bitcoin?
+Why is there genuine demand for Bitcoin?
 
-Bitcoin provides an alternative to state violence, competing with it and offering unique protection for property rights. This is an important prerequisite for generating demand and achieving value.
+Bitcoin offers an alternative to state violence, competes with it, and gives property rights a protection nothing else gives. That is the precondition for demand, and for value.
 
-If you can't rob, steal, or cheat, you are left with only the path of fair exchange. Fair exchange allows value to be realized.
+If you cannot rob, steal or cheat, the only road left is fair exchange. Fair exchange is where value gets realised.
 
-Most altcoins cannot compete with high-level violence and instead depend on state violence to exist. Therefore, they cannot become substitutes and competitors for the latter, fail to provide property rights protection beyond state violence, and do not have unique value.
+Most altcoins cannot compete with high-level violence and depend on state violence to exist. So they cannot be a substitute or a competitor, cannot protect property rights beyond what the state already protects, and have no unique value.
 
-Demand begins with the human heart, and seeking comes from strength.
+Demand starts in the human heart. Seeking comes from capability.
 
-Bitcoin, with its indestructible computational power, catalyzes people's needs into demand. Demand further transforms into value, and value further takes shape as price.
+Bitcoin, with computational power that cannot be broken, turns need into demand. Demand becomes value. Value becomes price.
 
-If this chain — need, request, value, price — seems abstract, it is worth reading alongside a more concrete unpacking of [what value actually means](/Crypto/What_is_value), and a practical note on [how large a position Bitcoin deserves](/Crypto/How-much-BTC-should-you-hoard).
+If that chain — need, seeking, value, price — feels abstract, read it next to a more concrete unpacking of [what value actually means](/Crypto/What_is_value), and a practical note on [how large a position Bitcoin deserves](/Crypto/How-much-BTC-should-you-hoard).

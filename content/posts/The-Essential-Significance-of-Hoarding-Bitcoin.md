@@ -11,116 +11,118 @@ aliases:
   - "/Crypto/The-Essential-Significance-of-Hoarding Bitcoin.html"
 ---
 
-The most primitive storage need of humans, similar to squirrels storing pine cones for winter, is an instinctual response to future problems. This instinctual behavior does not require humans to possess such advanced thinking systems in their brains. Squirrels and many other animals can also anticipate the future.
+The most primitive storage instinct humans have is the squirrel burying pine cones for winter. It is a reflex in the face of a future problem, and it does not need a sophisticated brain. Squirrels do it. So do plenty of other animals.
+
 <!--more-->
+
 ## Saving is an instinct, and a bet on the future
 
-The existence of this anticipation is not due to future uncertainty but rather future certainty. Winter will definitely come, food will become scarce, and I will still be alive. If any of these three points were not true, there would be no need to store food today.
+What drives it is not uncertainty. It is certainty. Winter will come. Food will run short. And I will still be alive. Take away any one of those three and there is no point storing anything today.
 
-If I can foresee future problems that are certain to occur, such as losing income due to an economic downturn or losing the ability to work due to old age, but I have confidence in solving these problems, such as having a robust social security system to support me through difficult times, then I would not be inclined to save as much.
+Say I can see a certain future problem — income gone in a downturn, or the ability to work gone with age — and I am confident I can handle it, because there is a strong social security system behind me. Then I save less.
 
-If I have no way of predicting what the future holds, such as during times of war when my family could be wiped out by gunfire tomorrow, then I would also not engage in saving.
+Say I cannot predict anything. War, and my family could be gone tomorrow. I do not save either.
 
-The strong desire for savings arises from the confidence that lies between optimism and pessimism. Optimistic enough to believe that I will still be alive (or at least my genes will exist in another body), and pessimistic enough to think that I might not survive (or not be able to maintain my current standard of living).
+The urge to save lives in the band between optimism and pessimism. Optimistic enough to think I will still be here (or at least that my genes will be, in someone else), pessimistic enough to think I might not be — or might not keep the life I have.
 
-However, saving money, unlike storing food, has a significant difference. Although both stem from the same instinct, they have distinct characteristics. In this article, we use the term "money" to refer to the nature of storing value and the term "currency" to refer to the nature of a medium of exchange. Correspondingly, "money" can be translated as "money" in English, while "currency" can be translated as "currency."
+Saving money is not the same as storing food, though both come from the same instinct. One distinction matters for the rest of this piece: "money" here means the thing that stores value, and "currency" means the thing that circulates as a medium of exchange.
 
-By inventing money as a medium of value, humans have successfully deceived themselves.
+By inventing money as a store of value, humans talked themselves into something.
 
 ## Money is not food: the squirrel thought experiment
 
-Let's imagine I am a squirrel. It is autumn in the year 2023, and I am preparing to store 1,000 pine cones to survive the upcoming winter.
+Suppose I am a squirrel. It is the autumn of 2023 and I need 1,000 pine cones to get through the winter.
 
-If money does not exist, my approach would be to gather 1,000 pine cones and store them safely in a tree hollow to gradually consume during winter, ensuring my survival until spring 2024.
+Without money, I gather 1,000 cones and put them in a hollow tree, eating through the winter until spring 2024.
 
-What if money does exist? Let's assume the squirrels of the squirrel kingdom have reached a consensus and selected shiny gold as their currency. They have cut the gold into standardized small gold blocks as a unit of pricing. One small gold block is called one dollar.
+Now suppose money exists. The squirrels have agreed on shiny gold as currency, cut into standard blocks, one block to the dollar.
 
-In the autumn of 2023, the market price for ten pine cones is one dollar. The price for 1,000 pine cones is 100 dollars.
+In the autumn of 2023, ten pine cones cost a dollar. A thousand cost 100 dollars.
 
-I collect pine cones diligently during this golden autumn and finally gather 1,000 pine cones, which I sell in the market for 100 dollars. Then I store the 100 gold blocks in my tree hollow.
+So I work hard all autumn, gather 1,000 cones, sell them for 100 dollars, and put the 100 gold blocks in my hollow.
 
-Winter arrives as expected. I take my 100 dollars to the market, only to find that there are no pine cones available for purchase.
+Winter comes. I take my 100 dollars to the market and find no pine cones for sale.
 
-The squirrel that saved money, perishes.
+The squirrel who saved money starves.
 
-Clearly, saving money is not equivalent to storing food.
+Saving money is not storing food.
 
-By replacing the storage of food with the act of saving money, we require a higher level of optimism. We need to believe that other individuals have enough surplus goods for exchange. In other words, we not only have confidence in our own survival in the future but also have confidence in the survival of others. Furthermore, we need to believe that others are not just surviving but are living well—at least well enough to have surplus goods for exchange.
+Swapping food storage for money saving demands more optimism than we usually notice. It requires believing that other people will have a surplus to sell. Not just that I survive — that they survive too, and not merely survive but live well enough to have something left over.
 
-An extreme egoist or a fiercely competitive individual who would harm everyone else—if they were to truly embrace their logic—would not save money because they should not hope or expect anyone else, aside from themselves, to survive and live well.
+A pure egoist, someone who would happily harm everyone else, would not save money if they followed their own logic to the end. They cannot hope that anyone else lives well.
 
-In other words, a money-driven, money-obsessed egoist is inherently inconsistent and suffers from a split personality because the only way their hoarded money can be of any use is if others are living well and producing a surplus that they do not need. (Perhaps this also explains why the incidence of mental illness in modern society is reportedly so high, reaching more than 10%?)
+Which makes the money-obsessed egoist a contradiction: their hoard is only useful if other people are thriving and producing a surplus they do not need. (Perhaps this is part of why mental illness is reported at above 10% in modern societies.)
 
-In fact, saving money is fundamentally different from storing food.
+Saving money really is a different act from storing food.
 
-If we freeze today's bread and consume it on March 7th next year, this is standard food storage.
+Freeze today's bread and eat it on March 7th next year: that is storage. The bread is the same bread.
 
-However, if we earn 100 dollars on July 3rd this year and spend it on March 7th next year, what we buy will undoubtedly be freshly baked bread from March 7th, not the bread we baked and stored in the freezer on July 3rd.
+Earn 100 dollars on July 3rd and spend it on March 7th next year: what you eat is bread baked that morning, not the loaf you froze in July.
 
-Storing food preserves its utility value. Saving money preserves only its exchange value.
+Food storage preserves use value. Money saving preserves exchange value.
 
-Similarly, the notion of preserving exchange value in economics is also misleading. If there comes a day when the utility value cannot be reproduced by others in the future, the preserved exchange value (money) cannot be converted back into utility value (bread).
+And the phrase "preserving exchange value" is itself misleading. If nobody can reproduce the use value later, the money cannot be turned back into bread.
 
-In reality, the so-called preservation of exchange value is merely a quantification of human altruism: today, I am willing to dedicate additional labor beyond what is necessary to satisfy my own needs to fulfill the needs of others. I do so with the expectation that, one day in the future, when I lose the conditions or ability to work, others will dedicate additional labor to meet my needs, allowing me to continue living the life I desire without immediate demise.
+What we call preserving exchange value is really a measure of human altruism. Today I put in labour beyond what I need, to meet someone else's need. I do it because one day, when I lose the conditions or the capacity to work, I expect others to put in labour for me — enough that I keep living the way I want instead of dying.
 
-It is evident that exchange value and the emergence of money and currency occur only when productivity exceeds the level of self-sufficiency and generates surplus. This surplus enables the creation of exchange value and the emergence of money and currency.
+Exchange value, money and currency only appear once productivity rises above self-sufficiency and produces a surplus.
 
-As productivity continues to advance, the standard for detaching oneself from labor can transition from losing labor conditions or labor capacity to losing labor necessity. We refer to this as "retirement" or "financial freedom."
+As productivity keeps rising, the line where you can stop working moves. It used to be losing the conditions or the capacity to work. Now it can be losing the necessity to work. We call that retirement, or financial freedom.
 
-Why are humans willing to dedicate excessive labor for altruism and mutual assistance? It is not because humans are highly capable.
+Why will people put in labour beyond their own needs, for strangers? Not because humans are capable.
 
 ## Why money forces cooperation between strangers
 
-On the contrary, it is because humans are individually incompetent.
+The opposite. Because each of us alone is incompetent.
 
-Imagine if John possesses superhuman abilities and can handle everything without the help of any other humans. In that case, John would have no need to acquire (human) money and savings to exchange for assistance. Moreover, he would not care about the life or death of others—just as he does not care about the life or death of ants.
+Imagine John with superhuman powers, able to do everything without another human being. John has no reason to want money, and no reason to care whether anyone else lives or dies — any more than he cares about ants.
 
-It is precisely because John, you, me, and every individual are so incapable that we cannot even eat a meal or wear clothes without relying on the efforts of others. Without the assistance of others, we would be unable to survive. Therefore, each person needs altruism and must dedicate labor beyond what is necessary to maintain the functioning and continuation of human society.
+The reason John, you, me and everyone else need each other is that none of us can eat a meal or put on clothes alone. Without other people we do not survive. So everyone has to be altruistic, has to work beyond their own needs, or the whole arrangement stops.
 
-However, humans tend to recognize their self-interest while overlooking their altruistic nature. If I give my bread to John on July 3rd, and on March 7th next year when I am hungry, I expect Li to give me a loaf of bread, Li would firmly refuse. Li only recognizes his own self-interest. Giving me a loaf of bread for no reason contradicts Li's self-interest.
+But people see their self-interest and miss their altruism. I give John my bread on July 3rd. On March 7th, hungry, I expect Li to give me a loaf. Li refuses. Li only sees his own interest, and handing me bread for nothing goes against it.
 
-Thus, I need to employ a deception. I offer Li something of no utility value in exchange for the bread he holds. This something is currency.
+So I need a trick. I offer Li something with no use value in exchange for the bread. That something is currency.
 
-Currency combines self-interest and greed, giving rise to altruism and mutual assistance as a miraculous catalyst. Its catalytic principle is to induce excessive labor and produce surplus goods.
+Currency fuses self-interest and greed and turns them into altruism — a catalyst. It works by inducing labour beyond need, and so producing surplus.
 
-This system of cooperation based on money and currency is powerful, but it has two bugs:
+The system runs. It has two bugs.
 
 ## Two bugs in the money system, and Bitcoin's answer
 
-The first bug lies in the aspect of excessive labor. When humans engage in extensive division of labor, it becomes impossible for us to determine the boundary between necessary and excessive labor. This creates an opportunity for cunning individuals to monopolize these surplus products. Thus, capitalism emerged.
+The first is in that excess labour. Once the division of labour is extensive enough, nobody can say where necessary labour ends and excess labour begins. That gap is an opening for the cunning to take the surplus for themselves. Capitalism came out of it.
 
-The essence of capitalism is to create surplus products through the stimulation of excessive labor using money and then allow a small group of people to possess these surplus products.
+Capitalism, at bottom, uses money to stimulate excess labour, produce a surplus, and then let a small group hold that surplus.
 
-To this day, humanity still does not know how to fix this bug without eliminating the motivation for excessive labor and hindering the production of more surplus products. Many attempts to address the issue of wealth concentration end up eliminating excessive labor as well, resulting in a regression of productivity.
+We still do not know how to fix this bug without killing the motive for excess labour and slowing the production of surplus. Most attempts to deal with concentrated wealth also killed the excess labour, and productivity went backwards.
 
-The second bug lies in the creation of money or currency. If anyone, whether it is an individual, a group, or all people, can create money without any constraints or with artificial constraints that are not based on natural, intrinsic factors, it may lead to hidden exploitation. This is because creating exchange value out of thin air will inevitably diminish the exchange value of existing currency.
+The second bug is in the creation of money itself. If anyone — a person, a group, or everyone — can create money with no constraint at all, or with constraints that are artificial rather than grounded in something natural, there is hidden exploitation in it. Creating exchange value out of nothing dilutes the exchange value already out there.
 
-As long as the creation of money is not subject to absolute constraints beyond human will, it can be considered "arbitrary"—following the will of certain individuals. Those who provide the artificial constraints also possess their own will, and the creation of money is guided by these constraints. Though it may have nominal limitations, it is still a form of "arbitrary" creation.
+Unless the creation of money is bound by something beyond human will, it is arbitrary — it follows someone's will. Whoever sets the artificial constraint has a will of their own, and the money is created according to it. Nominal limits or not, that is arbitrary creation.
 
-The U.S. dollar is an example of a currency that is subject to "arbitrary" creation. Its constraint is the debt ceiling imposed by a group of people representing Americans in Congress. Compared to the world's population of 7 billion, this is a typical case where a few individuals provide artificial constraints that determine the creation of currency. Hence, the creation of the U.S. dollar can be considered arbitrary, following the will of the American people.
+The dollar is an example. Its constraint is the debt ceiling, set by a group of people in Congress representing Americans. Against a world population of 7 billion, that is a small group setting artificial constraints on the creation of currency. Which makes dollar creation arbitrary, following the will of Americans.
 
-Of course, the top-level governance structure of the United States is relatively responsible. Responsible in a sense that they ensure Americans have enough to eat while others can have a share of the benefits.
+The American governing structure is, to be fair, comparatively responsible — responsible in the sense of making sure Americans eat while others get a share.
 
-Keynes was undoubtedly a genius. Keynes proposed using the second bug to solve the first bug. This is the legendary "fighting fire with fire" strategy.
+Keynes was a genius, no question. He proposed using the second bug to fix the first. Fighting fire with fire.
 
-However, in this world, only the United States has the ability to control and effectively utilize the second bug. In the face of deep-rooted global economic crises, the United States, with control over the printing of dollars, possesses unparalleled capability to implement Keynes' "fighting fire with fire" treatment and rescue itself from an imminent collapse.
+Only the United States has the power to actually control and use the second bug. Faced with a deep global crisis, the country that controls the printing of dollars can run Keynes's treatment and pull itself back from the edge.
 
-This is the incredible and unimaginable Modern Monetary Theory (MMT)—printing money to save the economy. Essentially, MMT involves exploiting everyone (globally) to save everyone (Americans and their allies).
+This is Modern Monetary Theory (MMT): print money to save the economy. It is hard to imagine until you watch it happen. At bottom, MMT exploits everyone, globally, to save everyone — meaning Americans and their allies.
 
-This brings to mind what Hobbes, the author of "Leviathan," said: "War of all against all" (although he wasn't referring to this matter).
+It brings to mind Hobbes, who wrote "Leviathan," and the war of all against all. He was not talking about this.
 
-A pacifist is unwilling to use one poison to cure another. Instead, they propose using the method of radical reform.
+A pacifist will not use one poison to cure another. They propose radical reform instead.
 
-By removing the bone of currency over-issuance, the poison of economic bugs can be cured.
+Pull out the bone of over-issuance, and the poison of the economic bug is cured.
 
-They invented Bitcoin, which relies solely on natural rules (such as [Proof of Work](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition)) to constrain and regulate its creation. It cannot be arbitrarily over-issued, and its total supply is fixed.
+So they invented Bitcoin, which relies only on natural rules — [Proof of Work](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition) among them — to constrain its own creation. It cannot be over-issued at will, and the total is fixed.
 
-This person is Satoshi Nakamoto.
+That person was Satoshi Nakamoto.
 
-For all of humanity to save and assist each other better, we need better tools—tools that are not manipulated by third parties, even if those parties are skillful and adept, like [Federal Reserve](/Crypto/The-Feds-Swan-Song) Chairman Powell—tools that can better cope with future changes.
+For humanity to save and help each other better, we need better tools. Tools no third party can manipulate, however skilful that party is — [Federal Reserve](/Crypto/The-Feds-Swan-Song) Chairman Powell included. Tools that can take the future as it comes.
 
 ## The essential significance
 
-The essence of hoarding Bitcoin lies in this fundamental significance.
+The point of hoarding Bitcoin is exactly this.
 
-If the argument above holds, the practical follow-up question is simply how much to hold — which is what [this sizing framework](/Crypto/How-much-BTC-should-you-hoard) tries to answer, and why [value itself needs unpacking](/Crypto/What_is_value) before any target makes sense.
+If the argument holds, what follows is practical: how much to hold. That is what [this sizing framework](/Crypto/How-much-BTC-should-you-hoard) tries to answer, and why [value itself needs unpacking](/Crypto/What_is_value) before any target makes sense.

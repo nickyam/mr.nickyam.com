@@ -10,46 +10,46 @@ tags:
 url: "/Crypto/Bitcoin_during_the_bear_market"
 ---
 
-Overnight, Bitcoin continues to consolidate above the 30k level. Looking at the weekly chart, the previous day's court ruling regarding XRP, which obtained a 2/3 non-security designation, turned out to be a mere "show of empty positivity." It further depleted the market's strength and brought everything back to square one, continuing the trend of slight decline. Short-term speculators have been repeatedly washed out, while long-term hodlers are unable to sell. Market liquidity is drying up, yet there is a lack of substantial catalysts for a significant change, resulting in the current awkward situation.
+Bitcoin held above $30k overnight. On the weekly chart it is the same picture: still consolidating. The day before, the court ruling on XRP, which came with a two-thirds non-security designation, had looked like a reason to buy. It wasn't. The rally came back out, the drift resumed, and the market ended up roughly where it started. Short-term speculators keep getting washed out. Long-term holders won't sell. Liquidity is draining and no catalyst is large enough to change the picture. That is the awkward part: no bid, no trigger, no direction.
 
 <!--more-->
 
 ## The dollar cycle and the Cantillon effect
 
-Regarding the harvesting of the US dollar in the global circulation, there are additional explanations in the internal reference material. Due to the Cantillon effect, every round of the circulation cycle brings pain to the world where liquidity is destroyed, while the United States emerges as the winner, gaining fresh dollars. The key issue is that all of this is man-made, not natural.
+There is more on the harvesting of the dollar in global circulation in the internal reference material. The Cantillon effect does most of the work: each turn of the cycle drains liquidity from everywhere else, and the United States ends up holding the fresh dollars. The point worth keeping is that none of this is natural. It is engineered.
 
-In the cycle of US dollar circulation, what is the position of Bitcoin? Does it belong to the world or to the United States? How does it benefit or suffer at the beginning and end of the expansionary cycle, and at the beginning and end of the contractionary cycle?
+So where does Bitcoin sit in that circulation — with the world, or with the United States? And how does it behave at the start of an expansion, at the end of one, at the start of a contraction, at the end of that?
 
-The [Federal Reserve](/Crypto/The-Feds-Swan-Song) is the source of liquidity. The liquidity injected by the Federal Reserve flows into the United States through various channels and then spreads to the rest of the world. The United States can be seen as a small pond, while the world represents a larger reservoir. Of course, due to the United States' position as the world's largest economy, its pond holds a significant share compared to the rest of the world.
+The [Federal Reserve](/Crypto/The-Feds-Swan-Song) is where the liquidity comes from. It flows out into the United States first, then spreads to everyone else. Think of the US as a small pond and the world as a larger reservoir behind it. The pond is small only in relative terms; as the largest economy, it holds a large share of the water.
 
-How does the Federal Reserve create liquidity? Through the Treasury Department. The Treasury Department issues debt, and the Federal Reserve provides liquidity by injecting money into the system. This is the mechanism for issuing debt-based US dollars.
+The Fed does not create the liquidity by itself. The Treasury issues debt, the Fed buys it, and money enters the system. That is how a dollar backed by debt gets issued.
 
 ## The four phases of one full cycle
 
-At the beginning of an expansionary cycle, institutions that have access to US dollars go on a buying spree worldwide. Asset prices soar, surpassing the performance of the US stock market. The US stock market, however, faces pressure due to capital outflows.
+At the start of an expansion, whoever has access to dollars buys everything, everywhere. Asset prices outside the US outrun the US stock market, which suffers from the outflow.
 
-Towards the end of the expansionary cycle, global asset prices have become inflated, and the US stock market has experienced significant gains. Excessive liquidity floods the entire world. It's a moment of celebration for asset prices, and everyone believes in an eternal bull market.
+By the end of the expansion, global asset prices are inflated, the US market has caught up, and liquidity is sloshing through everything. Everyone believes the bull market is permanent.
 
-At this point, the Federal Reserve begins to taper its liquidity injections, as it did towards the end of 2021.
+Then the Fed starts to taper, as it did in late 2021.
 
-At the beginning of a tightening cycle, not everyone realizes the situation immediately, and the impact of interest rate hikes directly affects the global economy. No matter how strong the leverage appears, it can be broken by high interest rates. The world experiences a synchronized deleveraging process, leading to a sharp decline in asset prices.
+At the start of tightening, not everyone sees it yet. Rate hikes hit the global economy directly, and no amount of leverage survives high enough rates. The world deleverages at once, and asset prices fall hard.
 
-At the end of a tightening cycle, due to the siphoning effect created by the pump (Federal Reserve) on the global pool, the outflow from the world pool actually has a certain regenerative effect on US assets, such as the US stock market. The market exhibits a divergence, with the world experiencing a challenging environment while the US maintains its favorable position.
+At the end of tightening, the pump has been pulling water out of the global pool long enough that the outflow starts working in reverse for US assets. The US stock market recovers while the rest of the world is still in trouble. The two diverge.
 
-Furthermore, we have seen in the events that unfolded at the beginning of 2023 that the entire system is subject to significant human intervention. When the Federal Reserve failed to control the outflow of water and encountered stubborn players in the global pool, the water drawn was insufficient to support the bleeding of the US capital market, resulting in the collapse of the US banking industry. In such a situation, what could be done? The intertwined nature of the Federal Reserve and the Treasury Department within this system became evident. Powell and Yellen swiftly took action, jointly expanding the balance sheet and providing targeted liquidity injections to the US banking system. Additionally, the Federal Reserve quickly introduced the "BTFP" tool, a nuclear-level instrument that provided full endorsement to the US banking system through central bank credit.
+Early 2023 showed how much of this is human. The Fed pulled water and found stubborn players holding the global pool shut. What came back was not enough to cover the bleeding in the US capital market, and the regional banks went under. Powell and Yellen moved together, expanding the balance sheet and aiming liquidity straight at the banking system. The BTFP was rolled out within days: a nuclear-grade instrument that put central bank credit behind every bank in the country.
 
-Without delving into the causes and manipulations behind these facts, what we want to explore is which pool Bitcoin, as a new category of asset, will float in: the United States or the entire world?
+Set aside who did what and why. The question here is which pool Bitcoin floats in — the American one, or the world's?
 
 ## Which pool does Bitcoin float in?
 
-If Bitcoin floats in the US pool, it would exhibit a pattern of initial decline during the expansion phase, a surge at the end of the expansion, a sharp decline at the beginning of the contraction, and a rise at the end of the contraction.
+If it is the US pool, the pattern should be: down at the start of an expansion, up hard at the end of it, down hard when tightening begins, up again at the end of tightening.
 
-If Bitcoin floats in the global pool, it would follow a tide of rise, rise, fall, fall in accordance with the US dollar cycle (please note that the order we discuss here is expansion-contraction, which is reverse to the order discussed on Twitter, contraction-expansion).
+If it is the global pool, it should follow the dollar tide one for one — up, up, down, down, in the order expansion then contraction. The order matters. A good deal of the discussion on Twitter runs it backwards, contraction first.
 
-Currently, we are at the end of the contraction phase, with the world still experiencing the painful scarcity of liquidity, while the US stock market has already displayed a vibrant scene of prosperity. As for Bitcoin, it has long emerged from the swamp of $16k in December 2022, crossing the watershed of $30k. However, Bitcoin is not as favorable as the US stock market. Bitcoin is half in the US and half in the world.
+Right now we are at the end of a contraction. The world is still short of liquidity; the US stock market is already making new highs. Bitcoin left the $16k swamp back in December 2022 and crossed the $30k watershed, but it has not kept pace with US equities. That is what half-and-half looks like.
 
-Perhaps this is why the CEO of [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin), Larry Fink, has been emphasizing that Bitcoin is international. It is neither American nor foreign—it is international.
+Which may be why Larry Fink, the CEO of [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin), keeps calling Bitcoin international. Not American, not foreign. International.
 
-If the Bitcoin spot ETF, which provides access to the US financial capital market, is approved and listed, connecting the pipeline of Bitcoin with the flow of water from the US pool, it would undoubtedly subject Bitcoin to greater buoyancy from the US pool.
+If the spot ETF is approved and listed, it opens a pipe between the Bitcoin market and the US pool. Bitcoin would then take more of its buoyancy from the American side and less from the world's.
 
-The mechanics of that dollar cycle — how liquidity is created, exported, and pulled back — are covered in more depth in [the story of the Fed's turn at the top of the cycle](/Crypto/The-Feds-Swan-Song). For a later look at how this plays out in price, see [why falling less than tech stocks is not the same as decoupling](/Crypto/Bitcoin-Lower-Drawdown-Not-Decoupling).
+The mechanics of that cycle — how liquidity is created, exported, and pulled back — are set out in [the story of the Fed's turn at the top of the cycle](/Crypto/The-Feds-Swan-Song). For what it means at the price level later on, see [why falling less than tech stocks is not the same as decoupling](/Crypto/Bitcoin-Lower-Drawdown-Not-Decoupling).
