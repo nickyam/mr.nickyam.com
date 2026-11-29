@@ -10,48 +10,48 @@ tags:
 url: "/Crypto/What_kind_of_mistakes_should_never_be_made_in_the_cryptocurrency_market"
 ---
 
-If you followed the investment advice of the [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin) CEO and went long on Bitcoin yesterday, you would have probably learned your lesson from the market today.  Today, let's take a look at how Levermore, more than a hundred years ago, fell victim to trusting the views of the big shots and ended up losing money.
+If you took the [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin) CEO's advice yesterday and went long Bitcoin, today's market has probably taught you something. So let's look at how Livermore, more than a hundred years ago, trusted the big shots and lost his money.
 
 <!--more-->
 
 ## Why expert advice fails in investing
 
-We all know that in most fields, to excel at something, you need guidance from experts and masters, often needing to follow their instructions completely. You seek a doctor when you're sick, a lawyer when you're dealing with legal matters, and a mechanic when your car breaks down.
+In most fields you need a master. You go to a doctor when you are sick, a lawyer when you are in trouble, a mechanic when the car breaks down. Following instructions is how you get good.
 
-But in the investment industry, this rule doesn't apply. Investing is not like seeking medical treatment, fighting a legal battle, or fixing a car; authority and experience don't necessarily equate to being correct. Even today's stock market legends like [Warren Buffett](/Crypto/Buffett_Outperforms_Bitcoin) and Charlie Munger cannot predict the past and future of Bitcoin.
+Investing does not work that way. It is not medicine, litigation or a broken engine. Authority and experience do not make a person right. [Warren Buffett](/Crypto/Buffett_Outperforms_Bitcoin) and Charlie Munger, the best of their generation, cannot tell you the past or the future of Bitcoin.
 
-Buffett expressed doubts about Bitcoin as early as 2014 in an interview, stating, "Personally, I would stay away from it. I would never have anything to do with it. I would not encourage it. I would not believe it. It's a mirage basically."
+Buffett was doubtful back in 2014: "Personally, I would stay away from it. I would never have anything to do with it. I would not encourage it. I would not believe it. It's a mirage basically."
 
-If you were an early Bitcoin investor in 2014 and followed the advice of the world's most successful investor, you would have probably left the cryptocurrency market long ago, missing out on many opportunities to make money. In 2018, Buffett reiterated his negative views on Bitcoin at the Berkshire Hathaway annual shareholders meeting, calling it "rat poison" and stating that it has no intrinsic value.
+An early Bitcoin investor in 2014 who took the most successful investor alive at his word would have left the market and missed everything after. In 2018, at the Berkshire Hathaway annual meeting, Buffett called Bitcoin "rat poison" and said it produces nothing.
 
-Another partner of his, Charlie Munger, vehemently criticized cryptocurrencies, referring to investors as "idiots" and calling investing in Bitcoin extremely foolish.
+Munger went further, calling crypto investors idiots and the whole business extremely foolish.
 
-I have witnessed many similar real-life examples around me. For instance, someone in 2017 intended to buy Bitcoin after listening to my audio, but then they heard a famous economist, Lang Xianping, saying Bitcoin was worthless and a typical Ponzi scheme, just like the Tulip Mania. So, they unquestioningly believed this economist's words and missed out on the significant bull market of 2017.
+I have watched this happen to people around me. In 2017 a friend meant to buy Bitcoin after hearing an audio of mine, then heard the economist Lang Xianping call it worthless, a Ponzi on the scale of the tulip mania. He believed the economist and sat out the 2017 bull run.
 
-There are many similar examples. Even if you are the CEO of a listed company or the founder of a particular cryptocurrency, holding all the information about your company, or even a Nobel laureate in economics who understands the principles of economic operations, you may not necessarily make money in the investment market. That's because the market has its own logic, and if you think you can make money simply by relying on bull markets and advice from big shots, or by relying on so-called insider information, you are simply daydreaming.
+It is not only them. You can be the CEO of a listed company with every internal document in hand. You can be the founder of a coin. You can hold a Nobel in economics and understand how economies work. You can still lose money. The market has its own logic, and believing that a bull market, a big name, or a piece of inside information will do the work for you is daydreaming.
 
-Levermore suffered bankruptcy because of relying too much on the views of authority figures. In 1907, Levermore made a fortune by shorting cotton futures, earning him the title of the new "Cotton King." At that time, the well-established "Cotton King" Thomas invited him to meet and proposed collaboration. Thomas, who had been in the cotton market for many years, was famous among cotton traders worldwide, much like Vitalik Buterin in the cryptocurrency world today.
+Livermore went bankrupt from leaning on authority. In 1907 he made a fortune shorting cotton futures and was crowned the new Cotton King. Thomas, the old Cotton King, invited him to meet and proposed they work together. Thomas had been in cotton for years and was known to traders everywhere the way Vitalik Buterin is known in crypto now.
 
-Even though Levermore was already quite capable, he approached Thomas like a fan meeting an idol. However, their views on the future trend of cotton futures were opposite. In Levermore's eyes, Thomas was intelligent and sincere, treating him like a friend. So, he decided to change his trading strategy, thinking that Thomas must know better. As a result, he lost all the millions of dollars he had previously made, adding another chapter of personal bankruptcy.
+Livermore was already good. He still walked in like a fan meeting an idol. They disagreed about where cotton was going. Thomas struck him as intelligent and sincere, a friend. So Livermore changed his position, on the assumption that Thomas must know better. He gave back the millions he had made, and went bankrupt again.
 
-This shows that while experts and authorities can provide advice, they won't take responsibility for your wallet. If you blindly trust authority figures, you will lose your own judgment. Even if you make money, you won't know how you made it, and you might end up losing even more.
+An expert can give you advice. An expert will not take responsibility for your money. Trust authority blindly and you lose your own judgement; if you make money you will not know why, and you are likely to give it back and more.
 
 ## Can insider information save you? No.
 
-Now that we understand that we shouldn't listen to authorities, let's discuss whether we can rely on insider information. People often say that the capital market is a battlefield of information, where information represents opportunities and money. For example, if a small token has significant positive news, its price will rise. If you can access that information before it's publicly announced, you can buy in advance and wait to make money, right? The reality is quite different.
+So authority is out. What about inside information? The capital market is supposed to be a battlefield of information, where information is money. A small token has good news coming, the price will rise, and if you hear it before the announcement you buy early and wait. In practice, no.
 
-Let's not even consider that using insider information for profit is illegal in today's compliant financial markets, which can result in fines and imprisonment. Even in times when insider trading was not illegal, Levermore refused to listen to any hearsay or inside rumors. Even if a friend told him the news sincerely, even if the friend put all his assets on the line, there was no guarantee that the information was reliable.
+Set aside that insider trading is illegal in any regulated market and can mean fines or prison. Even when it was legal, Livermore would not listen to rumours. A friend could tell him in perfect sincerity, with his own money on the line, and it still proved nothing.
 
-Why is that? Firstly, the insider information you receive is likely to be false. If a stock has good news, why would someone spreading the news not keep it to themselves and make a significant profit? There are often internal interest groups in the market that spread malicious false information, aiming to sell stocks at inflated prices to small and medium-sized investors. Some people still believe it and bet their fortune.
+Why not? Because the information you get is probably false. If a stock has good news, why would the person telling you not keep it and buy? Markets have interest groups whose business is spreading false good news so they can sell at inflated prices to smaller investors. People still believe it and bet everything.
 
-Secondly, even if the information is true, it's difficult to profit from it when you receive it. For example, when a company's business performance improves, and its revenue increases, insiders will know this earlier. However, will they immediately release the good news? Insiders will withhold positive news, waiting to buy enough shares before announcing it, so they can profit from it.
+And when the information is true, it is hard to profit from. A company's numbers improve and the insiders know first. Do they announce it? No. They hold the news, buy what they need, and announce afterwards.
 
-Thirdly, insiders will only tell you when to buy, but they won't tell you when to sell. Whether it's true or false news, whether you find out early or late, you still rely on others without having your own method of making money. Even if you make money in the short term, you will lose it in the long run.
+And insiders tell you when to buy, never when to sell. True or false, early or late, you are still borrowing someone else's judgement instead of having a method. You may make money for a while. You will lose it.
 
-Levermore himself did not listen to insider information, but his wife fell victim to it. The president of a company, pretending to be mysterious, told Levermore's wife that their company had significant positive news, and the stock would definitely rise. He claimed to only share this information with her because he respected her. He expected Levermore's wife to tell her husband. With the financial resources and influence of the "Stock Market Guru," the stock price would rise even higher, and he could benefit from it. However, his plan went wrong. Levermore's wife had just made a small fortune and wanted to make some extra money without her husband knowing. Unfortunately, within a few days, she lost all the money, and that's when she had to tell her husband. Levermore couldn't help but cry and laugh because it was the same stock he had shorted, and he had already predicted a major decline.
+Livermore himself ignored inside information. His wife did not. The president of a company told her, with an air of mystery, that his stock had big news coming and would certainly rise. He said he was telling only her, out of respect, expecting her to pass it to her husband — and with the Stock Market Guru's money and name behind it, the price would go higher still. The plan failed. She had just come into some money and wanted a little more without telling him. Within days it was gone, and she had to confess. Livermore laughed and cried: it was the same stock he had shorted, and he had already called the collapse.
 
-It seems that this is the difference between the stock market guru's wife and the stock market guru himself. One listens to authority and insider information, while the other only trusts their own judgment.
+That is the difference between the guru and the guru's wife. One listens to authority and tips. The other trusts his own reading.
 
-So, today, the two market trading rules we discussed are lessons and teachings that Levermore summarized more than a hundred years ago. If we can understand this principle earlier, we can at least avoid some detours.
+Both rules were written down by Livermore more than a hundred years ago. Learn them early and you skip a few detours.
 
-The broader version of this warning — that markets punish anyone who substitutes someone else's judgment for their own — is the same theme behind [why solid analysis still misses the crowd](/Crypto/The-Worlds-Frenzy-Beyond-AI-Imagination), and a useful counterweight is [the case for Buffett's approach, honestly weighed](/Crypto/Buffett_Outperforms_Bitcoin). 
+The broader version of the warning — markets punish anyone who substitutes someone else's judgement for their own — is the theme behind [why solid analysis still misses the crowd](/Crypto/The-Worlds-Frenzy-Beyond-AI-Imagination). For the other side of the ledger, [the case for Buffett's approach, honestly weighed](/Crypto/Buffett_Outperforms_Bitcoin).
