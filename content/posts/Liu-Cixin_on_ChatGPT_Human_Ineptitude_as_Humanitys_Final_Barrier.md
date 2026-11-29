@@ -44,7 +44,7 @@ However, on the other hand, we cannot ignore the impact of the development of ar
 
 First and foremost, the most obvious point is that artificial intelligence may replace a significant number of "human jobs," which goes against our previous predictions.
 
-Translation: Previously, our predictions suggested that artificial intelligence would primarily replace jobs that involve simple or repetitive tasks. However, it appears to be the opposite now. Artificial intelligence may first replace jobs that require high intelligence and advanced levels of education, such as doctors, teachers, stockbrokers, and so on. This includes the possibility of writers being replaced as well.
+Previously, our predictions suggested that artificial intelligence would primarily replace jobs that involve simple or repetitive tasks. However, it appears to be the opposite now. Artificial intelligence may first replace jobs that require high intelligence and advanced levels of education, such as doctors, teachers, stockbrokers, and so on. This includes the possibility of writers being replaced as well.
 
 Therefore, the impact of artificial intelligence on the development of the entire human world is profound. If we look at a higher level, artificial intelligence may have significant effects on many fundamental aspects of our world. It can greatly influence cultural arts, literature, human creativity, and our understanding of the world, potentially leading to a redefinition of these aspects.
 

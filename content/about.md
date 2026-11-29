@@ -19,9 +19,9 @@ Most of what I publish falls into four areas:
 
 ## Why "East Tells West"
 
-China, Hong Kong, Singapore and the wider Asian market are not a footnote to the crypto story; at times they have been the story. Regulation, mining, exchanges, capital flows and the mood of retail traders all look different from here than they do from a desk in New York or London. Much of what I publish starts from a Chinese-language source, report or conversation, and tries to explain it accurately to an English-speaking reader — including the parts a translated headline would flatten or miss.
+China, Hong Kong, Singapore and the wider Asian market are not a footnote to the crypto story; at times they have been the story. Regulation, mining, exchange failures, capital flows and the mood of retail traders all look different from here than they do from a desk in New York or London — and the English coverage often arrives late, or arrives with the local politics filed off.
 
-That is the idea behind the tagline: not translation for its own sake, but context one side of the world rarely gets about the other.
+That gap is the reason this site exists. East tells west, but only after the reading is done.
 
 ## How I work
 
