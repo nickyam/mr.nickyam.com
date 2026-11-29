@@ -10,31 +10,30 @@ tags:
 url: "/Crypto/Stablecoins_A_Lucrative_Business_Opportunity"
 ---
 
-Earlier this month, Tether, the leading stablecoin issuer by market capitalization, released its first-quarter [reserve](/Crypto/Full-Reserves-Still-Fear-a-Bank-Run/) and profit data. It's not just impressive; it's exceptionally impressive. Let's take a look at a few highlights:
+Earlier this month Tether, the largest stablecoin issuer by market capitalisation, published first-quarter figures for its [reserve](/Crypto/Full-Reserves-Still-Fear-a-Bank-Run/) and its profit. Impressive is not the word. A few highlights.
 
 <!--more-->
 
-1.  The net profit for the first quarter was $1.48 billion, more than double the profit from the fourth quarter of 2022! To put it in perspective, the renowned asset management company [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin) had a net profit of only $1.16 billion in the first quarter, with nearly 20,000 employees. How many employees does Tether have globally? Probably only around one or two hundred.
-    
-2.  The issuance of USDT increased from $66 billion to over $82 billion. The primary reserve assets are U.S. Treasury bonds, accounting for over $53 billion (over 64%). They significantly reduced their bank deposits from $5.3 billion to $481 million. (One can only say that Tether made a swift move during the banking crisis!)
-    
+1. Net profit of $1.48 billion for the quarter, more than double the fourth quarter of 2022. For scale: [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin), with close to 20,000 employees, made $1.16 billion in the same quarter. Tether's global headcount is probably one or two hundred.
 
-While the [Federal Reserve](/Crypto/The-Feds-Swan-Song) bears the risk of bank failures and desperately raises interest rates to fight inflation, Tether made a bold move by buying U.S. bonds at a discount. The more interest the Federal Reserve raises, the more profit Tether receives, and the interest becomes mere surplus. Tether, holding a substantial amount of low-priced, high-yielding U.S. bonds, has become a significant beneficiary of this forced liquidity injection.
+2. USDT issuance went from $66 billion to over $82 billion. The bulk of the reserve is US Treasuries, more than $53 billion of it, over 64%. Bank deposits were cut from $5.3 billion to $481 million. Tether moved fast while the banks were failing.
+
+While the [Federal Reserve](/Crypto/The-Feds-Swan-Song) carries the risk of bank failures and raises rates to fight inflation, Tether bought Treasuries at a discount. Every hike the Fed delivers raises Tether's income, and the interest is pure surplus. Holding a large position in cheap, high-yielding US paper makes Tether one of the biggest winners from this forced liquidity injection.
 
 [![](https://yun.nickyam.com/file/4e896b1079c7bffcf6928.jpg)](https://yun.nickyam.com/file/4e896b1079c7bffcf6928.jpg)
 
-3.  On the 17th, Tether announced that starting in May, it would allocate up to 15% of its profits to "buy the dip" in Bitcoin!
+3. On the 17th Tether said that from May it would put up to 15% of profits into buying bitcoin on dips.
 
-Assuming they can maintain their profit level, with a first-quarter profit of $1.48 billion over three months, that's approximately $493 million per month. 15% of that is $74 million. Based on the average purchase price of Bitcoin at $28,000, that's over 2,600 Bitcoins per month. How many Bitcoins can miners produce in a month? Each block yields 6.25 Bitcoins, which amounts to 900 Bitcoins per day or 27,000 Bitcoins per month. So, Tether alone can purchase around 10% of the monthly increase.
+At the current run rate — $1.48 billion over three months, about $493 million a month — 15% is $74 million. At an average purchase price of $28,000 that is over 2,600 bitcoin a month. Miners produce 6.25 bitcoin a block, 900 a day, 27,000 a month. Tether alone would absorb around 10% of the new supply.
 
-The game is about to get interesting. With the Federal Reserve maintaining high interest rates, they are providing Tether with a higher risk-free rate, allowing Tether to profit significantly from seigniorage. After all, Tether doesn't have to pay a penny in interest to USDT holders, while the Federal Reserve offers an interest rate as high as 5%. If Tether's reserves available for capturing this interest rate differential amount to $50 billion, that's a solid $2.5 billion in revenue.
+The game gets interesting here. As long as the Fed keeps rates high, Tether gets a higher risk-free rate and earns a great deal from seigniorage. It pays USDT holders nothing; the Fed pays 5%. On $50 billion of reserves earning that spread, the revenue is a solid $2.5 billion.
 
-If we look back at Tether's reserve composition during the bullish market two years ago when the Federal Reserve lowered interest rates and flooded the market while the US dollar weakened, we'll find that just two years ago, their primary assets were commercial papers, with Treasury bills accounting for only 2.94% of their liquid assets.
+Look back two years, to the bull market when the Fed was cutting and flooding and the dollar was weak: the main asset was commercial paper, and Treasuries were 2.94% of liquid assets.
 
 [![](https://yun.nickyam.com/file/e172ad586c38feeca795c.png)](https://yun.nickyam.com/file/e172ad586c38feeca795c.png)
 
-The Federal Reserve's interest rate hikes caused Silicon Valley Bank to collapse and nearly killed USDC. SEC regulation dealt a heavy blow to Paxos. Meanwhile, the opaque Tether mastered countercyclical adjustments and made a fortune in silence.
+The Fed's hikes broke Silicon Valley Bank and nearly killed USDC. SEC enforcement hit Paxos hard. And opaque old Tether ran a countercyclical adjustment and made a fortune without saying anything.
 
-Small and medium-sized banks in the United States hoard Treasury bonds. When the Federal Reserve raises interest rates, they struggle with their liabilities and many go bankrupt. Tether, on the other hand, hoards Treasury bonds, so when the Federal Reserve raises rates, it's like giving Tether free money. Tether claims to have $81.8 billion in reserves, exceeding the required amount by $2.44 billion. Excess reserves? Why worry? However, upon closer examination, not all of the $81.8 billion can be immediately liquidated. But can individual holders of USDT worldwide collectively squeeze Tether like they did with Silicon Valley Bank? It's unlikely. That's the brilliance of Tether.
+Small and medium banks in the United States sit on Treasuries, and when rates rise their liabilities crush them and many fail. Tether sits on Treasuries, and when rates rise it is free money. Tether claims $81.8 billion in reserves, $2.44 billion above what it needs. Excess reserves, so why worry. Look closer and not all of the $81.8 billion can be liquidated at once. But can USDT holders around the world coordinate a run the way depositors did at Silicon Valley Bank? Unlikely. That is the clever part.
 
-Stablecoins are an excellent business, but they require exceptional asset management skills to withstand turbulent times without collapsing.
+Stablecoins are a superb business. They also demand exceptional asset management to come through a bad year without breaking.

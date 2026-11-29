@@ -11,38 +11,38 @@ tags:
 url: "/Crypto/The_Scarcer_Ability_Asking_the_Right_Questions"
 ---
 
-Overnight, Bitcoin experienced slight fluctuations around $30,000, while UNI steadily rose and is now close to $6.
+Overnight bitcoin drifted around $30,000. UNI climbed steadily and is near $6.
 
-During the Sunday private board meeting, a member asked about the comparison between Uniswap (UNI) and Arbitrum (ARB). Both projects are undoubtedly of high quality, otherwise, the comparative analysis would be meaningless.
+At the Sunday private board meeting a member asked how Uniswap (UNI) compares with Arbitrum (ARB). Both are high quality, or the comparison would not be worth making.
 
 <!--more-->
 
-In terms of tokenomics, Uniswap will complete its unlock in the next two years [1], while Arbitrum has just started [2]. Their distribution models are almost identical:
+On tokenomics, Uniswap finishes unlocking over the next two years while Arbitrum has only started. The distributions are near-identical:
 
-1. Team + VCs: 40% (UNI) vs. 44.4% (ARB)
-   
-2. DAO (Community): 43% (UNI) vs. 42.8% (ARB)
-   
-3. Initial airdrop: 15% (UNI) vs. 12.7% (ARB, including 11.6% personal user airdrop + 1.1% ecosystem project donations)
+1. Team and VCs: 40% (UNI) against 44.4% (ARB)
 
-Regarding business maturity, Uniswap still firmly holds its position as the leading DEX and continues to consolidate its leadership. Its commitment to decentralization enhances its anti-fragility. Currently, Arbitrum leads the L2 track, but other L2 solutions, such as the more established Optimism, are fiercely competing, and there's also a possibility of zk technology disrupting the optimistic track (although Arbitrum can pivot with sufficient capital). L2 bridging still faces significant centralization control issues .
+2. DAO and community: 43% (UNI) against 42.8% (ARB)
 
-Uniswap certainly offers more certainty, while Arbitrum has greater uncertainty (which is not necessarily a bad thing, as uncertainty implies growth potential).
+3. Initial airdrop: 15% (UNI) against 12.7% (ARB, of which 11.6% to individual users and 1.1% to ecosystem project donations)
 
-In terms of development potential, some view Uniswap as just another DEX on Ethereum, while Arbitrum is a fundamental layer (according to Ethereum's development strategy, L2's importance will increase over time). However, Uniswap acts as a user gateway and has the opportunity to span across all chains, becoming a "super gateway" (reminiscent of the importance of gateways in the internet era). Even with UniswapX, gas fees from various underlying chains (including L1 and L2) will be "shielded," allowing users to transparently accept UniswapX's global scheduling without perceiving the individual chains. On the other hand, Arbitrum serves as an ecological infrastructure, allowing various applications to run on it. However, based on industry development history, trading is the most significant and inflexible demand (as evident from the market position and profitability of centralized exchanges).
+On business maturity, Uniswap is still the leading DEX and still consolidating. Its commitment to decentralisation is what makes it antifragile. Arbitrum leads the L2 track, but Optimism is older and competing hard, and zk technology could disrupt the optimistic camp — Arbitrum can pivot if it has the capital. Bridging into L2 still carries a serious centralisation problem.
 
-Nevertheless, fundamentally evaluating a project comes down to its ability to continuously solve problems. This is something that 99% of people would agree with. However, My insight is that the ability to ask the right questions is even more critical.
+Uniswap offers certainty. Arbitrum offers uncertainty, which is not automatically bad, since uncertainty is where growth lives.
 
-Traditional education is about limited proposition contests, which are already challenging. Technological innovation involves open proposition contests, which are even more difficult. If the only requirement is the ability to solve problems, how can a team of three to five people compete with well-funded, well-staffed, well-educated, well-connected, and well-resourced giants or star teams?
+On potential, some see Uniswap as one more DEX on Ethereum and Arbitrum as a base layer, whose importance grows under Ethereum's own strategy. But Uniswap sits at the user's entry point and could span every chain, a super-gateway — gateways mattered a great deal in the internet era. With UniswapX, gas from the underlying chains, L1 and L2 alike, gets hidden, and the user accepts UniswapX's global routing without ever perceiving which chain they are on. Arbitrum is infrastructure that applications run on. And by the industry's own history, trading is the largest and least elastic demand — look at where the centralised exchanges sit and what they earn.
 
-If the sole capability is to develop a payment system, how could Satoshi Nakamoto, a single individual, create a product that surpasses the payment platforms produced by large corporations?
+Ask whether a project can keep solving problems, and 99% of people would say that is the whole test. My own view is that asking the right question matters more, and that it is the scarcer ability.
 
-Bitcoin's success is attributed to the fact that Satoshi Nakamoto asked a fundamentally different question: How to create a decentralized payment system? To answer and solve this question, a completely different set of skills and even consciousness is required. This led to Satoshi Nakamoto forging a unique path while the giants continued along a conventional route.
+Traditional education is a contest of closed questions, and it is already hard. Technological innovation is a contest of open questions, which is harder. If solving problems were the whole requirement, how would a team of three to five people compete with giants and star teams that have the funding, the headcount, the credentials, the connections and the resources?
 
-Hence, when evaluating projects, it's crucial to observe the team's ability to consistently ask the right questions. Without asking the right questions, no matter how much funding or how illustrious the lineup, be it 996 or 007, it will all be in vain.
+If the only capability needed were building a payment system, how did one person create something that beat the payment platforms built by large corporations?
 
-The Uniswap team demonstrates the ability to continuously ask the right questions. This is evident from their transition from Uniswap V2 to V3.
+Bitcoin worked because Satoshi asked a different question: how do you build a decentralised payment system? Answering it required a different set of skills and a different consciousness, and that is why Satoshi went one way while the giants stayed on the road.
 
-It took one year between Uniswap V2's launch in the second quarter of 2020 and V3's launch. During this year, numerous copycats and forks of Uniswap flooded the market, but none proposed increasing liquidity efficiency by truncating the range while maintaining the xy=k formula. It wasn't until the introduction of Uniswap V3 that people realized this innovation. Uniswap came from behind. This is the advantage their ability to ask the right questions brought.
+So when judging a project, watch whether the team can keep asking the right question. Without the right question, funding and pedigree and 996 or 007 will not save it.
 
-As this year unfolds, both V4 and X demonstrate that the Uniswap team's depth of understanding of problems remains unchanged. This instills confidence in us as we navigate through market fluctuations.
+The Uniswap team can. V2 to V3 is the evidence.
+
+A year passed between V2 in the second quarter of 2020 and V3. In that year the market filled with forks and copies, and not one of them proposed raising liquidity efficiency by truncating the range while keeping the xy=k formula. It took V3 for people to see the idea. Uniswap came from behind. That is what the ability to ask bought them.
+
+This year V4 and X both suggest the team's grasp of the problem has not dulled. Which is a comfort while the market does what it does.
