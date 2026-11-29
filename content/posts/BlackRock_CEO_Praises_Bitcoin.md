@@ -10,52 +10,52 @@ tags:
 url: "/Crypto/BlackRock_CEO_Praises_Bitcoin"
 ---
 
-After a sudden surge to 31k, Bitcoin quickly retreated overnight, briefly dropping below 30k and currently maintaining consolidation near that level. This scene reminded me of our defensive counterattacks against Vietnam in the 1970s and 1980s. We would strike with full force and swiftly retreat, engaging in a decade-long border war to exhaust and defeat the enemy. This approach avoided getting deeply entrenched in a war quagmire while effectively undermining the enemy's arrogance. By strategically retreating, occupying advantageous positions, and engaging in attritional warfare, we achieved our strategic objectives at minimal cost.
+Bitcoin spiked to 31k and fell back overnight, briefly under 30k, and is now consolidating around it. The shape of it reminded me of the border war with Vietnam in the 1970s and 1980s: hit hard, pull back fast, keep it going for a decade, exhaust the other side. No quagmire, no loss of nerve, the objective achieved at the lowest possible cost.
 
 <!--more-->
 
 ## War as an extension of economics
 
-Thinking along these lines, I also grew up during a time of war. However, back then, I was still young and knew very little about the bloodshed happening on the distant borderlands.
+I grew up during a war too, though I was too young to know anything about the blood on that distant border.
 
-Military affairs are an extension of politics, and political objectives often revolve around economic interests. The only difference lies in whose economic interests are at stake. Thus, the foundation of war is economic power, and the ultimate goal is also economic interests. However, this is not always the case. It's not a matter of political immaturity but rather rooted in the nation's culture and heritage. Sometimes, for certain sentiments, superiors take action without sufficient consideration of cost and benefit, which is a form of romanticism. On the other hand, extreme pragmatism prioritizes interests above all else, doing business with both friends and foes—a form of utilitarianism. In this regard, Russia leans toward romanticism, the United States leans toward pragmatism, and we stand somewhere in the middle.
+War is politics by other means, and politics usually comes down to economic interest — whose interest is the only question. So the base of a war is economic power and its aim is economic gain. Not always, though. That is not immaturity in the politics; it comes out of a country's culture. Sometimes a sentiment moves the people at the top and the cost-benefit arithmetic gets skipped — that is romanticism. Extreme pragmatism puts interest first and does business with friend and enemy alike — that is utilitarianism. Russia leans romantic. The United States leans pragmatic. We sit in between.
 
-Previously, we analyzed that the key objective of the [Federal Reserve](/Crypto/The-Feds-Swan-Song) in maintaining tightening measures was not inflation.
+Earlier I argued that the real objective behind the [Federal Reserve](/Crypto/The-Feds-Swan-Song) keeping policy tight was never inflation.
 
 ## What the Fed is really defending
 
-Inflation is merely the target they publicly set, but the Federal Reserve has ulterior motives. Their crucial objective is to maintain the dominance of the U.S. dollar during economic recessions. They aim to be stronger than all other fiat currencies as well as all other assets, including U.S. stocks, Bitcoin, and most importantly, gold. The Federal Reserve's vigilance toward gold has never wavered.
+Inflation is the target they announce. The motive is different. What they are protecting is the dollar's dominance through a recession: being stronger than every other fiat currency and every other asset, including US stocks, Bitcoin, and above all gold. The Fed has never once stopped watching gold.
 
-When the minutes of the June meeting were released by the Federal Reserve, their recurring rhetoric sent shivers down people's spines. What did they say? They claimed that the economy is still very strong, and therefore, they believe it is appropriate to continue raising interest rates.
+When the June minutes came out, the language was chilling. The economy is still strong, they said, so more hikes are appropriate.
 
-Some people may misunderstand and wonder why the Federal Reserve is acting so strangely, desperately trying to curb the pace of economic recovery in the United States. In reality, what the Federal Reserve desires is the economic downturn and even collapse of other countries and regions.
+People wonder why the Fed would work so hard against a recovery in its own country. What it wants is the downturn, or the collapse, of everyone else.
 
-With an unlimited supply of the strong U.S. dollar, they can enjoy the thrill of buying high-quality assets at bargain prices when other countries and regions plummet and experience margin calls and liquidations.
+With an unlimited supply of dollars, it gets to buy good assets cheap when other countries crash into margin calls and liquidations.
 
-Data shows that the market expects a probability of over 95% for the Federal Reserve to raise interest rates by 25 basis points at the end of July during the policy meeting. Considering the Federal Reserve's consistent nature of not surprising the market, this outcome may not be unexpected.
+The market puts the odds of a 25 basis point hike at the end of July above 95%. Given the Fed's habit of never surprising the market, that is hardly a surprise.
 
-As pressure continues to mount like Mount Tai, it's a race to see whose legs will break first. If legs keep breaking, it's still possible to intervene. And it definitely won't be the big brother making a move directly. If the big brother arranges for his archenemy to make a move, wouldn't the big brother be completely uninvolved?
+The pressure keeps building, and it becomes a race to see whose legs break first. When enough legs break, an intervention is still possible. And it will not be the big brother stepping in directly. If the big brother can arrange for his own rival to step in, the big brother is not involved at all, is he?
 
-While BlackRock submitted its application for a Bitcoin spot ETF, it also accomplished another major deal. BlackRock signed an agreement with Ukraine to take over almost all of its state-owned assets (including agriculture, industry, energy, infrastructure, etc.) and its debts, all for free. Ukraine, with broken legs, has sold itself completely in this situation.
+While BlackRock filed for a Bitcoin spot ETF, it closed another deal: an agreement with Ukraine to take over almost all of the country's state assets — agriculture, industry, energy, infrastructure — together with its debts, for nothing. Ukraine, legs broken, sold itself whole.
 
-As Lu Xun once said, "Break your leg, then sell you a crutch and make you grateful."
+Lu Xun: break a man's leg, then sell him a crutch and make him grateful.
 
-At this point, I couldn't help but think of a friend who, during the AI Grand Challenge earlier this year, jumped into the hype and invested tens of millions of hard-earned money. In just a few months, not only did he fill someone else's pit with tens of millions but also accumulated millions in debt. Fortunately, he was eventually rescued by the big brother and didn't sink deeper. However, he also paid a painful price, losing all his money and shares. Nevertheless, he managed to free himself from debt, so he couldn't complain about losing millions but had to turn around and express gratitude for not being killed by others, right?
+Which put me in mind of a friend who jumped into the AI Grand Challenge hype earlier this year and put tens of millions of hard-earned money in. A few months later he had filled someone else's pit with the tens of millions and carried millions in debt on top. The big brother eventually pulled him out, so he did not sink further, but he paid: everything gone, shares gone. He was out of debt, so he could not complain about the millions — he had to turn around and be grateful nobody killed him. Right?
 
-Is it frustrating? Of course, it's frustrating. You would feel frustrated too if you were in that situation. But does frustration help? No, it doesn't. The participants in the game would say, "Who made you join in the first place? No one forced you; everything was voluntary and self-driven."
+Infuriating? Of course. You would be too. Does being infuriated help? No. The players will tell you: nobody made you join. It was voluntary, self-driven.
 
-Some games are live games where you need to jump in yourself to participate. But some games are dead-end games where you sit at home, and the pot falls from the sky. Even if you don't want to join, you have no choice. For Ukraine, this game is a dead-end game.
+Some games are live. You have to jump in. Some games are dead ends: you sit at home and the pot falls on you, and you have no choice but to play. For Ukraine, this is the second kind.
 
-Now, the reaper BlackRock has decided to jump into the Bitcoin game.
+Now the reaper has decided to play the Bitcoin game.
 
-Just five or six years ago, during the previous bull market cycle of Bitcoin, BlackRock's CEO Larry Fink referred to it as a money laundering scheme.
+Five or six years ago, in the last bull cycle, BlackRock's CEO Larry Fink called Bitcoin a money-laundering scheme.
 
 ![](https://yun.nickyam.com/file/25c595ddc4104ced61303.jpg)
 
-Now, BlackRock is also entering the scene and planning to launch its own Bitcoin spot ETF. The CEO of BlackRock, Larry Fink, has started praising Bitcoin, stating that cryptocurrency is the digital version of gold. He believes that Bitcoin does not rely on any other currency and is an international asset.
+Now BlackRock is coming in with its own spot ETF, and Larry Fink has started praising Bitcoin: crypto is the digital version of gold, it does not depend on any other currency, it is an international asset.
 
 ![](https://yun.nickyam.com/file/7fb78f6e12ae6b7b2c097.png)
 
-The term "international" was romanticized by comrade Qu Qiubai and transliterated as "Yingte'na Xiongnaier," forever immortalized in the song "The Internationale," where the realization of Yingte'na Xiongnaier is a must.
+"International" — the word Qu Qiubai made romantic and rendered phonetically as Yingte'na Xiongnaier, fixed forever in "The Internationale," where the realisation of Yingte'na Xiongnaier was a thing that had to come.
 
-Comrade Larry Fink is embracing the Bitcoin that represents Yingte'na Xiongnaier. We welcome this development.
+Comrade Larry Fink is embracing the Bitcoin that stands for Yingte'na Xiongnaier. We welcome the development.
