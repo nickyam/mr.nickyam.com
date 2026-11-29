@@ -26,7 +26,7 @@ Some say its value comes from the sheer electrical energy condensed into it.
 
 Some say it comes from the computational power miners put into security.
 
-Some say it comes from grey demand — criminals laundering money.
+Some say it comes from gray demand — criminals laundering money.
 
 Some say it satisfies a human need to store and transfer value.
 
@@ -110,7 +110,7 @@ Why is there genuine demand for Bitcoin?
 
 Bitcoin offers an alternative to state violence, competes with it, and gives property rights a protection nothing else gives. That is the precondition for demand, and for value.
 
-If you cannot rob, steal or cheat, the only road left is fair exchange. Fair exchange is where value gets realised.
+If you cannot rob, steal or cheat, the only road left is fair exchange. Fair exchange is where value gets realized.
 
 Most altcoins cannot compete with high-level violence and depend on state violence to exist. So they cannot be a substitute or a competitor, cannot protect property rights beyond what the state already protects, and have no unique value.
 

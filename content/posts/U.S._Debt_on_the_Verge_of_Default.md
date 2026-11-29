@@ -26,7 +26,7 @@ Wikipedia on the 2023 crisis:
 >
 > Since the 2013 impasse the ceiling has been raised several times with no budget conditions attached, most recently in December 2021. In the 2023 standoff the Republicans wanted spending cut back to 2022 levels before any increase; the Democrats wanted a clean bill, as in the three increases under Trump.
 >
-> If the government runs out of money, the Treasury either defaults on bondholders or immediately cuts off payments to the firms and individuals Congress has authorised but not funded. Either outcome is expected to bring down the global economy. And without the ability to issue new debt, the government would have to close the gap by cutting spending equal to roughly 5% of the US economy.
+> If the government runs out of money, the Treasury either defaults on bondholders or immediately cuts off payments to the firms and individuals Congress has authorized but not funded. Either outcome is expected to bring down the global economy. And without the ability to issue new debt, the government would have to close the gap by cutting spending equal to roughly 5% of the US economy.
 
 Today is May 24th. Children's Day is days away, and the White House and Congress still have no deal. Speaker McCarthy said on the 17th, "Please rest assured that there will be no U.S. debt default." Words are one thing; nobody applying pressure to Biden has let up.
 

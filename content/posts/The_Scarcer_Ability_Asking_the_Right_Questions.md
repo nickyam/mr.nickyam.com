@@ -25,11 +25,11 @@ On tokenomics, Uniswap finishes unlocking over the next two years while Arbitrum
 
 3. Initial airdrop: 15% (UNI) against 12.7% (ARB, of which 11.6% to individual users and 1.1% to ecosystem project donations)
 
-On business maturity, Uniswap is still the leading DEX and still consolidating. Its commitment to decentralisation is what makes it antifragile. Arbitrum leads the L2 track, but Optimism is older and competing hard, and zk technology could disrupt the optimistic camp — Arbitrum can pivot if it has the capital. Bridging into L2 still carries a serious centralisation problem.
+On business maturity, Uniswap is still the leading DEX and still consolidating. Its commitment to decentralization is what makes it antifragile. Arbitrum leads the L2 track, but Optimism is older and competing hard, and zk technology could disrupt the optimistic camp — Arbitrum can pivot if it has the capital. Bridging into L2 still carries a serious centralization problem.
 
 Uniswap offers certainty. Arbitrum offers uncertainty, which is not automatically bad, since uncertainty is where growth lives.
 
-On potential, some see Uniswap as one more DEX on Ethereum and Arbitrum as a base layer, whose importance grows under Ethereum's own strategy. But Uniswap sits at the user's entry point and could span every chain, a super-gateway — gateways mattered a great deal in the internet era. With UniswapX, gas from the underlying chains, L1 and L2 alike, gets hidden, and the user accepts UniswapX's global routing without ever perceiving which chain they are on. Arbitrum is infrastructure that applications run on. And by the industry's own history, trading is the largest and least elastic demand — look at where the centralised exchanges sit and what they earn.
+On potential, some see Uniswap as one more DEX on Ethereum and Arbitrum as a base layer, whose importance grows under Ethereum's own strategy. But Uniswap sits at the user's entry point and could span every chain, a super-gateway — gateways mattered a great deal in the internet era. With UniswapX, gas from the underlying chains, L1 and L2 alike, gets hidden, and the user accepts UniswapX's global routing without ever perceiving which chain they are on. Arbitrum is infrastructure that applications run on. And by the industry's own history, trading is the largest and least elastic demand — look at where the centralized exchanges sit and what they earn.
 
 Ask whether a project can keep solving problems, and 99% of people would say that is the whole test. My own view is that asking the right question matters more, and that it is the scarcer ability.
 
@@ -37,7 +37,7 @@ Traditional education is a contest of closed questions, and it is already hard. 
 
 If the only capability needed were building a payment system, how did one person create something that beat the payment platforms built by large corporations?
 
-Bitcoin worked because Satoshi asked a different question: how do you build a decentralised payment system? Answering it required a different set of skills and a different consciousness, and that is why Satoshi went one way while the giants stayed on the road.
+Bitcoin worked because Satoshi asked a different question: how do you build a decentralized payment system? Answering it required a different set of skills and a different consciousness, and that is why Satoshi went one way while the giants stayed on the road.
 
 So when judging a project, watch whether the team can keep asking the right question. Without the right question, funding and pedigree and 996 or 007 will not save it.
 

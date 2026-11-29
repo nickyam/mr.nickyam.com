@@ -9,7 +9,7 @@ tags:
 url: "/Crypto/What-is-Web3-Privacy-How-is-its-Current-Development"
 ---
 
-Internet privacy, broadly, is about keeping a user's identity, behaviour and activity out of sight. Everything we do online exists as data, and any system that holds data and touches the network is a target. Financial records and health records raise the stakes and the cost of getting it wrong.
+Internet privacy, broadly, is about keeping a user's identity, behavior and activity out of sight. Everything we do online exists as data, and any system that holds data and touches the network is a target. Financial records and health records raise the stakes and the cost of getting it wrong.
 <!--more-->
 The storage model has changed at each stage of the web.
 

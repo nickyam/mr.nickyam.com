@@ -63,13 +63,13 @@ Food storage preserves use value. Money saving preserves exchange value.
 
 And the phrase "preserving exchange value" is itself misleading. If nobody can reproduce the use value later, the money cannot be turned back into bread.
 
-What we call preserving exchange value is really a measure of human altruism. Today I put in labour beyond what I need, to meet someone else's need. I do it because one day, when I lose the conditions or the capacity to work, I expect others to put in labour for me — enough that I keep living the way I want instead of dying.
+What we call preserving exchange value is really a measure of human altruism. Today I put in labor beyond what I need, to meet someone else's need. I do it because one day, when I lose the conditions or the capacity to work, I expect others to put in labor for me — enough that I keep living the way I want instead of dying.
 
 Exchange value, money and currency only appear once productivity rises above self-sufficiency and produces a surplus.
 
 As productivity keeps rising, the line where you can stop working moves. It used to be losing the conditions or the capacity to work. Now it can be losing the necessity to work. We call that retirement, or financial freedom.
 
-Why will people put in labour beyond their own needs, for strangers? Not because humans are capable.
+Why will people put in labor beyond their own needs, for strangers? Not because humans are capable.
 
 ## Why money forces cooperation between strangers
 
@@ -83,17 +83,17 @@ But people see their self-interest and miss their altruism. I give John my bread
 
 So I need a trick. I offer Li something with no use value in exchange for the bread. That something is currency.
 
-Currency fuses self-interest and greed and turns them into altruism — a catalyst. It works by inducing labour beyond need, and so producing surplus.
+Currency fuses self-interest and greed and turns them into altruism — a catalyst. It works by inducing labor beyond need, and so producing surplus.
 
 The system runs. It has two bugs.
 
 ## Two bugs in the money system, and Bitcoin's answer
 
-The first is in that excess labour. Once the division of labour is extensive enough, nobody can say where necessary labour ends and excess labour begins. That gap is an opening for the cunning to take the surplus for themselves. Capitalism came out of it.
+The first is in that excess labor. Once the division of labor is extensive enough, nobody can say where necessary labor ends and excess labor begins. That gap is an opening for the cunning to take the surplus for themselves. Capitalism came out of it.
 
-Capitalism, at bottom, uses money to stimulate excess labour, produce a surplus, and then let a small group hold that surplus.
+Capitalism, at bottom, uses money to stimulate excess labor, produce a surplus, and then let a small group hold that surplus.
 
-We still do not know how to fix this bug without killing the motive for excess labour and slowing the production of surplus. Most attempts to deal with concentrated wealth also killed the excess labour, and productivity went backwards.
+We still do not know how to fix this bug without killing the motive for excess labor and slowing the production of surplus. Most attempts to deal with concentrated wealth also killed the excess labor, and productivity went backwards.
 
 The second bug is in the creation of money itself. If anyone — a person, a group, or everyone — can create money with no constraint at all, or with constraints that are artificial rather than grounded in something natural, there is hidden exploitation in it. Creating exchange value out of nothing dilutes the exchange value already out there.
 

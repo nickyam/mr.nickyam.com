@@ -56,6 +56,6 @@ Now BlackRock is coming in with its own spot ETF, and Larry Fink has started pra
 
 ![](https://yun.nickyam.com/file/7fb78f6e12ae6b7b2c097.png)
 
-"International" — the word Qu Qiubai made romantic and rendered phonetically as Yingte'na Xiongnaier, fixed forever in "The Internationale," where the realisation of Yingte'na Xiongnaier was a thing that had to come.
+"International" — the word Qu Qiubai made romantic and rendered phonetically as Yingte'na Xiongnaier, fixed forever in "The Internationale," where the realization of Yingte'na Xiongnaier was a thing that had to come.
 
 Comrade Larry Fink is embracing the Bitcoin that stands for Yingte'na Xiongnaier. We welcome the development.

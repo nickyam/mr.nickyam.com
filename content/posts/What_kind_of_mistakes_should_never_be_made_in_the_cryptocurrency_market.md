@@ -34,7 +34,7 @@ Livermore went bankrupt from leaning on authority. In 1907 he made a fortune sho
 
 Livermore was already good. He still walked in like a fan meeting an idol. They disagreed about where cotton was going. Thomas struck him as intelligent and sincere, a friend. So Livermore changed his position, on the assumption that Thomas must know better. He gave back the millions he had made, and went bankrupt again.
 
-An expert can give you advice. An expert will not take responsibility for your money. Trust authority blindly and you lose your own judgement; if you make money you will not know why, and you are likely to give it back and more.
+An expert can give you advice. An expert will not take responsibility for your money. Trust authority blindly and you lose your own judgment; if you make money you will not know why, and you are likely to give it back and more.
 
 ## Can insider information save you? No.
 
@@ -46,7 +46,7 @@ Why not? Because the information you get is probably false. If a stock has good 
 
 And when the information is true, it is hard to profit from. A company's numbers improve and the insiders know first. Do they announce it? No. They hold the news, buy what they need, and announce afterwards.
 
-And insiders tell you when to buy, never when to sell. True or false, early or late, you are still borrowing someone else's judgement instead of having a method. You may make money for a while. You will lose it.
+And insiders tell you when to buy, never when to sell. True or false, early or late, you are still borrowing someone else's judgment instead of having a method. You may make money for a while. You will lose it.
 
 Livermore himself ignored inside information. His wife did not. The president of a company told her, with an air of mystery, that his stock had big news coming and would certainly rise. He said he was telling only her, out of respect, expecting her to pass it to her husband — and with the Stock Market Guru's money and name behind it, the price would go higher still. The plan failed. She had just come into some money and wanted a little more without telling him. Within days it was gone, and she had to confess. Livermore laughed and cried: it was the same stock he had shorted, and he had already called the collapse.
 
@@ -54,4 +54,4 @@ That is the difference between the guru and the guru's wife. One listens to auth
 
 Both rules were written down by Livermore more than a hundred years ago. Learn them early and you skip a few detours.
 
-The broader version of the warning — markets punish anyone who substitutes someone else's judgement for their own — is the theme behind [why solid analysis still misses the crowd](/Crypto/The-Worlds-Frenzy-Beyond-AI-Imagination). For the other side of the ledger, [the case for Buffett's approach, honestly weighed](/Crypto/Buffett_Outperforms_Bitcoin).
+The broader version of the warning — markets punish anyone who substitutes someone else's judgment for their own — is the theme behind [why solid analysis still misses the crowd](/Crypto/The-Worlds-Frenzy-Beyond-AI-Imagination). For the other side of the ledger, [the case for Buffett's approach, honestly weighed](/Crypto/Buffett_Outperforms_Bitcoin).

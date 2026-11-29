@@ -12,7 +12,7 @@ url: "/Crypto/On-Chain_Voting_A_Documentation_of_Social_Contracts"
 
 ![](https://yun.nickyam.com/file/5f50b3ff760d1243ef0c0.jpg)
 
-The subject here is not the blockchain as a voting machine for the outside world — a state governorship decided on a chain, or a prediction market on whether the US defaults on its debt or reaches a deal at the last minute to avoid it. Those put a vote about something else into a ledger. The subject is a decentralised organisation voting on its own affairs: a DAO deciding a governance proposal, or a chain governing itself.
+The subject here is not the blockchain as a voting machine for the outside world — a state governorship decided on a chain, or a prediction market on whether the US defaults on its debt or reaches a deal at the last minute to avoid it. Those put a vote about something else into a ledger. The subject is a decentralized organization voting on its own affairs: a DAO deciding a governance proposal, or a chain governing itself.
 
 <!--more-->
 
@@ -34,8 +34,8 @@ Is off-chain coordination always an attack? Suppose a serious bug turns up in Bi
 
 A line from law fits: law is the basis for condemnation, ethics is the basis for exoneration. An act that breaks the law, if the prevailing morality of the society allows it, is not a crime.
 
-Anyone thinking about how future organisations will be governed should read the exploration of Bitcoin closely. The lessons are there.
+Anyone thinking about how future organizations will be governed should read the exploration of Bitcoin closely. The lessons are there.
 
-Voting inside an organisation need not happen on-chain. Voting inside a DAO does, because identities, assets and above all the organisation's capital live on the chain. On-chain governance lets those things execute themselves, which is why DAO voting is reflexive. A DAO that votes to divide its own treasury and go separate ways, the way Pigsy in *Journey to the West* keeps proposing, has voted itself out of existence.
+Voting inside an organization need not happen on-chain. Voting inside a DAO does, because identities, assets and above all the organization's capital live on the chain. On-chain governance lets those things execute themselves, which is why DAO voting is reflexive. A DAO that votes to divide its own treasury and go separate ways, the way Pigsy in *Journey to the West* keeps proposing, has voted itself out of existence.
 
-Which makes [on-chain data](/Crypto/Bitcoin-Unrealized-Profit-Pullback-Warning) a physicalisation of off-chain life and human nature. On-chain voting is not finally about programs, logic and rules. It is the record, on the chain, of a social contract among people who are still alive to argue about it.
+Which makes [on-chain data](/Crypto/Bitcoin-Unrealized-Profit-Pullback-Warning) a physicalization of off-chain life and human nature. On-chain voting is not finally about programs, logic and rules. It is the record, on the chain, of a social contract among people who are still alive to argue about it.

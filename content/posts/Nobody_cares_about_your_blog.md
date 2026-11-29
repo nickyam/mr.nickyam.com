@@ -14,13 +14,13 @@ I started writing on my blog some years ago, and since then I’ve had a lot of 
 
 <!--more-->
 
-* Your blog is not original. There are hundreds of blogs out there, what makes you think yours is different? You’re just probably repeating things you’ve read in another place.
+* Your blog is not original. There are hundreds of blogs out there — what makes you think yours is different? You’re probably just repeating things you read somewhere else.
   
 * You’re not an expert in your field, otherwise you wouldn’t be publishing in a blog, but writing papers and giving interviews.
 
 * You are only showing the world how stupid you are. If what you say is not better than silence, you better shut up.
 
-* If someone, at some point, cares about your blog will be only to criticize it. Your work is trash, and exposing it will make people notice you’re trash as well.
+* If anyone ever cares about your blog, it will be only to criticize it. Your work is trash, and exposing it will make people notice you’re trash as well.
   
 But all of these things are not a problem, because you shouldn’t care even a little bit about what others think. Here are my reasons about why you should care about your blog:
 
@@ -32,11 +32,11 @@ But all of these things are not a problem, because you shouldn’t care even a l
   
 * Even if the ideas you’re sharing with the world aren’t original you can enrich them with your personal view. All of us have clear understanding of a few things and murky concepts of many more. There is no way to run out of ideas in need of clarification.
   
-* If you have lost time solving a superspecific problem then you need to write about it, it can happen that you end up being someone hero some day. It can also happen that you’ll have the same problem again and then you’ll be your own hero.
+* If you have lost time solving a superspecific problem then you need to write about it. Someday you may end up being somebody’s hero. It can also happen that you’ll hit the same problem again, and then you’ll be your own.
   
-* It’s cool to maintain a blog, even it’s only from the technical perspective. The feeling of complete ownership over something is really fulfilling, even if it’s just some bytes on a remote server in this ethereal world.
+* It’s cool to maintain a blog, even if only for the technical side of it. The feeling of complete ownership over something is really fulfilling, even if it’s just some bytes on a remote server in this ethereal world.
 
-* You can say whatever the fuck you want. It’s your blog, you don’t need to follow any rules. I just cursed and you can’t do nothing about it, because this is my blog and I do what I want. This will give you a sense of freedom that’s really cool imho.
+* You can say whatever the fuck you want. It’s your blog, you don’t need to follow any rules. I just swore and you can’t do anything about it, because this is my blog and I do what I want. This will give you a sense of freedom that’s really cool imho.
   
 PS. I was just about to publish this post, and then I started to think “why should I publish this text? Who is going to waste their time to read this crap?”, but you know what? I just don’t care what you think, here’s my post and you can do nothing about it :)
 

@@ -23,7 +23,7 @@ In 2022, at another shareholder meeting, he said bitcoin is not a productive ass
 
 So how did Berkshire Hathaway and bitcoin do against each other across the bull and bear cycle of 2021-2022?
 
-From 3 January 2021 to 27 October 2023 — two years and ten months — Berkshire's market capitalisation has, for the moment, passed bitcoin's total market value.
+From 3 January 2021 to 27 October 2023 — two years and ten months — Berkshire's market capitalization has, for the moment, passed bitcoin's total market value.
 
 ![](https://yun.nickyam.com/file/2a62c69931971fc24b649.png)
 

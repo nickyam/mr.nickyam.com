@@ -70,11 +70,11 @@ People need pigs. They do not trade with pigs. The monsters in Journey to the We
 
 Lose ownership of yourself and you lose sovereignty. Lose ownership of your property and you lose property rights. Lose both, and you have nothing left to exchange.
 
-This is not only about personal sovereignty. An individual is weak next to an organised group, or next to a Leviathan, and cannot defend himself alone. Modern people therefore lean on the state to protect their ownership, and trade on that footing.
+This is not only about personal sovereignty. An individual is weak next to an organized group, or next to a Leviathan, and cannot defend himself alone. Modern people therefore lean on the state to protect their ownership, and trade on that footing.
 
-The first human who picked up a branch or a stone and used it as a weapon established ownership of it through labour. That acquisition is natural. No one can take the branch out of his hand by force, so they have to offer something else in exchange. Ownership comes out of that exchange.
+The first human who picked up a branch or a stone and used it as a weapon established ownership of it through labor. That acquisition is natural. No one can take the branch out of his hand by force, so they have to offer something else in exchange. Ownership comes out of that exchange.
 
-Bitcoin does the same thing with cryptography and computing power: your keys are your coins. No individual and no organisation can take them from you. That is what makes ownership of Bitcoin a right rather than a permission.
+Bitcoin does the same thing with cryptography and computing power: your keys are your coins. No individual and no organization can take them from you. That is what makes ownership of Bitcoin a right rather than a permission.
 
 When ownership is gone, exchange is gone with it.
 

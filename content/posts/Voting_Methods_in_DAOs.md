@@ -76,7 +76,7 @@ Shareholders are different. A corporation embodies capital. What a shareholder i
 
 One person, one vote has the problem Arrow described. Majority rule can turn into tyranny of the majority, squeezing the minority and costing the whole system flexibility. When the environment changes, the country declines.
 
-Capital deciding voice tends toward oligarchy, which raises the strategic risk of the whole organisation. If everything rests on the enlightenment of individuals and there is no correction mechanism, one bad call is a total loss.
+Capital deciding voice tends toward oligarchy, which raises the strategic risk of the whole organization. If everything rests on the enlightenment of individuals and there is no correction mechanism, one bad call is a total loss.
 
 ## Is a DAO an investment vehicle?
 
@@ -96,11 +96,11 @@ If a DAO drifts toward being an investment vehicle, toward being a company, it v
 
 Memes tell us something about the society we are in: there is too much capital. It has to be cleared out, or zeroed, to burn off the excess sitting in retail hands.
 
-Excess capital concentrates. AI raises productivity and capital efficiency and reduces the need for labour — a double-edged sword. Capitalists end up with too much money and no wish to pay wages; the layoffs follow.
+Excess capital concentrates. AI raises productivity and capital efficiency and reduces the need for labor — a double-edged sword. Capitalists end up with too much money and no wish to pay wages; the layoffs follow.
 
-AI is pushing us into an era of labour surplus, and not only in quantity. Large tech companies let go of highly educated people who then look for work driving trucks or washing dishes. The unemployment rate may not look bad in the statistics. Labour is being wasted anyway.
+AI is pushing us into an era of labor surplus, and not only in quantity. Large tech companies let go of highly educated people who then look for work driving trucks or washing dishes. The unemployment rate may not look bad in the statistics. Labor is being wasted anyway.
 
-A DAO should be a new species for that era, a new mode of production: gather the surplus labour, create new value, distribute it fairly.
+A DAO should be a new species for that era, a new mode of production: gather the surplus labor, create new value, distribute it fairly.
 
 A DAO should be the lost paradise of free individuals after AI. A free association of free people.
 

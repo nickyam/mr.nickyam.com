@@ -10,7 +10,7 @@ tags:
 url: "/Crypto/Stablecoins_A_Lucrative_Business_Opportunity"
 ---
 
-Earlier this month Tether, the largest stablecoin issuer by market capitalisation, published first-quarter figures for its [reserve](/Crypto/Full-Reserves-Still-Fear-a-Bank-Run/) and its profit. Impressive is not the word. A few highlights.
+Earlier this month Tether, the largest stablecoin issuer by market capitalization, published first-quarter figures for its [reserve](/Crypto/Full-Reserves-Still-Fear-a-Bank-Run/) and its profit. Impressive is not the word. A few highlights.
 
 <!--more-->
 

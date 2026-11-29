@@ -22,7 +22,7 @@ There is a hint of supply-side economics here. Once mining becomes an interest g
 
 If the point of production is to make money — capitalist production — then mining bitcoin is one industry competing with every other kind. One boss, who may never have heard of bitcoin mining, is mining coal. Another has heard of it but cannot get enough machines, so he opens a restaurant. Selling either of them a miner hands them a second way to make money, and an attractive one.
 
-Given enough profit, businesses will do things that look impossible. That is not the magic of business; it is human subjectivity being mobilised.
+Given enough profit, businesses will do things that look impossible. That is not the magic of business; it is human subjectivity being mobilized.
 
 It is the comb sold to the monk. A good salesman, thinking clearly, can sell anything to anyone.
 

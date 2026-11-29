@@ -16,9 +16,9 @@ With ChatGPT and OpenAI everywhere, another project of Sam Altman's has come bac
 
 <!--more-->
 
-Handing out money is hard. The method humanity has actually practised is distribution by labour. Distribution by need exists on paper.
+Handing out money is hard. The method humanity has actually practiced is distribution by labor. Distribution by need exists on paper.
 
-Take stimulus. China builds infrastructure, hires workers, pays them for output — distribution by labour. The United States, through the pandemic, did what Bernanke is known for advocating: helicopter money, unconditional cash to every citizen with papers. A great many people then declined to work, and the spending pushed prices up.
+Take stimulus. China builds infrastructure, hires workers, pays them for output — distribution by labor. The United States, through the pandemic, did what Bernanke is known for advocating: helicopter money, unconditional cash to every citizen with papers. A great many people then declined to work, and the spending pushed prices up.
 
 On poverty relief: China has spent recent years putting industry and factories into poor areas so that people there have jobs and wages and higher income, and the poverty goes away. The United Nations has spent decades sending money and food to underdeveloped parts of Africa, and several of those countries are no wealthier for it. The intermediaries — governments, agencies — did well.
 
@@ -32,7 +32,7 @@ Insert the Leslie Cheung slow-clap GIF here.
 
 UBI is a good idea. At minimum it is an exploration of the future, and it is either an improvement in distribution or a revolution in it. An improvement goes top-down: the state pays each person, which is the efficient route because the state holds the most accurate population data. A revolution goes bottom-up: people try things, the versions that work get copied and spread. Worldcoin, pushed by capital, is neither.
 
-Against Sybil attacks it collects iris scans at scale. That is a privacy problem, and the defence may not even work. Where there is money someone will take the risk: buy irises wholesale in poor regions, manufacture identities. It will happen. In the end this is a game for separating naive investors from their money, and Worldcoin, sitting in the middle of the transfer, takes a cut of everything that moves from the retail "naive" to the primary-market "whales," as long as volume is high enough.
+Against Sybil attacks it collects iris scans at scale. That is a privacy problem, and the defense may not even work. Where there is money someone will take the risk: buy irises wholesale in poor regions, manufacture identities. It will happen. In the end this is a game for separating naive investors from their money, and Worldcoin, sitting in the middle of the transfer, takes a cut of everything that moves from the retail "naive" to the primary-market "whales," as long as volume is high enough.
 
 Where Worldcoin's money comes from is not simply retail. It is worth asking. Those peace foundations, democracy foundations and youth leadership foundations in the United States are probably good customers of Mr. Altman's.
 

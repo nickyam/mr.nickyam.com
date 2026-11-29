@@ -9,25 +9,24 @@ tags:
 url: "/Crypto/The-Essence-of-the-Internet-is-Marketing-and-Web3-is-Essentially-Financial-Marketing"
 ---
 
-There are often stories that people love to tell: Two classmates, A and B, graduated together. A joined a strict and regulated software company, while B joined an unknown internet company. Several years later, A honed their skills in standardized coding and project management, while B's company successfully went public, resulting in a skyrocketing value of their stock options and granting them financial freedom.
+There is a story people like to tell. Two classmates graduate together. A joins a tightly regulated software company; B joins an internet startup nobody has heard of. Years later A has become very good at standardized coding and project management, while B's company has listed, the options have multiplied, and B is financially free.
 
 <!--more-->
 
-Ultimately, the difference in business models determined their divergent destinies. The software company sold "products," whereas the internet company "sold" products.
+What separated them was the business model. The software company sold products. The internet company "sold" products.
+
 ![](https://yun.nickyam.com/file/dddba150b351a51438c85.jpg)
 
+Unlike telecoms, the internet was built on open-source software. In telecoms, the equipment makers — Huawei, say — develop the technology and sell it to the carriers — China Mobile, say — who run the service. The equipment makers sit upstream of the carriers. Internet companies take free open-source software and cheap commodity hardware, skip the IOE layer, and cut the upstream cost out of the chain. Which means the technical work inside an internet company is mostly integration and application development. Honestly, it is not very advanced work, and there is no core hard technology in it.
 
-Unlike the telecommunications industry, the internet industry is built on open-source software. In the telecommunications industry, equipment manufacturers (such as Huawei) are responsible for technology development and sell the products to operators (such as Mobile) for service provision. Equipment manufacturers occupy the upstream position in the industry chain of operators. On the other hand, internet companies utilize free open-source software and inexpensive off-the-shelf hardware. By bypassing the Internet of Everything (IOE), internet companies reduce costs associated with the upstream industry chain. Consequently, the work performed by technical personnel in internet companies essentially involves integration or application development. To be honest, it is not highly technologically advanced work, especially without core hard technology.
+Low hard technology does not mean low profit. The opposite: a low barrier lets a job like app development be mass-produced, and mass production is where the money is. Sell that same application development as outsourced labor and it earns little. Attach it to an internet company's business and put it into distribution, and the result is extraordinary. The first sits at the low end of the smile curve. The internet company, which can distribute and keep the profit, sits at the high end — the consumer end.
 
-The low level of hard technology does not necessarily mean lower profits. On the contrary, the low entry barrier allows for certain occupations, such as app developers, to be mass-produced, leading to substantial earnings. If these application development jobs were provided as outsourcing services, they would not yield significant returns. However, when integrated with internet companies' business and involved in distribution, the results are extraordinary. The former lies in the lower value-added section of the smile curve, while the internet companies, which can distribute huge profits, primarily occupy the high value-added right end, namely the consumer end.
+So internet companies are marketing companies wearing a technology company's clothes. Spreading internet culture, occupying the consumer's head, manufacturing new ideology — these are not side projects, they are the job. And no internet company stays inside one or two products. Attention and traffic are what it lives on.
 
-Therefore, internet companies are essentially marketing companies disguised as technology companies. Promoting internet culture, capturing consumers' minds, and shaping new ideologies are inevitable tasks for internet companies. Internet companies are no longer confined to one or two products. Attention and traffic are the lifeblood of internet businesses.
+The Web3 paradigm shifts some of this. The summary going around is: Web1 read-only, Web2 read and write, Web3 read, write and own. That is looking at trees and missing the forest. Web3 is first of all the internet, so it is also marketing — except that Web3 does not sell a product, it sells financial products, and it uses finance to power the marketing. One large candle upward and the crowd turns up on its own; that is promotion that makes no sound. Put the two together and you have what I call financial marketing: marketing financial products, and using finance to do the marketing.
 
-The paradigm of Web3 has undergone some changes. Some people summarize it as follows: Web1 was read-only, Web2 was read and write, and Web3 is read, write, and own. This perspective focuses on the trees but not the forest. Web3 is first and foremost the internet, and therefore, it is also marketing. However, Web3 does not "sell" any product; it emphasizes selling financial products. At the same time, Web3 uses financial methods to empower marketing. The so-called "a large upward price movement attracts a multitude of people" is a silent form of promotion. When these two aspects are combined, it constitutes what the author refers to as "financial marketing" – that is, marketing financial products and empowering marketing through finance.
+SHIB is the example. A few dozen lines of contract code pulled in millions of people, a market capitalization above $5 billion, daily volume near $80 million. Call it a miracle.
 
-Take SHIB as an example, a few dozen lines of contract code that attracted millions of people, resulting in a market capitalization of over $5 
-billion and a daily trading volume of nearly $80 million. This can be considered a miracle.
+Drift away from what Web3 actually is and you end up somewhere else. Though not every piece of financial marketing is Web3. An insurance advertisement on a short-video platform is not Web3.
 
-Departing from the essence of Web3 may lead to wandering astray. However, this does not mean that any form of financial marketing is Web3. Making an insurance advertisement on short video platforms would not be classified as Web3.
-
-Finance in relation to Web3 is merely a false representation to cultivate the true. If you mistake the false for the true, then you have lost.
+The finance around Web3 is a provisional form used to cultivate something real. Mistake the provisional for the real and it is gone.

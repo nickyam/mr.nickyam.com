@@ -23,13 +23,13 @@ Both consume electricity. One is taxed, the other is paid. If the measure is car
 
 The double standard on carbon is not new. In a 2010 interview Chai Jing put the question to Ding Zhongli, an academician, and Qian Weihong of Peking University. Ding asked why the West sets limits by country rather than by population: "Are Chinese people not people? Why should a Chinese person be allowed to emit less?"
 
-Two different cases, one logic underneath: a value judgement used as cover for the double standard.
+Two different cases, one logic underneath: a value judgment used as cover for the double standard.
 
 With bitcoin and Tesla, the argument is that electric cars are the future and worth a great deal, while bitcoin is worth nothing. So Tesla's electricity is rewarded and bitcoin's is punished.
 
-With Chinese and Americans, the same move. How much value does an American produce? Chinese workers do labour-intensive work, so their value is low, so a Chinese person does not deserve the same emissions allowance as an American.
+With Chinese and Americans, the same move. How much value does an American produce? Chinese workers do labor-intensive work, so their value is low, so a Chinese person does not deserve the same emissions allowance as an American.
 
-This logic has produced a great deal of human misery. Eugenics runs on it: the able-bodied are valuable for their labour, the sick, the old and the disabled are not, so the low-value should be eliminated. Racial hierarchy runs on it: one race valuable, another not, so one should rule and the other serve. Hitler's fascism runs on it: the Aryan valuable, the Jew not, so genocide.
+This logic has produced a great deal of human misery. Eugenics runs on it: the able-bodied are valuable for their labor, the sick, the old and the disabled are not, so the low-value should be eliminated. Racial hierarchy runs on it: one race valuable, another not, so one should rule and the other serve. Hitler's fascism runs on it: the Aryan valuable, the Jew not, so genocide.
 
 The philosophical root is Bentham's utilitarianism, which aims at the greatest total value. But is there a single measure of value? Can value be judged objectively? Is there such a thing as total value at all?
 

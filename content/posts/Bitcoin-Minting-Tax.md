@@ -24,7 +24,7 @@ Paper money costs less still. Practical utility separates from added value, and 
 
 In the United States the Treasury sells debt to the market, the Federal Reserve buys it, and dollars have been issued. A few numbers typed into a keyboard and there are trillions. In 2020 the Fed put nearly a fifth of all the dollars issued in the previous two hundred years into circulation inside twelve months.
 
-This way of issuing money — against debt — favours whoever touches the new dollars first, the ones carrying the debt, because they keep the seigniorage.
+This way of issuing money — against debt — favors whoever touches the new dollars first, the ones carrying the debt, because they keep the seigniorage.
 
 In China the government cannot run the deficit that way and have the central bank print against it. The group that takes on enormous debt comes first and keeps the seigniorage, and for the last few decades that group has been in real estate.
 
