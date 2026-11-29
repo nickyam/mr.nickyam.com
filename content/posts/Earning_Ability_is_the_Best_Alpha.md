@@ -10,32 +10,32 @@ tags:
 url: "/Crypto/Earning_Ability_is_the_Best_Alpha"
 ---
 
-Overnight, Bitcoin remains above $30,000, maintaining its consolidation for the 25th day since June 23rd.
+Bitcoin is still above $30,000 overnight, 25 days of consolidation since 23 June.
 
-What is the key to successful investment? Many have witnessed people abandoning beta (average returns) in pursuit of alpha (excess returns), selling Bitcoin for meme coins, only to end up not outperforming the market and suffering significant losses. While some courageous individuals may regroup and start again, others might become disheartened and exit the market.
+What makes an investment work? Plenty of people have watched someone give up beta — the average return — to chase alpha, sell bitcoin for meme coins, and end up behind the market and badly down. The brave ones regroup. The rest lose heart and leave.
 
 <!--more-->
 
-Whether Bitcoin serves as the beta for the cryptocurrency market depends on your worldview. If Bitcoin is considered the beta, then alpha would mean outperforming Bitcoin.
+Whether bitcoin is the beta of this market depends on how you see the world. Take bitcoin as beta and alpha means beating bitcoin.
 
-If we take a certain index representing the cryptocurrency market (with or without Bitcoin) as the beta, the first question is whether this index can consistently outperform Bitcoin. If not, holding Bitcoin would naturally provide risk-free alpha. If it can, then we need to revisit why some investments fail to outpace Bitcoin.
+Take some index of the crypto market — bitcoin in or out — as beta, and the first question is whether that index can beat bitcoin over time. If it cannot, holding bitcoin is free alpha. If it can, then we need to ask why so many investments fail to beat bitcoin.
 
-Many have tried numerous methods to achieve alpha over Bitcoin, such as buying altcoins, chasing memes, leveraging, trading contracts, and more. However, only a few have succeeded, and most end up with minimal gains or even losses. It becomes a zero-sum or negative-sum game, where success is not true investment success but rather survivorship bias.
+People have tried a great many ways to get alpha over bitcoin: altcoins, memes, leverage, contracts. A few succeed, most come out flat or down. It is a zero-sum game or worse, and the winners are survivorship bias rather than evidence of skill.
 
-In my view, the ultimate winning alpha is the ability to consistently make money. If you excel at working, then your job income is your best alpha. If you have your own business, then the profits from it are your best alpha. If you are a landlord, the rental income is your best alpha. In short, the ability to generate income is the best alpha.
+My view is that the real alpha is the ability to make money. If you are good at your job, your salary is your alpha. If you run a business, its profit is your alpha. If you are a landlord, the rent is your alpha. The capacity to generate income is the best alpha there is.
 
-[Warren Buffett](/Crypto/Buffett_Outperforms_Bitcoin)'s Berkshire Hathaway sticks to acquiring and controlling businesses with good fundamentals, allowing these subsidiaries to continuously generate profits. Through control, they become Buffett's cash cows. Without control, Buffett might become a victim. Ownership makes a world of difference in the value game.
+[Warren Buffett](/Crypto/Buffett_Outperforms_Bitcoin)'s Berkshire Hathaway buys businesses with good fundamentals and controls them, and the subsidiaries keep producing profit. Control is what turns them into cash cows; without it, Buffett would be the one being milked. Ownership decides everything in the value game.
 
-Michael Saylor's MicroStrategy (MSTR) creatively accumulates Bitcoin in various ways, amassing tens of thousands of coins. More importantly, MicroStrategy not only holds Bitcoin but also operates a software business that generates continuous cash flow, sustaining their Bitcoin accumulation without management fees.
+Michael Saylor's MicroStrategy (MSTR) accumulates bitcoin in inventive ways and holds tens of thousands of coins. More to the point, MicroStrategy does not only hold bitcoin — it runs a software business with steady cash flow, which funds the accumulation without a management fee.
 
-The "Eight Characters" investment strategy involves not just buying more, but a complete set of investment principles. "From Investment Novice to Financial Freedom" advocates holding Bitcoin while earning money and investing idle funds for the long term.
+The eight-character formula is not simply "buy more." It is a whole set of principles. The book *From Investment Novice to Financial Freedom* argues for holding bitcoin while earning, and putting idle money in for the long term.
 
-Avoid getting trapped in a zero-sum game because if you cannot ensure you're the reaper, you'll likely become the crop.
+Stay out of zero-sum games. If you cannot be sure you are the reaper, you are probably the crop.
 
-Furthermore, steer clear of negative-sum games, as all participants in such games end up as fish on the chopping board.
+Stay further out of negative-sum games, where everyone ends up on the board.
 
-When you buy a coin, you're participating in a game designed by someone else. Before joining any game, make sure to understand its nature.
+Buy a coin and you have joined a game someone else designed. Understand what kind of game it is before you sit down.
 
-If your limited knowledge prevents you from seeing through the essence of the game, it's best to stay away. Most of the time, not losing is winning, and not losing means not decreasing your Bitcoin holdings.
+If you cannot see through it with what you know, stay away. Most of the time not losing is winning, and not losing means your bitcoin holdings do not shrink.
 
-Trading your earning ability for steady growth in Bitcoin holdings is unassailable, ensuring a prosperous and enduring journey.
+Trading your earning ability for steady growth in bitcoin is a position nobody can take from you, and it lasts.

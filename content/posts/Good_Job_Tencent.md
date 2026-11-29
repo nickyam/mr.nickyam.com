@@ -12,20 +12,20 @@ url: "/Tech/Good_Job_Tencent"
 
 ![](https://yun.nickyam.com/file/79b1db4224de54f73e4a1.jpg)
 
-Tencent released its quarterly report yesterday, revealing a year-on-year revenue growth of 10% and a profit increase of 27%. This has sparked various interpretations and discussions in public opinion. Let's not delve into specific details here; those who wish to see positive views can find favorable articles, while those interested in negative perspectives can seek critical analyses. Everyone can find what they prefer.
+Tencent reported yesterday: revenue up 10% year on year, profit up 27%. Opinion has split along the usual lines. I will not go into the details — if you want the bullish read there are bullish articles, and if you want the bearish read there are bearish ones. Everyone finds what they were looking for.
 
 <!--more-->
 
-However, I'd like to highlight two main points for everyone's attention.
+Two points are worth attention.
 
-Firstly, Tencent is an internet company that relies heavily on its flagship products and traffic. The core of Tencent's business model is as follows: products generate traffic, traffic generates revenue, and revenue leads to profit. Ultimately, assessing Tencent's performance requires evaluating both the quality of its products and the performance of its traffic. WeChat and QQ are Tencent's two major products, while other offerings such as Video Accounts, Mini Programs, and Red Packets and Payments are derivative or subsidiary products stemming from these two main platforms. When examining Tencent's financial reports, it is crucial to consider the performance of its products and traffic records.
+First, Tencent is an internet company that lives on its flagship products and the traffic they produce. The model is: products make traffic, traffic makes revenue, revenue makes profit. So judging Tencent means judging the quality of the products and the strength of the traffic. WeChat and QQ are the two products. Video Accounts, Mini Programs, Red Packets and Payments are derivatives hanging off them. Read the report with the products and the traffic in mind.
 
-Upon reviewing Tencent's quarterly report, I found that apart from stating the significant growth in user engagement on WeChat, QQ, and Video Accounts, there weren't many supporting data provided. Consequently, I can only say that they performed well, but I cannot offer further analysis.
+Reading it, I found the growth of engagement on WeChat, QQ and Video Accounts asserted but thinly supported by data. So: they did well, and I cannot say more than that.
 
-Secondly, Tencent's business model, as mentioned earlier, is based on its foundational model of products and traffic generating revenue and profit. However, once Tencent has accumulated income and profit, it engages in new investments. It's similar to a cycle where Tencent earns money, buys shares, receives dividends, and then reinvests. This process continues indefinitely. Therefore, when examining Tencent's financial report, it is essential to pay attention to its investments alongside its products and traffic.
+Second, once the money is in, Tencent invests it. Earn, buy shares, collect dividends, reinvest, repeat. So a report should be read for its investments as well as its products and traffic.
 
-Now, let's talk about Tencent's investments for the first quarter. The net cash flow from operating activities was ¥62.297 billion, while the net cash flow from investing activities was ¥65.199 billion. In comparison, the corresponding figures for the same period last year were only ¥33.822 billion and ¥20.105 billion, respectively. What does this set of data indicate? It shows that Tencent's cash flow situation significantly improved in the first quarter of this year. They invested externally as much as they earned from their operations, and the net investment amount is more than three times that of the same period last year. In short, Tencent has ample funds and has restarted its investment activities.
+Investments in the first quarter: net cash flow from operating activities ¥62.297 billion, net cash flow from investing activities ¥65.199 billion. Last year the same two figures were ¥33.822 billion and ¥20.105 billion. Which says cash flow improved sharply — they put out roughly what they took in from operations, and net investment was more than three times the year before. In short, there is plenty of money and the investing has restarted.
 
-With solid products and traffic, along with resumed investments after the lifting of restrictions in the gaming sector, Tencent has unlocked all the shackles that had constrained them in recent years. This is the most remarkable aspect of Tencent's quarterly report this year.
+Solid products, solid traffic, and investment resumed now that the gaming restrictions have lifted: the shackles of the past few years are off. That is the real content of this quarter's report.
 
-Well, it's absurd to always focus on whether expectations were met or claim there were failures. It's important to address the topic accurately and avoid getting caught up in trivial matters. Let's not lose sight of the bigger picture.
+It is silly to keep asking whether expectations were met, or to declare failure when they were not. Get the subject right, and do not lose the bigger picture to trifles.
