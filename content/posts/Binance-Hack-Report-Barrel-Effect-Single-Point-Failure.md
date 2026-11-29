@@ -18,11 +18,15 @@ Overnight, Binance officially released a preliminary investigation report on the
 
 Reading that report, one is reminded of two well-worn terms: the barrel effect and single points of failure.
 
+## The barrel effect and the single point of failure
+
 The barrel effect says a barrel's capacity is determined by its shortest stave. This time, Binance's shortest stave was not the firewall, not cryptography, and not the on-chain contracts — it was a few engineers. Two or three people were taken down by hackers one after another, and that breached Binance's impregnable internal system.
 
 Single point of failure refers to those positions in a system where one failure brings down everything. A single operations engineer's privileges could deploy containers to production; what one person deployed could access the internal signing service and grant Binance's hot wallet authorization to the hacker's scavenger contract, letting the hacker brazenly loot the wallet clean. If that isn't a single point of failure, what is?
 
 Put together, these two things show that Binance's technical team still operates with the centralized mindset of the internet when it comes to security, rather than the decentralized mindset of blockchain.
+
+## Centralized versus decentralized security models
 
 What do I mean? The centralized internet mindset's security logic is basically to lock down the interface of the centralized system. Outside the interface, the default is an untrusted hostile environment. Inside the interface, it is trusted insiders. The vast majority of defensive effort is spent reinforcing the interface — patching firewalls, keeping outsiders from entering the system without authorization. But the problem with this strategy is that once someone successfully crosses the interface and breaks into the internal network, the system treats them as an insider by default. Internal services trust one another, the operations channel is open by default, and deployment privileges are handed directly to individual technicians...
 
@@ -37,6 +41,8 @@ From day one, BTC's design abandoned the trust assumption. Satoshi wrote it clea
 These are two completely different ways of thinking. Centralized platforms first draw an inside-outside boundary, then pile defensive resources on that boundary. BTC has no such boundary; it requires every participant to verify what others hand them.
 
 So the industry often repeats a phrase: don't trust, verify.
+
+## What self-custody users should take away
 
 Binance's theft this time precisely exposed how its security strategy adopted a trust assumption toward the hacker who had entered the inner sanctum (disguised, of course, as an employee) — for a production operation initiated by an operations engineer, it took effect automatically without a second, let alone multiple, verifications.
 
@@ -55,3 +61,5 @@ So it is worth thinking, every so often, about walking through one's entire oper
 Doing this costs no money, only a little time. The returns it brings may exceed any single market-timing call.
 
 How many intrusions a system can withstand depends on whether it ever assumed it would be intruded upon. Preparing for rain before it falls always beats mending the sheepfold after the sheep are lost.
+
+This is the same lesson that runs through [the race to move Bitcoin off exchanges](/Crypto/Binance-Hot-Wallet-Breached-5-6-Billion-Drained), and it is why [custody models differ so sharply in their failure points](/Crypto/What-a-Wallet-Breach-Reveals-About-Four-Key-Custody-Models). For those who hold their own keys, the practical question is not whether a breach happens but [which layer of your setup breaks first](/Crypto/Bitcoin-Self-Custody-PHP-Vulnerabilities).

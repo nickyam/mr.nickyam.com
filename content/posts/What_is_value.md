@@ -10,17 +10,19 @@ tags:
 url: "/Crypto/What_is_value"
 ---
 
-Overnight, BTC continues to consolidate above 30k. It's a garbage time for traders but a golden time for hodlers. The longer it consolidates, the more fear it instills in many people. The more afraid they become, the less inclined they are to accumulate more or even consider reducing their holdings for safety. There is a superstitious saying among technical analysis enthusiasts, "Consolidation leads to a drop." Jiao Chain doesn't understand this saying. Drop? In which direction will it drop? If that's the case, wouldn't a 1/BTC candlestick chart indicate a rise after prolonged consolidation? It shows that technical analysis, if not entirely useless, is at least largely ineffective.
+Overnight, BTC continues to consolidate above 30k. It's a garbage time for traders but a golden time for hodlers. The longer it consolidates, the more fear it instills in many people. The more afraid they become, the less inclined they are to accumulate more or even consider reducing their holdings for safety. There is a superstitious saying among technical analysis enthusiasts, "Consolidation leads to a drop." That saying makes little sense. Drop? In which direction will it drop? If that were true, wouldn't a 1/BTC candlestick chart indicate a rise after prolonged consolidation? It shows that technical analysis, if not entirely useless, is at least largely ineffective.
 
 <!--more-->
+
+## First, what does "value" even mean?
 
 Some may scoff and ask: If technical analysis is useless, does that mean we should focus on value investing? Well, let's hear your opinion. What value does BTC have?
 
 To answer the question of "What value does BTC have?", we must first ask a more fundamental question: What is value?
 
-Essentially, the answers to this question constitute the entire field of economics. Different answers and the supporting theories form different economic schools of thought. However, we won't delve into the profound and abstract economic theories here. Jiao Chain simply wants to share some brief thoughts and understanding on this question.
+Essentially, the answers to this question constitute the entire field of economics. Different answers and the supporting theories form different economic schools of thought. However, we won't delve into the profound and abstract economic theories here; this is simply a brief attempt to share some thoughts and understanding on the question.
 
----
+## Use value versus exchange value
 
 Firstly, in the most basic language, when we say that something has value to someone, we mean that it is beneficial to their interests. For example, bread has value to Zhang San because eating it can alleviate hunger, or Zhang San can sell the bread and make money. Similarly, Xiao Li has value to Lao Wang because Xiao Li can take care of Lao Wang's daily needs, or Xiao Li can work for Lao Wang and help him sell products to earn money.
 
@@ -30,7 +32,7 @@ Some economic schools focus on non-economic value and discover the principle of 
 
 Deep down, humans tend to prioritize economic value over non-economic value, even though, ironically, all economic value must ultimately be tied to some form of non-economic value, or else it devolves into financial speculation. In a family, the person who works full-time at home often receives less recognition, while the one who goes out to work and earns money often has a higher status. In a company, those involved in product technology often have less say, while the top-performing salesperson who directly generates revenue can influence major decisions. In a country, the hardworking lower-class people have little social status, while the idle capitalist players suffering from depression are listed on the rich list and admired by the world.
 
----
+## Why we benefit strangers: interdependence, not kindness
 
 Secondly, economic value is highly regarded because we need to benefit others. What does it mean to benefit others? It means enabling someone to gain value. Why do we benefit others? The fundamental reason is that we have needs that can only be fulfilled by others.
 
@@ -62,7 +64,7 @@ Bitcoin is that dried fish—never decaying, easily divisible, easily identifiab
 
 Regardless, our willingness to engage in exchange and maximize value is not due to our kindness or pure altruism, but because we are interdependent and need each other to fulfill our needs.
 
----
+## Ownership and property rights
 
 Thirdly, merely needing each other is not enough; there must also be clear and inalienable ownership rights. Ownership and property rights are closely related to sovereignty.
 
@@ -79,3 +81,5 @@ Because another person cannot violently seize the branch or stone from his hand,
 Bitcoin ensures that your private keys are your coins through cryptography and powerful computational power. No matter how powerful an individual or organization may be, they cannot seize your coins from you. Only in this way can your ownership of Bitcoin be a truly secure right.
 
 When ownership is lost, economic exchange ceases to exist.
+
+This whole chain — value as social relationship, then exchange, then price — is the same argument I trace from the other direction in [the origin of demand](/Crypto/the-origin-of-demand-why-bitcoin-holds-value). And if the point of a store of value is to survive the erosion of arbitrary money creation, [why a fixed supply is a feature rather than a flaw](/Crypto/Bitcoin-Fixed-Supply-Feature-Not-a-Flaw) is the natural next read.

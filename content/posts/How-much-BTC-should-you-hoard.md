@@ -11,6 +11,8 @@ url: "/Crypto/How-much-BTC-should-you-hoard"
 
 Often, friends struggle to determine the target amount when formulating a long-term investment plan. Some friends, with lower incomes, find it difficult to imagine owning 1 BTC, which is valued at around $30,000 or over 200,000 RMB. On the other hand, friends with more wealth feel that buying a few BTC doesn't seem satisfying enough.
 <!--more-->
+## Measure your position, not a round number
+
 In my opinion, it might be helpful to consider your current net worth relative to the global population of 8 billion people when estimating how much BTC you should hold. This approach allows you to maintain your wealth position without it diminishing.
 
 We owe this to Bitcoin, which provides a fairer measure of wealth. Its design, with a limited supply and inability for arbitrary inflation, ensures that the wealth stored in Bitcoin form doesn't passively erode, thereby safeguarding your financial position.
@@ -22,6 +24,8 @@ Even if we consider the conservative estimate of 0.336 BTC, the total cost at th
 If you believe that in your target timeframe, let's say 20 or 30 years from now, Bitcoin can only measure a fraction of global wealth, you can introduce a percentage to calculate accordingly. For example, if Bitcoin were to grow to 10% of the global wealth in 20-30 years, the previously mentioned estimate of 0.336 BTC would need to be multiplied by ten, resulting in 3.36 BTC. At the current cost, this would be around $100,000 or 700,000 RMB.
 
 In other words, individuals with a wealth level equivalent to the middle-class today can potentially achieve upward mobility to the elite class by actively accumulating Bitcoin. Even if the investment amount of $100,000 still seems high, you can consider a lower level.
+
+## Scaling the estimate down to your own bracket
 
 The next wealth level after a net worth of one million US dollars is the middle-class with a wealth range of $100,000 to one million US dollars. There are approximately 627 million individuals worldwide (8.9% of the global population) in this category. If we add the two aforementioned classes together, it totals around 689.5 million people, dividing the 21 million BTC among them, resulting in no more than 0.03 BTC per person. At today's cost, this would be around $915 or approximately 6,500 RMB, which is less than 10,000 RMB.
 
@@ -35,7 +39,11 @@ If you have a monthly salary of 3,000 RMB and can save 1,000 RMB per month, that
 
 For readers who already have a higher level of wealth, you can extrapolate upwards. However, statistical data doesn't provide specific information on the number of individuals beyond the million-dollar net worth level. You may need to conduct further research using search engines.
 
-According to estimates by Credit Suisse, in 2021, there were approximately 218,200 individuals with a personal wealth of $50 million or more, known as ultra-high-net-worth (UHNW) individuals. With 21 million BTC divided among them, each person would have no more than 96 BTC. At the current cost, this would be less than $30 million or around 200 million RMB.
+According to estimates by Credit Suisse, in 2021, there were approximately 218,200 individuals with a personal wealth of $50 million or more, known as ultra-high-net-worth (UHNW) individuals.
+
+## Why the richest have the hardest time
+
+With 21 million BTC divided among them, each person would have no more than 96 BTC. At the current cost, this would be less than $30 million or around 200 million RMB.
 
 Interestingly, for someone with a net worth of only $50 million, asking them to invest $30 million to buy around 1,000 BTC would be quite challenging. This presents a greater difficulty compared to the calculations we made earlier, where a person with a net worth of $1 million spends $10,000 or someone with $100,000 spends $1,000. The challenge arises because $30 million is 60% of $50 million, while $10,000 is only 10% of $100,000, and $1,000 is only 10% of $10,000.
 
@@ -48,3 +56,5 @@ The lower someone's current wealth level is, the lower the cost and the greater 
 Furthermore, the wealth redistribution brought about by Bitcoin benefits the greatest number of people, thereby inevitably mobilizing and uniting the largest number of people worldwide. This establishes the largest and most profound consensus, which in turn further promotes and ensures the continuous increase of Bitcoin's proportion relative to the global wealth total.
 
 The more people participate, the more successful Bitcoin becomes. The more successful Bitcoin becomes, the more people benefit. The more people benefit, the more people participate. This is a positive feedback loop.
+
+The underlying reason this redistribution is even possible has less to do with Bitcoin's price and more to do with what saving in Bitcoin actually means — a point I unpack at length in [the essential significance of hoarding Bitcoin](/Crypto/The-Essential-Significance-of-Hoarding-Bitcoin).

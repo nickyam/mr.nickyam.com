@@ -43,6 +43,9 @@ defaultContentLanguage = "en"
 # ---------------------------------------------------------------------
 [params]
   title = "Mr.Yam"
+  # Homepage <title>. Kept separate from `title` so inner pages still read
+  # "Post Title | Mr.Yam" while the homepage carries search keywords.
+  homeTitle = "Mr.Yam — Bitcoin, Crypto & Web3 Commentary"
   description = "Mr.Yam — Bitcoin, crypto, Web3 and technology commentary. East Tells West."
   author = "Nick Yam"
   keywords = ["crypto", "btc", "china", "bitcoin", "web3", "tech"]

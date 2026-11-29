@@ -14,6 +14,8 @@ Overnight, Bitcoin continues to consolidate above the 30k level. Looking at the 
 
 <!--more-->
 
+## The dollar cycle and the Cantillon effect
+
 Regarding the harvesting of the US dollar in the global circulation, there are additional explanations in the internal reference material. Due to the Cantillon effect, every round of the circulation cycle brings pain to the world where liquidity is destroyed, while the United States emerges as the winner, gaining fresh dollars. The key issue is that all of this is man-made, not natural.
 
 In the cycle of US dollar circulation, what is the position of Bitcoin? Does it belong to the world or to the United States? How does it benefit or suffer at the beginning and end of the expansionary cycle, and at the beginning and end of the contractionary cycle?
@@ -21,6 +23,8 @@ In the cycle of US dollar circulation, what is the position of Bitcoin? Does it 
 The [Federal Reserve](/Crypto/The-Feds-Swan-Song) is the source of liquidity. The liquidity injected by the Federal Reserve flows into the United States through various channels and then spreads to the rest of the world. The United States can be seen as a small pond, while the world represents a larger reservoir. Of course, due to the United States' position as the world's largest economy, its pond holds a significant share compared to the rest of the world.
 
 How does the Federal Reserve create liquidity? Through the Treasury Department. The Treasury Department issues debt, and the Federal Reserve provides liquidity by injecting money into the system. This is the mechanism for issuing debt-based US dollars.
+
+## The four phases of one full cycle
 
 At the beginning of an expansionary cycle, institutions that have access to US dollars go on a buying spree worldwide. Asset prices soar, surpassing the performance of the US stock market. The US stock market, however, faces pressure due to capital outflows.
 
@@ -36,6 +40,8 @@ Furthermore, we have seen in the events that unfolded at the beginning of 2023 t
 
 Without delving into the causes and manipulations behind these facts, what we want to explore is which pool Bitcoin, as a new category of asset, will float in: the United States or the entire world?
 
+## Which pool does Bitcoin float in?
+
 If Bitcoin floats in the US pool, it would exhibit a pattern of initial decline during the expansion phase, a surge at the end of the expansion, a sharp decline at the beginning of the contraction, and a rise at the end of the contraction.
 
 If Bitcoin floats in the global pool, it would follow a tide of rise, rise, fall, fall in accordance with the US dollar cycle (please note that the order we discuss here is expansion-contraction, which is reverse to the order discussed on Twitter, contraction-expansion).
@@ -45,3 +51,5 @@ Currently, we are at the end of the contraction phase, with the world still expe
 Perhaps this is why the CEO of [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin), Larry Fink, has been emphasizing that Bitcoin is international. It is neither American nor foreign—it is international.
 
 If the Bitcoin spot ETF, which provides access to the US financial capital market, is approved and listed, connecting the pipeline of Bitcoin with the flow of water from the US pool, it would undoubtedly subject Bitcoin to greater buoyancy from the US pool.
+
+The mechanics of that dollar cycle — how liquidity is created, exported, and pulled back — are covered in more depth in [the story of the Fed's turn at the top of the cycle](/Crypto/The-Feds-Swan-Song). For a later look at how this plays out in price, see [why falling less than tech stocks is not the same as decoupling](/Crypto/Bitcoin-Lower-Drawdown-Not-Decoupling).

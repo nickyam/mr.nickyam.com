@@ -12,7 +12,7 @@ url: "/Crypto/the-origin-of-demand-why-bitcoin-holds-value"
 
 <!-- more -->
 
-# Introduction
+## Introduction
 
 Whenever the topic of the value of BTC (Bitcoin) is discussed, people often find themselves in endless debates. Even with the use of the three treasures - left-hand Austrian, right-hand Marxian - and reciting Keynes, it seems that the problem remains unresolved.
 
@@ -30,11 +30,13 @@ Some say BTC has value due to gray demands such as money laundering by criminals
 
 Some say BTC has value because it satisfies the needs of storing and transferring value for people.
 
+Some say BTC has value because it works as money rather than mere currency — a distinction I have argued elsewhere in [why hoarding Bitcoin matters](/Crypto/The-Essential-Significance-of-Hoarding-Bitcoin).
+
 The opinions vary, and there is no consensus.
 
 Some approach the issue from the perspective of production and supply, while others look at it from the viewpoint of consumption and demand, and still others analyze it through the lens of transactions and price discovery. Does value come from production, or does it come from demand? We cannot stay on the surface; instead, we need to delve deeper and explore the origin of demand.
 
-# Meaning of Demand
+## Meaning of Demand
 
 In economics, the term "demand" is typically considered in relation to its counterpart, "supply."
 
@@ -74,7 +76,7 @@ Keynes's Inner OS: As long as money is printed frantically, even dog feces can s
 
 Regardless of what people claim to be their economic philosophy, when it comes to real market investments with real money and real risks, they all fall at the feet of Keynes. Otherwise, why do investors worldwide always pay the utmost attention to the monetary policy of the [Federal Reserve](/Crypto/The-Feds-Swan-Song)!
 
-# Prerequisites of Demand
+## Prerequisites of Demand
 
 Through the analysis above, we understand that the prerequisites of demand are society, value, and market.
 
@@ -102,7 +104,7 @@ Bitcoin's immense computational power is a form of special violence, and Bitcoin
 
 This is why the more someone claims to be well-versed in economics, the more they may fail to understand Bitcoin. Because Bitcoin has too much, too many things that fall within the blind spots of their thinking.
 
-# Human Demand and Value of Bitcoin
+## Human Demand and Value of Bitcoin
 
 In summary, we have a rough understanding of the origin of demand.
 
@@ -117,3 +119,5 @@ Most altcoins cannot compete with high-level violence and instead depend on stat
 Demand begins with the human heart, and seeking comes from strength.
 
 Bitcoin, with its indestructible computational power, catalyzes people's needs into demand. Demand further transforms into value, and value further takes shape as price.
+
+If this chain — need, request, value, price — seems abstract, it is worth reading alongside a more concrete unpacking of [what value actually means](/Crypto/What_is_value), and a practical note on [how large a position Bitcoin deserves](/Crypto/How-much-BTC-should-you-hoard).

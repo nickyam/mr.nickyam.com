@@ -13,6 +13,8 @@ aliases:
 
 The most primitive storage need of humans, similar to squirrels storing pine cones for winter, is an instinctual response to future problems. This instinctual behavior does not require humans to possess such advanced thinking systems in their brains. Squirrels and many other animals can also anticipate the future.
 <!--more-->
+## Saving is an instinct, and a bet on the future
+
 The existence of this anticipation is not due to future uncertainty but rather future certainty. Winter will definitely come, food will become scarce, and I will still be alive. If any of these three points were not true, there would be no need to store food today.
 
 If I can foresee future problems that are certain to occur, such as losing income due to an economic downturn or losing the ability to work due to old age, but I have confidence in solving these problems, such as having a robust social security system to support me through difficult times, then I would not be inclined to save as much.
@@ -24,6 +26,8 @@ The strong desire for savings arises from the confidence that lies between optim
 However, saving money, unlike storing food, has a significant difference. Although both stem from the same instinct, they have distinct characteristics. In this article, we use the term "money" to refer to the nature of storing value and the term "currency" to refer to the nature of a medium of exchange. Correspondingly, "money" can be translated as "money" in English, while "currency" can be translated as "currency."
 
 By inventing money as a medium of value, humans have successfully deceived themselves.
+
+## Money is not food: the squirrel thought experiment
 
 Let's imagine I am a squirrel. It is autumn in the year 2023, and I am preparing to store 1,000 pine cones to survive the upcoming winter.
 
@@ -63,7 +67,11 @@ It is evident that exchange value and the emergence of money and currency occur 
 
 As productivity continues to advance, the standard for detaching oneself from labor can transition from losing labor conditions or labor capacity to losing labor necessity. We refer to this as "retirement" or "financial freedom."
 
-Why are humans willing to dedicate excessive labor for altruism and mutual assistance? It is not because humans are highly capable. On the contrary, it is because humans are individually incompetent.
+Why are humans willing to dedicate excessive labor for altruism and mutual assistance? It is not because humans are highly capable.
+
+## Why money forces cooperation between strangers
+
+On the contrary, it is because humans are individually incompetent.
 
 Imagine if John possesses superhuman abilities and can handle everything without the help of any other humans. In that case, John would have no need to acquire (human) money and savings to exchange for assistance. Moreover, he would not care about the life or death of others—just as he does not care about the life or death of ants.
 
@@ -75,7 +83,9 @@ Thus, I need to employ a deception. I offer Li something of no utility value in 
 
 Currency combines self-interest and greed, giving rise to altruism and mutual assistance as a miraculous catalyst. Its catalytic principle is to induce excessive labor and produce surplus goods.
 
-This system of cooperation based on money and currency is powerful, but it has two bugsTranslation:
+This system of cooperation based on money and currency is powerful, but it has two bugs:
+
+## Two bugs in the money system, and Bitcoin's answer
 
 The first bug lies in the aspect of excessive labor. When humans engage in extensive division of labor, it becomes impossible for us to determine the boundary between necessary and excessive labor. This creates an opportunity for cunning individuals to monopolize these surplus products. Thus, capitalism emerged.
 
@@ -109,4 +119,8 @@ This person is Satoshi Nakamoto.
 
 For all of humanity to save and assist each other better, we need better tools—tools that are not manipulated by third parties, even if those parties are skillful and adept, like [Federal Reserve](/Crypto/The-Feds-Swan-Song) Chairman Powell—tools that can better cope with future changes.
 
+## The essential significance
+
 The essence of hoarding Bitcoin lies in this fundamental significance.
+
+If the argument above holds, the practical follow-up question is simply how much to hold — which is what [this sizing framework](/Crypto/How-much-BTC-should-you-hoard) tries to answer, and why [value itself needs unpacking](/Crypto/What_is_value) before any target makes sense.

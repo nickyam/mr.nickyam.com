@@ -14,6 +14,8 @@ If you followed the investment advice of the [BlackRock](/Crypto/BlackRock_CEO_P
 
 <!--more-->
 
+## Why expert advice fails in investing
+
 We all know that in most fields, to excel at something, you need guidance from experts and masters, often needing to follow their instructions completely. You seek a doctor when you're sick, a lawyer when you're dealing with legal matters, and a mechanic when your car breaks down.
 
 But in the investment industry, this rule doesn't apply. Investing is not like seeking medical treatment, fighting a legal battle, or fixing a car; authority and experience don't necessarily equate to being correct. Even today's stock market legends like [Warren Buffett](/Crypto/Buffett_Outperforms_Bitcoin) and Charlie Munger cannot predict the past and future of Bitcoin.
@@ -34,6 +36,8 @@ Even though Levermore was already quite capable, he approached Thomas like a fan
 
 This shows that while experts and authorities can provide advice, they won't take responsibility for your wallet. If you blindly trust authority figures, you will lose your own judgment. Even if you make money, you won't know how you made it, and you might end up losing even more.
 
+## Can insider information save you? No.
+
 Now that we understand that we shouldn't listen to authorities, let's discuss whether we can rely on insider information. People often say that the capital market is a battlefield of information, where information represents opportunities and money. For example, if a small token has significant positive news, its price will rise. If you can access that information before it's publicly announced, you can buy in advance and wait to make money, right? The reality is quite different.
 
 Let's not even consider that using insider information for profit is illegal in today's compliant financial markets, which can result in fines and imprisonment. Even in times when insider trading was not illegal, Levermore refused to listen to any hearsay or inside rumors. Even if a friend told him the news sincerely, even if the friend put all his assets on the line, there was no guarantee that the information was reliable.
@@ -48,4 +52,6 @@ Levermore himself did not listen to insider information, but his wife fell victi
 
 It seems that this is the difference between the stock market guru's wife and the stock market guru himself. One listens to authority and insider information, while the other only trusts their own judgment.
 
-So, today, the two market trading rules we discussed are lessons and teachings that Levermore summarized more than a hundred years ago. If we can understand this principle earlier, we can at least avoid some detours. Alright, let's continue our discussion tomorrow to uncover the fatal mistakes that led to Levermore's final failure and his inability to turn things around. 
+So, today, the two market trading rules we discussed are lessons and teachings that Levermore summarized more than a hundred years ago. If we can understand this principle earlier, we can at least avoid some detours.
+
+The broader version of this warning — that markets punish anyone who substitutes someone else's judgment for their own — is the same theme behind [why solid analysis still misses the crowd](/Crypto/The-Worlds-Frenzy-Beyond-AI-Imagination), and a useful counterweight is [the case for Buffett's approach, honestly weighed](/Crypto/Buffett_Outperforms_Bitcoin). 

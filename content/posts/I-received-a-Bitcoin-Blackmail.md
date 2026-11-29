@@ -14,9 +14,14 @@ This evening, I received a special email from the mailbox that I haven't used fo
 
 <!--more-->
 
+## Why the threat was empty
+
 So, although this email was long, the core is just a leaked password i have already changed. Anything else that breaking into my camera, and the need to transfer bitcoins just made this email look even worse. If you come across this kind of email, keep calm first, and then search for similar cases on the Internet, you can see my article, and don’t worry about it. Of course, I also checked other websites and found that there are several similar reports , and you can also refer to them.
  
 like this:A second Bitcoin blackmail scam, based on hacked passwords
+
+## The full text of the email
+
 > The full text of my email is as follows:  
 > I am aware xxxxxxx is your pass. Lets get straight to purpose. Not one person has compensated me to investigate you. You don’t know me and you are most likely wondering why you’re getting this e mail?  
 > Well, i setup a malware on the X video clips (adult porn) web-site and you know what, you visited this web site to experience fun (you know what i mean). While you were watching videos, your web browser initiated functioning as a Remote Desktop having a key logger which provided me with accessibility to your display and also webcam. Just after that, my software program collected all of your contacts from your Messenger, FB, as well as email . and then i made a double-screen video. First part displays the video you were watching (you have a good taste ; )), and next part displays the recording of your webcam, yeah it is you.  
@@ -27,3 +32,9 @@ like this:A second Bitcoin blackmail scam, based on hacked passwords
 > B‌T‌C‌ ad‌dre‌ss: 12Q7NUp4Ex7F6PnnGf2jQDB5MfmguCBTzv  
 > [case SeNSiTiVe copy and paste it]  
 > if you have been curious about going to the cops, very well, this e-mail cannot be traced back to me. I have covered my moves. i am not trying to charge a fee a whole lot, i wish to be rewarded. You have%} one day tuCBTzv if i do not get the ‌bi‌tco‌in‌, i will definitely send out your video to all of your contacts including membe rs of your family, colleagues, and many others. Nonetheless, if i receive the payment, i will destroy the recording immediately. If you want evidence, reply Yup! & i definitely will send out your video to your 12 friends. This is the nonnegotiable offer that being said don’t waste my time and yours by responding to this e-mail.
+
+## The takeaway
+
+If you receive one of these, do not pay and do not panic. The whole message rests on a single leaked password — usually from an old database breach — wrapped in a story about a webcam and a keylogger that was never real. Change the password, enable two-factor authentication, and move on.
+
+It is also a reminder that most "hacks" people fear in crypto happen long before any private key is involved: the weak link is almost always a reused password or a careless click, not the cryptography itself. That theme runs through [why self-custody security is really about your own habits](/Crypto/Bitcoin-Self-Custody-PHP-Vulnerabilities) and, at the institutional scale, [how a whole platform's weakest stave decides its fate](/Crypto/Binance-Hack-Report-Barrel-Effect-Single-Point-Failure).

@@ -1,17 +1,36 @@
 ---
 title: "About"
 layout: "single"
-description: "About Mr.Yam — East Tells West."
+description: "About Mr.Yam — Bitcoin, crypto and quantum-security analysis written from an Eastern perspective for a global audience."
 ---
 
-Welcome to [Mr.Yam](https://mr.nickyam.com) , a platform dedicated to bridging the gap between the East and the West. As the founder of this website, I am passionate about sharing valuable insights, cultural experiences, and thought-provoking ideas from the East with the Western world.
+I am Nick Yam. I live in Hangzhou, on the east coast of China, and I write about Bitcoin, cryptography and the technology that surrounds them.
 
-Here we believe that cultural exchange and understanding are vital for a harmonious global community. Through engaging articles, captivating stories, and immersive multimedia content, we aim to provide a unique perspective on various aspects of Eastern culture, including art, philosophy, cuisine, traditions, technology and more.
+This site began years ago as a place for essays on culture, art and daily life. It has since become something narrower and, I think, more useful: a record of what crypto, security and emerging technology look like when viewed from inside a market most Western readers only see from the outside.
 
-Our goal is to foster a sense of curiosity and appreciation for the rich tapestry of Eastern heritage. Whether you are a seasoned traveler, a student of different cultures, or simply someone with a thirst for knowledge, Mr.Yam is here to enlighten and inspire you.
+## What this site covers
 
-Feel free to explore our website and immerse yourself in the vibrant world of the East. We encourage you to join the conversation, share your thoughts, and connect with like-minded individuals who share a passion for cultural exploration.
+Most of what I publish falls into four areas:
 
-If you have any questions, suggestions, or would like to collaborate, please don't hesitate to reach out to me at:**me@nickyam.com**
+- **Bitcoin and crypto** — protocol debates, market structure, custody, and the slow, messy process by which a network of strangers agrees on anything.
+- **Security and self-custody** — key management, wallet breaches, exchange failures, and the practical question of how an individual actually keeps an asset safe.
+- **Quantum and cryptography** — what the coming shift in computing means for elliptic-curve systems, signatures, and the assumptions Bitcoin is built on.
+- **AI and technology** — where machine intelligence genuinely helps, and where — as with markets — it only pretends to.
 
-Together, let us embark on a journey of discovery, as : East tells West.
+## Why "East Tells West"
+
+China, Hong Kong, Singapore and the wider Asian market are not a footnote to the crypto story; at times they have been the story. Regulation, mining, exchanges, capital flows and the mood of retail traders all look different from here than they do from a desk in New York or London. Much of what I publish starts from a Chinese-language source, report or conversation, and tries to explain it accurately to an English-speaking reader — including the parts a translated headline would flatten or miss.
+
+That is the idea behind the tagline: not translation for its own sake, but context one side of the world rarely gets about the other.
+
+## How I work
+
+I read Chinese- and English-language sources side by side, check figures against primary material where I can, and try to be explicit about the difference between what a document says and what I think it means. Where something cannot be verified, I would rather say so than dress a guess up as a fact.
+
+I am not a licensed financial advisor, and nothing here is investment advice. Markets are volatile; the purpose of this site is to help you understand them, not to tell you what to buy.
+
+## Get in touch
+
+Questions, corrections and collaboration requests are welcome: **me@nickyam.com**
+
+East tells West.
