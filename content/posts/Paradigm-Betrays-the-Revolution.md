@@ -1,5 +1,5 @@
 ---
-title: "Paradigm Betrays the Revolution"
+title: "Paradigm Deleted 'Crypto' From Its Own Website"
 date: "2023-07-07T21:53:32+08:00"
 toc: true
 categories:

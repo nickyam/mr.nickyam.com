@@ -1,5 +1,5 @@
 ---
-title: "Reasons for BTC Surpassing $100,000 Before the 2024 Halving"
+title: "Why Bitcoin Could Clear $100,000 Before the Halving"
 date: "2023-08-17T20:22:00+08:00"
 author: "Nick Yam"
 toc: true

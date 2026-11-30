@@ -1,5 +1,5 @@
 ---
-title: "Supply creates demand"
+title: "Supply Creates Demand: The Case for Bitcoin Mining"
 date: "2023-07-29T09:22:00+08:00"
 author: "Nick Yam"
 toc: true

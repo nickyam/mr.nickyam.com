@@ -1,5 +1,5 @@
 ---
-title: "BlackRock CEO Praises Bitcoin"
+title: "What BlackRock's CEO Really Said About Bitcoin"
 date: "2023-07-07T20:13:10+08:00"
 author: "Nick Yam"
 toc: true

@@ -1,5 +1,5 @@
 ---
-title: "How much BTC should you hoard?"
+title: "How Much Bitcoin Should You Actually Hold?"
 date: "2023-07-07T21:53:32+08:00"
 toc: true
 categories:

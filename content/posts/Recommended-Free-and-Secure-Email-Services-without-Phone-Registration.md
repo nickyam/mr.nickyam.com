@@ -1,5 +1,5 @@
 ---
-title: "Recommended Free and Secure Email Services without Phone Registration"
+title: "Free, Private Email That Never Asks for Your Phone"
 date: "2023-07-07T21:53:32+08:00"
 toc: true
 categories:

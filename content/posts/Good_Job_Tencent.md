@@ -1,5 +1,5 @@
 ---
-title: "Good Job, Tencent!"
+title: "Tencent's Q1: Growth, and a Restart in Investing"
 date: "2023-05-17T15:51:21+08:00"
 author: "Nick Yam"
 toc: true

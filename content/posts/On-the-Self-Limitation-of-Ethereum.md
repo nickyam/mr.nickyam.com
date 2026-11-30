@@ -1,5 +1,5 @@
 ---
-title: "On the Self-Limitation of Ethereum"
+title: "Ethereum's Real Ceiling Is Its Own Business Model"
 date: "2023-05-30T22:11:32+08:00"
 toc: true
 categories:

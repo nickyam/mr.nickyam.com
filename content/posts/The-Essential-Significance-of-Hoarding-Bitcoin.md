@@ -1,5 +1,5 @@
 ---
-title: "The Essential Significance of Hoarding Bitcoin"
+title: "Why Hoarding Bitcoin Is Not the Same as Greed"
 date: "2023-07-06T19:51:00+08:00"
 toc: true
 categories:

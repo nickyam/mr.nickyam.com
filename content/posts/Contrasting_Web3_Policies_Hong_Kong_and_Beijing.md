@@ -1,5 +1,5 @@
 ---
-title: "Contrasting Web3 Policies: Hong Kong's Virtual Asset Focus and Beijing's Internet 3.0 Emphasis"
+title: "Hong Kong vs Beijing: One Country, Two Web3 Bets"
 date: "2023-06-06T20:11:32+08:00"
 toc: true
 categories:

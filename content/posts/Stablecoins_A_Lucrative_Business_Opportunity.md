@@ -1,5 +1,5 @@
 ---
-title: "A Lucrative Business Opportunity of Stablecoins"
+title: "Stablecoins: The Most Profitable Business in Crypto"
 date: "2023-05-19T15:47:46+08:00"
 author: "Nick Yam"
 toc: true

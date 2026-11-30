@@ -1,5 +1,5 @@
 ---
-title: "The Security Debate and Collision between Proof of Stake (PoS) and Proof of Work (PoW) since Ethereum's Transition"
+title: "PoS vs PoW: Rebuilding the Security Argument"
 date: "2023-06-08T16:16:32+08:00"
 toc: true
 categories:

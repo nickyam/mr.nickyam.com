@@ -1,5 +1,5 @@
 ---
-title: "Don't Do Cryptocurrency Investments Without 10 Million Dollars"
+title: "Crypto Is a Rich Man's Game. Here's the Math"
 date: "2023-07-18T19:02:00+08:00"
 author: "Nick Yam"
 toc: true

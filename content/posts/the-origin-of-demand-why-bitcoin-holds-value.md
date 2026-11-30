@@ -1,5 +1,5 @@
 ---
-title: "The Origin of Demand, with a Discussion on Why Bitcoin Holds Value"
+title: "Why Bitcoin Has Value: A Theory of Demand"
 date: "2023-11-27T20:22:00+08:00"
 author: "Nick Yam"
 toc: true

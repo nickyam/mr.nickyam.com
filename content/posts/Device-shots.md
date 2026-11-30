@@ -1,5 +1,5 @@
 ---
-title: "Device shots – making shell screenshots online, supporting multi brand mobile phones, tablets, computers, TVs, monitors, smart watches"
+title: "Device Shots: Screenshots Inside Any Device Frame"
 date: "2023-05-01T20:50:00+08:00"
 toc: true
 categories:

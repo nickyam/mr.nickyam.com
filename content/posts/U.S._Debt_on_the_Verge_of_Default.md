@@ -1,5 +1,5 @@
 ---
-title: "U.S. Debt on the Verge of Default"
+title: "The Debt Ceiling Is Theater. The Debt Is Real."
 date: "2023-05-23T15:21:26+08:00"
 author: "Nick Yam"
 toc: true

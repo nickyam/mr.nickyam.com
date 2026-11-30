@@ -1,5 +1,5 @@
 ---
-title: "Earning Ability is the Best Alpha"
+title: "Your Salary Is the Best Alpha You'll Ever Get"
 date: "2023-07-17T09:12:00+08:00"
 author: "Nick Yam"
 toc: true

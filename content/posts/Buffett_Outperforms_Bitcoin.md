@@ -1,5 +1,5 @@
 ---
-title: "Buffett Outperforms Bitcoin"
+title: "Buffett Beats Bitcoin — If You Measure in Dollars"
 date: "2023-10-27T20:22:00+08:00"
 author: "Nick Yam"
 toc: true

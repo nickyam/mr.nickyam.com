@@ -1,5 +1,5 @@
 ---
-title: "The Fed’s Swan Song"
+title: "The Fed's Swan Song: A Balance Sheet in Retreat"
 date: "2023-07-26T11:22:00+08:00"
 author: "Nick Yam"
 toc: true

@@ -1,5 +1,5 @@
 ---
-title: "The Essence of the Internet is Marketing, and Web3 is Essentially Financial Marketing"
+title: "The Internet Runs on Marketing. So Does Web3."
 date: "2023-05-28T20:03:32+08:00"
 toc: true
 categories:

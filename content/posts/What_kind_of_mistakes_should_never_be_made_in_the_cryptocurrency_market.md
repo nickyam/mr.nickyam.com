@@ -1,5 +1,5 @@
 ---
-title: "What kind of mistakes should never be made in the cryptocurrency market?"
+title: "Why Expert Advice and Insider Tips Both Fail"
 date: "2023-07-10T12:12:00+08:00"
 author: "Nick Yam"
 toc: true

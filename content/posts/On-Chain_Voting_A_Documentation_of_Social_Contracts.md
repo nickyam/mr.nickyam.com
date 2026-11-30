@@ -1,5 +1,5 @@
 ---
-title: "< On-Chain Voting > A Documentation of Social Contracts"
+title: "On-Chain Voting Is a Social Contract, Not Code"
 date: "2023-05-27T18:12:41+08:00"
 author: "Nick Yam"
 toc: true

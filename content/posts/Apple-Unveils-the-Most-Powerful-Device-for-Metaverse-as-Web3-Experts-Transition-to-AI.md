@@ -1,5 +1,5 @@
 ---
-title: "Apple Unveils the Most Powerful Device for Metaverse as Web3 Experts Transition to AI"
+title: "Apple's Vision Pro Landed as Web3 Packed Up"
 date: "2023-06-07T20:50:12+08:00"
 toc: true
 categories:

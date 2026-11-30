@@ -1,5 +1,5 @@
 ---
-title: "What is Web3 Privacy? How is its Current Development?"
+title: "What Is Web3 Privacy, and Does It Exist Yet?"
 date: "2023-06-06T12:12:32+08:00"
 toc: true
 categories:

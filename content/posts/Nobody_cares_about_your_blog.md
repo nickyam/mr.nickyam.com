@@ -1,5 +1,5 @@
 ---
-title: "Nobody cares about your blog"
+title: "Nobody Cares About Your Blog. Publish It Anyway."
 date: "2023-07-01T19:01:00+08:00"
 author: "Nick Yam"
 toc: true
