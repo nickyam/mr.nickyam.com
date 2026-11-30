@@ -282,11 +282,14 @@
    column on ordinary laptop windows, so the menu wrapped to a second line.
    Stop the wrap, tighten the gaps, and let the menu take all remaining width
    with justify-content:space-between — items spread from just after the logo
-   to just before the search button, so there is no empty gap mid-bar. --gap
-   is untouched, so nav / body / footer keep the same left and right edges.
-   On phones the menu stays an overflow-x:auto scroller (min-width:0) and
-   flex-start keeps the first item reachable; space-between is only applied
-   above the breakpoint.
+   to just before the search button, so there is no empty gap mid-bar. Two
+   knobs refine the rhythm: a margin-inline-start on .menu opens extra space
+   after the logo (and narrows the space-between gaps), while padding-inline-end
+   on .menu keeps the search button from hugging the last item. --gap itself is
+   untouched, so nav / body / footer keep the same left and right edges.
+   On phones the menu stays an overflow-x:auto scroller (min-width:0), both
+   knobs are dropped and flex-start keeps the first item reachable;
+   space-between is only applied above the breakpoint.
    ------------------------------------------------------------------------- */
 .header-nav {
   flex-wrap: nowrap;
@@ -299,7 +302,8 @@
 .header-nav .menu {
   flex: 1 1 auto;
   min-width: 0;
-  margin-inline-start: 0;
+  margin-inline-start: 26px;
+  padding-inline-end: 10px;
   column-gap: 16px;
   justify-content: space-between;
 }
@@ -316,6 +320,8 @@
   .menu {
     flex: 1 1 auto;
     min-width: 0;
+    margin-inline-start: 0;
+    padding-inline-end: 0;
     column-gap: 14px;
     justify-content: flex-start;
   }
