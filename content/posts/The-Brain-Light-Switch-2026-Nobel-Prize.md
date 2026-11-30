@@ -70,7 +70,7 @@ To a neuroscientist, it was as if, rummaging through nature's toolbox, you sudde
 
 ## 04 2005: blue light flicks a neuron for the first time
 
-Before ChR2 ever entered a neuron, Gero Miesenböck had already proven something crucial: we really can use genetics to designate a group of neurons, then control them individually with light. In 2002 he put several key proteins from the fruit-fly visual system into ordinary neurons, giving cells that originally did not sense light the ability to respond to it.
+Before ChR2 ever entered a neuron, Gero Miesenböck had already shown that the idea worked: we really can use genetics to designate a group of neurons, then control them individually with light. In 2002 he put several key proteins from the fruit-fly visual system into ordinary neurons, giving cells that originally did not sense light the ability to respond to it.
 
 In 2005, with Susana Lima, he ran an experiment that is easy to picture: they made specific neurons express a P2X2 ion channel controlled by ATP, then injected ATP locked inside a chemical "cage." A laser pulse released the caged ATP, the designated neurons fired, and light pulses literally made a fruit fly jump, beat its wings, and launch a full escape response.
 

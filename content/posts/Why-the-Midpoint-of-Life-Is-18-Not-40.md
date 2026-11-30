@@ -61,7 +61,7 @@ What does this number mean?
 
 It means the 14 years from age 4 to 18 deliver roughly the same total subjective experience as the full 62 years from 18 to 80.
 
-All the firsts and palpitations, the confusion and recklessness, the joys and tears of your childhood and youth — those tiny yet vivid days, those profound yet burning moments — their combined weight in your life's memories is almost equal to your entire adulthood of several decades.
+All the firsts and palpitations, the confusion and recklessness, the joys and tears of your childhood and youth — those tiny yet vivid days, those burning moments — their combined weight in your life's memories is almost equal to your entire adulthood of several decades.
 
 This is why we always feel that the fullest, longest stretch of life stays frozen at 18. It is not that later days grew shorter; it is that each later year grew lighter in your perception.
 

@@ -13,7 +13,7 @@ url: "/Crypto/Stocks-Going-Fully-On-Chain-RWAs-True-Potential"
 
 A while back, CZ posted a view online that "IPOs will move on chain," which sparked a lot of discussion at the time.
 
-I saw that view too, but it didn't strike me as particularly profound.
+I saw that view too, but it didn't strike me as saying much.
 
 Looking back now, my initial reaction was simply that such a view amounted to this:
 
@@ -85,7 +85,7 @@ Technologically, I believe Ethereum already possesses such carrying capacity tod
 
 So regulation is the key.
 
-Before the SEC issued its exemption rule, such relaxed conditions looked like a "pipe dream." But now I believe this condition has become faintly visible. Moreover, this administration still has time ahead, and its direction and confidence in pushing the crypto ecosystem forward will not change.
+Before the SEC issued its exemption rule, such relaxed conditions looked like a "pipe dream." But now I believe this condition has become faintly visible. This administration still has time ahead, and its direction and confidence in pushing the crypto ecosystem forward will not change.
 
 So I believe the regulatory door will only open wider.
 

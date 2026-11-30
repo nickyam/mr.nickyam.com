@@ -56,7 +56,7 @@ Bitcoin's dominant position goes without saying; Ethereum's monopoly in smart co
 
 I am not very confident.
 
-**So all in all, on balance — whether from the angle of price or of risk — at least in the current situation, I would not buy UNI.**
+**So on balance — on price or on risk, in the current situation — I would not buy UNI.**
 
 ## References
 

@@ -53,7 +53,7 @@ Dorsey's insistence that Bitcoin become a peer-to-peer electronic cash system is
 
 First, Bitcoin basically cannot be used at scale as a medium of exchange in everyday life — at least not today.
 
-The consensus in today's society is still that fiat currency is the measure of value, not Bitcoin.
+The prevailing view is still that fiat currency is the measure of value, not Bitcoin.
 
 Beyond that, both the prevailing consensus around Bitcoin (most people treat it purely as a store of value) and its own technical architecture (no support for Turing-complete contracts) dictate that it will struggle to find real, practical use, and will rarely show up in commercial scenarios.
 

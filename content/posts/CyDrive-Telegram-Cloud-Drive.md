@@ -45,7 +45,7 @@ It serves a local admin dashboard (default port 8088, cyberpunk-style UI) with d
 Metadata lives in SQLite with WAL mode, recording the folder structure, each file's SHA-256 hash, and the matching Telegram message ID in a hierarchy. The project claims millisecond-level search across hundreds of thousands of files.
 
 **5. Large files are chunked automatically**
-Files over 2GB are split into smaller pieces on upload and merged seamlessly on download, so in theory there's no upper limit on single-file size.
+Files over 2GB are split into smaller pieces on upload and put back together on download, so in theory there's no upper limit on single-file size.
 
 **6. Encrypt if you're worried about exposure**
 It supports AES-256-GCM zero-knowledge encryption, so files are encrypted before they ever leave your machine — Telegram only ever stores ciphertext.

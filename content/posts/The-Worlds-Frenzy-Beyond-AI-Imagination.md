@@ -33,7 +33,7 @@ Thinking about this, I came to see why you cannot place your investment judgment
 
 Whether it is AlphaGo mastering Go, or Claude or GPT proving hard math theorems, these breakthroughs come from breaking through the brain's computational bottleneck. But the problems these AIs solve are logical — strictly logical, without a trace of illogic.
 
-Because A, therefore B. Because B, therefore C. Link upon link, seamless, airtight. This is exactly where AI excels.
+Because A, therefore B. Because B, therefore C. Link upon link, no gaps, airtight. This is exactly where AI excels.
 
 If I drive at 100 km/h on the highway to a city 100 km away, leaving at eight, I can predict that — absent accidents — I will arrive a little after nine, in time for a 9:30 meeting. That predictive power comes from the physics formula: speed equals distance divided by time. Physics formulas are logical.
 
