@@ -1,5 +1,5 @@
 ---
-title: "If the Riemann Hypothesis Is Proved, Is Bitcoin Still Safe?"
+title: "If the Riemann Hypothesis Falls, Is Bitcoin Safe?"
 date: "2026-11-23T12:16:00+08:00"
 author: "Nick Yam"
 toc: true

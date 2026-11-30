@@ -1,5 +1,5 @@
 ---
-title: "Why AI Output Gets Worse the More You Edit It (and How to Fix It)"
+title: "Why AI Output Gets Worse the More You Edit It"
 date: "2026-10-21T08:17:00+08:00"
 author: "Nick Yam"
 toc: true

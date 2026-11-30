@@ -1,5 +1,5 @@
 ---
-title: "Why Blockchain Matters More as AI Gets More Powerful"
+title: "Why Blockchain Matters More as AI Gets Stronger"
 date: "2026-10-19T18:05:00+08:00"
 author: "Nick Yam"
 toc: true

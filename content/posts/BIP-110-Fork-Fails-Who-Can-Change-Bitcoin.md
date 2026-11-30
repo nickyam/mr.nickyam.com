@@ -1,5 +1,5 @@
 ---
-title: "BIP-110 Fork Fails: Who Has the Right to Change Bitcoin?"
+title: "BIP-110 Fork Fails: Who Can Change Bitcoin?"
 date: "2026-08-11T09:00:00+08:00"
 author: "Nick Yam"
 toc: true

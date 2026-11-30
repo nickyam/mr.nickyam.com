@@ -1,5 +1,5 @@
 ---
-title: "South Korea Bans 29 Overseas Crypto Exchanges — MEXC, OKX, KuCoin and Others Delisted"
+title: "South Korea Bans 29 Overseas Crypto Exchanges"
 date: "2026-08-05T10:36:00+08:00"
 author: "Nick Yam"
 toc: true

@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin Falling Less Than Tech Stocks Isn't Decoupling: Lower Beta vs. True Independence"
+title: "Lower Beta Is Not Decoupling: Bitcoin vs Tech"
 date: "2026-10-23T14:03:00+08:00"
 author: "Nick Yam"
 toc: true

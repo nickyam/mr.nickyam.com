@@ -1,5 +1,5 @@
 ---
-title: "How to prevent the spread of COVID-19 when staying home"
+title: "Staying Home: How to Limit COVID-19 Spread"
 date: "2020-04-05T21:00:32+08:00"
 toc: true
 categories:

@@ -1,5 +1,5 @@
 ---
-title: "Why Bitcoin Self-Custody Is Safe: Lessons from the Critical PHP Vulnerabilities"
+title: "What PHP's 9.2 Bugs Say About Self-Custody"
 date: "2026-10-22T22:15:00+08:00"
 author: "Nick Yam"
 toc: true

@@ -1,5 +1,5 @@
 ---
-title: "Jack Dorsey: If Bitcoin Ends Up Just Digital Gold, It Has Failed"
+title: "Jack Dorsey: Digital Gold Alone Means Failure"
 date: "2026-10-21T18:04:00+08:00"
 author: "Nick Yam"
 toc: true

@@ -1,5 +1,5 @@
 ---
-title: "Frankly, DeepSeek Harness Is Not an Agent Product at All"
+title: "DeepSeek Harness Is Not an Agent Product"
 date: "2026-08-12T09:22:00+08:00"
 author: "Nick Yam"
 toc: true

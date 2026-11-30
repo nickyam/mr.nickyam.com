@@ -1,5 +1,5 @@
 ---
-title: "The resolution of macOS beta update prompts insufficient space, infinite loop restart"
+title: "macOS Beta Update: Not Enough Space, Restart Loop"
 date: "2019-05-10T10:00:00+08:00"
 author: "Nick Yam"
 toc: true

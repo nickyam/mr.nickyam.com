@@ -1,5 +1,5 @@
 ---
-title: "FBI Agent Memorized the Seed Phrase, Stole $1 Million in Crypto"
+title: "FBI Agent Memorized the Seed Phrase, Stole $1M"
 date: "2026-08-06T12:27:00+08:00"
 author: "Nick Yam"
 toc: true

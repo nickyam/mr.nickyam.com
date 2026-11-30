@@ -1,5 +1,5 @@
 ---
-title: "The Quantum Mine: A Game-Theoretic Approach to the Quantum Threat"
+title: "The Quantum Mine: Game Theory Meets Quantum Risk"
 date: "2026-11-06T16:24:00+08:00"
 author: "Nick Yam"
 toc: true

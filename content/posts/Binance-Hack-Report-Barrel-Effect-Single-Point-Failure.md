@@ -1,5 +1,5 @@
 ---
-title: "What the Binance Hack Investigation Reveals About the Barrel Effect and Single Points of Failure"
+title: "Binance Hack Report: The Barrel Effect, Explained"
 date: "2026-11-04T11:18:00+08:00"
 author: "Nick Yam"
 toc: true

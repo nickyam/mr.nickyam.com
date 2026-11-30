@@ -1,5 +1,5 @@
 ---
-title: "Shattering the Quantum FUD: Why Bitcoin's Cryptography Won't Crack Anytime Soon"
+title: "Shattering the Quantum FUD: Bitcoin Won't Crack"
 date: "2026-10-19T11:51:00+08:00"
 author: "Nick Yam"
 toc: true

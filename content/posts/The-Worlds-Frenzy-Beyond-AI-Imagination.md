@@ -1,5 +1,5 @@
 ---
-title: "The World's Frenzy Is Beyond Anything AI Can Imagine"
+title: "The World's Frenzy Is Beyond AI's Logic"
 date: "2026-11-24T12:20:00+08:00"
 author: "Nick Yam"
 toc: true

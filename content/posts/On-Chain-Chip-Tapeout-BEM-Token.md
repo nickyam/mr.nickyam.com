@@ -1,5 +1,5 @@
 ---
-title: "On-Chain Chip Tapeout on BNB Chain: Will Value Accrue to the BEM Token?"
+title: "Chip Tapeout on BNB Chain: Who Gets the Value?"
 date: "2026-10-20T18:00:00+08:00"
 author: "Nick Yam"
 toc: true

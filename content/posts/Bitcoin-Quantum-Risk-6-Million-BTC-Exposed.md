@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin Quantum Risk: 6 Million BTC Exposed — Where Does It Come From?"
+title: "6 Million BTC Are Already Exposed to Quantum Risk"
 date: "2026-10-22T09:45:00+08:00"
 author: "Nick Yam"
 toc: true

@@ -1,5 +1,5 @@
 ---
-title: "Liu Cixin on ChatGPT - Human Ineptitude as Humanity's Final Barrier"
+title: "Liu Cixin on ChatGPT: Human Ineptitude"
 date: "2023-05-27T15:00:19+08:00"
 author: "Nick Yam"
 toc: true

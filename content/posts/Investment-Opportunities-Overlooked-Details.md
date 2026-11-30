@@ -1,5 +1,5 @@
 ---
-title: "Investment Opportunities Hide in Overlooked Details: Nvidia, Anthropic, and Bitcoin"
+title: "Investment Ideas Hide in Overlooked Details"
 date: "2026-10-22T18:46:00+08:00"
 author: "Nick Yam"
 toc: true

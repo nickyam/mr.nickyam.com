@@ -1,5 +1,5 @@
 ---
-title: "Could Mathematical Superintelligence Crack Bitcoin's Signature Algorithm Within Months?"
+title: "Can AI Math Crack Bitcoin? Cryptographers Say No"
 date: "2026-10-08T11:52:00+08:00"
 author: "Nick Yam"
 toc: true

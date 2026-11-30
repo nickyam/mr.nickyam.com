@@ -1,5 +1,5 @@
 ---
-title: "A Beam of Light as the Brain's Switch: The 2026 Nobel Prize in Medicine"
+title: "A Beam of Light as the Brain's Switch: 2026 Nobel"
 date: "2026-10-12T22:58:00+08:00"
 author: "Nick Yam"
 toc: true

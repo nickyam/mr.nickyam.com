@@ -1,5 +1,5 @@
 ---
-title: "Blast and Blur Shut Down: How Pacman's $850M Airdrop Playbook Ran Out of Money"
+title: "$850M Out, $2.26 In: Blast and Blur Shut Down"
 date: "2026-10-20T13:50:00+08:00"
 author: "Nick Yam"
 toc: true

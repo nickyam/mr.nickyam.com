@@ -1,5 +1,5 @@
 ---
-title: "Binance Hot Wallet Breached: $5.6 Billion Drained Overnight"
+title: "Binance Hot Wallet Breached: $5.6B Drained"
 date: "2026-10-30T12:03:00+08:00"
 author: "Nick Yam"
 toc: true

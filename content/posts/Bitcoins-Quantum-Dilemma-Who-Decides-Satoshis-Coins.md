@@ -1,5 +1,5 @@
 ---
-title: "Bitcoin's Quantum Dilemma: Who Decides Satoshi's Exposed Coins?"
+title: "Bitcoin's Quantum Dilemma: Satoshi's 1M Coins"
 date: "2026-10-20T17:29:00+08:00"
 author: "Nick Yam"
 toc: true
