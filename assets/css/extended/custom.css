@@ -331,19 +331,44 @@
 }
 
 /* -------------------------------------------------------------------------
-   Mobile nav (2026-11-25): PaperMod turns .menu into a horizontal scroller
+   Header: keep the menu on the logo's row (2026-11-30)
+   PaperMod's .header-nav is flex-wrap:wrap with a 24px column-gap. With eight
+   menu items the logo (~125px) + menu (~560px) exceed the shared 680px content
+   column, so on ordinary laptop windows the whole menu wrapped to a second
+   line under "Mr.Yam". Tighten only the gaps (24→16px), stop the wrap, and
+   let the parent's space-between pin the menu to the right edge. --gap itself
+   is untouched, so nav / body / footer keep the same left and right edges.
+   The menu keeps its overflow-x:auto scroller for narrow screens; because it
+   can shrink (min-width:0) it never widens the page. Deliberately no
+   justify-content:flex-end here — on an overflowing flex scroller that makes
+   the first items unreachable by scrolling.
+   ------------------------------------------------------------------------- */
+.header-nav {
+  flex-wrap: nowrap;
+  column-gap: 16px;
+}
+.header-nav .logo {
+  flex: 0 0 auto;
+}
+.header-nav .menu {
+  flex: 0 1 auto;
+  min-width: 0;
+  column-gap: 16px;
+}
+
+/* Mobile nav (2026-11-25): PaperMod turns .menu into a horizontal scroller
    (overflow-x:auto + nowrap), but as a flex child it keeps its default
    min-width:auto, so with 8-9 menu items its min-content width pushed the
    whole page wider than the viewport — cards and body text were clipped at
-   the right edge on phones. Let the menu shrink and scroll instead.
-   ------------------------------------------------------------------------- */
+   the right edge on phones. Let the menu shrink and scroll instead. */
 @media screen and (max-width: 768px) {
   .header-nav {
-    column-gap: 0;
+    column-gap: 12px;
   }
   .menu {
     flex: 1 1 auto;
     min-width: 0;
+    column-gap: 14px;
   }
 }
 
