@@ -296,3 +296,6 @@
 /tags/tesla/page/1/ /tags/tesla/ 301
 /tags/tokenization/page/1/ /tags/tokenization/ 301
 /tags/web3/page/1/ /tags/web3/ 301
+# 2026-11-30: standalone /search/ page retired; search is now a header modal.
+/search / 301
+/search/ / 301

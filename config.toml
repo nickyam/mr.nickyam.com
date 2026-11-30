@@ -137,11 +137,9 @@ mainSections = ["posts"]
     name = "About"
     url = "/about/"
     weight = 60
-  [[menu.main]]
-    identifier = "search"
-    name = "Search"
-    url = "/search/"
-    weight = 70
+  # Search is no longer a menu item / standalone page (2026-11-30): the header
+  # now has a magnifier button that opens a centred modal. See
+  # static/js/search-modal.js and layouts/_partials/header.html.
   [[menu.main]]
     identifier = "privacy"
     name = "Privacy"

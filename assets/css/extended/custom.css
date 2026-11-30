@@ -103,107 +103,39 @@
 }
 
 /* -------------------------------------------------------------------------
-   Homepage redesign (2026-11-29)
-   Problems it fixes:
-   1. The site name appeared twice on screen — once as the nav logo, once as the
-      page H1 — so the first thing a visitor read was "Mr.Yam, Mr.Yam".
-   2. The tagline sat as a bare paragraph jammed under that H1, visually colliding
-      with whatever the browser floats nearby.
-   3. Post cards were flat white rectangles on a light-gray page: the 1px
-      rgb(238,238,238) border was invisible, so the list read as one long wall.
-   The new hero is editorial (kicker → serif headline → sub → meta), and cards
-   get a real hairline, a slightly larger radius and a restrained hover lift.
-   Everything is driven by CSS variables so the dark theme follows automatically.
+   Homepage cards (2026-11-29, simplified 2026-11-30)
+   Original problem: post cards were flat white rectangles on a light-gray page;
+   the theme's 1px rgb(238,238,238) border was invisible, so the list read as
+   one long wall. Cards now get a real hairline, a 12px radius and a restrained
+   hover lift, driven by CSS variables so dark theme follows automatically.
+   The editorial hero added the same day (kicker / serif headline / standfirst /
+   byline) was REMOVED on 2026-11-30 — the user found it too decorative above a
+   plain list of posts. The homepage's only H1 is now the section label below.
    ------------------------------------------------------------------------- */
 :root {
   --card-border: rgba(17, 24, 39, 0.09);
   --card-border-hover: rgba(17, 24, 39, 0.22);
   --card-shadow: 0 1px 2px rgba(17, 24, 39, 0.04), 0 10px 26px -14px rgba(17, 24, 39, 0.22);
-  --hero-accent: #b45309;
 }
 :root[data-theme="dark"] {
   --card-border: rgba(255, 255, 255, 0.09);
   --card-border-hover: rgba(255, 255, 255, 0.22);
   --card-shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 12px 30px -16px rgba(0, 0, 0, 0.85);
-  --hero-accent: #e0a35c;
 }
 
-/* --- Hero ---------------------------------------------------------------- */
-/* 2026-11-30: the first pass read as "one wall of text". The nav already adds
-   24px of .main padding (and wraps to two lines on ~800px viewports), while the
-   hero's four blocks were all separated by roughly the same small gap. Rebuild
-   the rhythm as three groups instead: kicker+headline / standfirst / byline,
-   with a real gap between groups and less dead air above the kicker. */
-.home-hero {
-  padding: 0.35rem 0 0;
-}
-.home-hero p {
-  margin: 0;
-}
-.hero-kicker {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--hero-accent);
-}
-.hero-kicker::before {
-  content: "";
-  width: 26px;
-  height: 1px;
-  background: currentColor;
-  opacity: 0.6;
-}
-/* Serif headline, same stack as the article body — the homepage should feel
-   like the cover of the same publication, not a different product. */
-.hero-title {
-  margin: 1.35rem 0 1.9rem !important;
-  font-family: Charter, "Bitstream Charter", Georgia, "Times New Roman", serif;
-  font-size: clamp(30px, 5.1vw, 38px);
-  font-weight: 700;
-  line-height: 1.24;
-  letter-spacing: -0.02em;
-  color: var(--primary);
-  text-wrap: balance;
-}
-.hero-sub {
-  max-width: 33em;
-  font-size: 1.0625rem;
-  line-height: 1.8;
-  color: var(--secondary);
-  text-wrap: pretty;
-}
-.hero-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.15rem 0;
-  margin-top: 2.2rem !important;
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--secondary);
-  opacity: 0.85;
-}
-/* Interpuncts between facts, so the line wraps on word boundaries instead of
-   leaving a stray "· 2006" alone on a second line on narrow phones. */
-.hero-meta span + span::before {
-  content: "·";
-  margin: 0 0.5em;
-  opacity: 0.6;
-}
-
-/* --- Section label ("Latest writing") ------------------------------------ */.home-section-label {
+/* --- Section label = homepage H1 ("Latest writing on Bitcoin and crypto") -- */
+/* 2026-11-30: with the hero gone, this label carries the homepage's only <h1>.
+   Keep it visually quiet (small caps + hairline) but let the underlying text
+   hold the topic keywords for search engines. `h1` defaults are overridden
+   here: 0.75rem / 600 / explicit margins. */
+.home-section-label {
   display: flex;
   align-items: center;
   gap: 0.85rem;
-  margin: 3.25rem 0 1.5rem;
-  font-size: 0.7rem;
+  margin: 1.75rem 0 1.5rem;
+  font-size: 0.75rem;
   font-weight: 600;
+  line-height: 1.5;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--secondary);
@@ -282,29 +214,8 @@
 }
 
 @media screen and (max-width: 600px) {
-  /* Keep the desktop rhythm but scale the gaps down — a 3.25rem section gap
-     on a phone would push the first card below the fold. */
-  .home-hero {
-    padding-top: 0.55rem;
-  }
-  .hero-title {
-    margin: 1.1rem 0 1.4rem !important;
-    line-height: 1.2;
-  }
-  .hero-sub {
-    font-size: 1rem;
-    line-height: 1.7;
-  }
-  .hero-meta {
-    margin-top: 1.6rem !important;
-  }
   .home-section-label {
-    margin: 2.25rem 0 1.25rem;
-  }
-  /* "Writing since 2006" is the least useful of the three facts and the one
-     most likely to wrap badly — drop it rather than let it dangle. */
-  .hero-meta-since {
-    display: none;
+    margin: 1.35rem 0 1.25rem;
   }
   .main .post-entry,
   .main .first-entry {
@@ -345,6 +256,7 @@
    ------------------------------------------------------------------------- */
 .header-nav {
   flex-wrap: nowrap;
+  justify-content: flex-start;
   column-gap: 16px;
 }
 .header-nav .logo {
@@ -353,6 +265,7 @@
 .header-nav .menu {
   flex: 0 1 auto;
   min-width: 0;
+  margin-inline-start: auto;
   column-gap: 16px;
 }
 
@@ -369,6 +282,170 @@
     flex: 1 1 auto;
     min-width: 0;
     column-gap: 14px;
+  }
+}
+
+/* -------------------------------------------------------------------------
+   Search button + centred modal (2026-11-30)
+   The button is a direct child of .header-nav, AFTER the scrollable .menu, so
+   it stays visible at the far right even on phones where the menu scrolls.
+   The dialog is built by static/js/search-modal.js from /index.json — no
+   external library, no standalone /search/ page.
+   ------------------------------------------------------------------------- */
+.search-toggle {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--header-height);
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+  cursor: pointer;
+  opacity: 0.8;
+}
+.search-toggle:hover,
+.search-toggle:focus-visible {
+  opacity: 1;
+}
+.search-toggle svg {
+  pointer-events: none;
+}
+
+body.search-open {
+  overflow: hidden;
+}
+.search-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(64px, 13vh, 140px) 20px 20px;
+  background: rgba(17, 24, 39, 0.45);
+  backdrop-filter: blur(2px);
+}
+.search-overlay.is-open {
+  display: flex;
+}
+:root[data-theme="dark"] .search-overlay {
+  background: rgba(0, 0, 0, 0.68);
+}
+.search-dialog {
+  width: min(560px, 100%);
+  max-height: calc(100vh - 100px);
+  display: flex;
+  flex-direction: column;
+  background: var(--entry);
+  border: 1px solid var(--card-border);
+  border-radius: 14px;
+  box-shadow: 0 24px 60px -12px rgba(17, 24, 39, 0.35);
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+.search-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--card-border);
+}
+.search-field-icon {
+  flex: 0 0 auto;
+  color: var(--secondary);
+}
+.search-field input {
+  flex: 1 1 auto;
+  min-width: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--primary);
+  font: inherit;
+  font-size: 17px;
+}
+.search-field input::placeholder {
+  color: var(--secondary);
+  opacity: 0.8;
+}
+.search-close {
+  flex: 0 0 auto;
+  padding: 4px 6px;
+  border: 1px solid var(--card-border);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--secondary);
+  font: inherit;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+}
+.search-close:hover {
+  color: var(--primary);
+  border-color: var(--card-border-hover);
+}
+.search-results {
+  overflow-y: auto;
+  padding: 6px 0;
+}
+.search-result {
+  display: block;
+  padding: 11px 18px;
+  color: var(--primary);
+  text-decoration: none;
+}
+.search-result:hover,
+.search-result:focus-visible {
+  background: rgba(127, 127, 127, 0.12);
+  outline: 0;
+}
+.search-result-title {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.search-result-summary {
+  display: block;
+  margin-top: 3px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--secondary);
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.search-empty {
+  margin: 0;
+  padding: 26px 18px;
+  font-size: 14px;
+  color: var(--secondary);
+}
+.search-hint {
+  padding: 10px 18px;
+  border-top: 1px solid var(--card-border);
+  font-size: 11.5px;
+  color: var(--secondary);
+}
+.search-hint kbd {
+  padding: 1px 4px;
+  border: 1px solid var(--card-border);
+  border-radius: 4px;
+  font: inherit;
+  font-size: 10px;
+}
+@media screen and (max-width: 600px) {
+  .search-overlay {
+    padding: 64px 14px 14px;
+  }
+  .search-dialog {
+    border-radius: 12px;
+  }
+  /* Keyboard hints are useless on a touch screen and the line wraps awkwardly. */
+  .search-hint {
+    display: none;
   }
 }
 
