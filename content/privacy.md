@@ -10,7 +10,7 @@ ShowShareButtons: false
 comments: false
 ---
 
-**Last updated: 25 November 2026**
+**Last updated: 30 November 2026**
 
 This site, `mr.nickyam.com` ("Mr.Yam", "we", "us"), is a personal blog about Bitcoin, crypto, technology and the occasional note about the world. This page explains what happens to data when you read it. It is deliberately short, because we collect very little.
 
@@ -22,7 +22,7 @@ This site, `mr.nickyam.com` ("Mr.Yam", "we", "us"), is a personal blog about Bit
 
 ## What is processed automatically
 
-Like every website, our hosting provider processes the technical request needed to deliver a page: IP address, user agent, requested URL and timestamp. This site is served by **Cloudflare Pages**, so those requests are handled by Cloudflare's edge network under [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/). Server logs are kept by the provider for security and abuse prevention, not for marketing.
+Like every website, our hosting provider processes the technical request needed to deliver a page: IP address, user agent, requested URL and timestamp. Those requests pass through the provider's edge network and are handled under its privacy policy. Server logs are kept by the provider for security and abuse prevention, not for marketing.
 
 If you email us, we keep your message and address only to reply to you.
 
@@ -30,7 +30,7 @@ If you email us, we keep your message and address only to reply to you.
 
 This site itself sets **no tracking cookies**. Two things are stored in your browser:
 
-1. **`pref-theme`** — a `localStorage` entry that remembers whether you chose the light or dark theme. It never leaves your browser.
+1. **Theme preference** — a small setting stored in your browser that remembers whether you chose the light or dark theme. It never leaves your browser.
 2. **Advertising cookies** — set by Google when ads are shown (see below), not by us.
 
 ## Advertising (Google AdSense)
