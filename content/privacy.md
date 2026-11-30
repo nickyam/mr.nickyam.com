@@ -35,7 +35,7 @@ This site itself sets **no tracking cookies**. Two things are stored in your bro
 
 ## Advertising (Google AdSense)
 
-This site displays advertising through **Google AdSense** (publisher ID `pub-7114121088728794`).
+This site displays advertising through **Google AdSense**. Ads are served by Google, not by us, and we do not pass them any information we hold about readers.
 
 - Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites.
 - Google's use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet.
