@@ -276,17 +276,17 @@
 }
 
 /* -------------------------------------------------------------------------
-   Header: keep the menu on the logo's row (2026-11-30)
-   PaperMod's .header-nav is flex-wrap:wrap with a 24px column-gap. With eight
-   menu items the logo (~125px) + menu (~560px) exceed the shared 680px content
-   column, so on ordinary laptop windows the whole menu wrapped to a second
-   line under "Mr.Yam". Tighten only the gaps (24→16px), stop the wrap, and
-   let the parent's space-between pin the menu to the right edge. --gap itself
+   Header: one row, spread across the full column (2026-11-30)
+   PaperMod's .header-nav is flex-wrap:wrap with a 24px column-gap. With six
+   menu items the logo + menu + search button do not fit the shared 680px
+   column on ordinary laptop windows, so the menu wrapped to a second line.
+   Stop the wrap, tighten the gaps, and let the menu take all remaining width
+   with justify-content:space-between — items spread from just after the logo
+   to just before the search button, so there is no empty gap mid-bar. --gap
    is untouched, so nav / body / footer keep the same left and right edges.
-   The menu keeps its overflow-x:auto scroller for narrow screens; because it
-   can shrink (min-width:0) it never widens the page. Deliberately no
-   justify-content:flex-end here — on an overflowing flex scroller that makes
-   the first items unreachable by scrolling.
+   On phones the menu stays an overflow-x:auto scroller (min-width:0) and
+   flex-start keeps the first item reachable; space-between is only applied
+   above the breakpoint.
    ------------------------------------------------------------------------- */
 .header-nav {
   flex-wrap: nowrap;
@@ -297,10 +297,11 @@
   flex: 0 0 auto;
 }
 .header-nav .menu {
-  flex: 0 1 auto;
+  flex: 1 1 auto;
   min-width: 0;
-  margin-inline-start: auto;
+  margin-inline-start: 0;
   column-gap: 16px;
+  justify-content: space-between;
 }
 
 /* Mobile nav (2026-11-25): PaperMod turns .menu into a horizontal scroller
@@ -316,6 +317,7 @@
     flex: 1 1 auto;
     min-width: 0;
     column-gap: 14px;
+    justify-content: flex-start;
   }
 }
 
