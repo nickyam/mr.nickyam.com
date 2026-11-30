@@ -1,5 +1,5 @@
 ---
-title: "Free, Private Email That Never Asks for Your Phone"
+title: "Free, Private Email Without Your Phone Number"
 date: "2023-07-07T21:53:32+08:00"
 toc: true
 categories:
