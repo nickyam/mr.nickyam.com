@@ -6,7 +6,7 @@ categories:
   - "Crypto"
 tags:
   - "Web3"
-url: "/Crypto/The-Essence-of-the-Internet-is-Marketing-and-Web3-is-Essentially-Financial-Marketing"
+url: "/Crypto/The-Internet-Is-Marketing-So-Is-Web3"
 ---
 
 There is a story people like to tell. Two classmates graduate together. A joins a tightly regulated software company; B joins an internet startup nobody has heard of. Years later A has become very good at standardized coding and project management, while B's company has listed, the options have multiplied, and B is financially free.

@@ -7,7 +7,7 @@ categories:
   - "Crypto"
 tags:
   - "Investing"
-url: "/Crypto/What_kind_of_mistakes_should_never_be_made_in_the_cryptocurrency_market"
+url: "/Crypto/Why-Expert-Advice-and-Insider-Tips-Fail"
 ---
 
 If you took the [BlackRock](/Crypto/BlackRock_CEO_Praises_Bitcoin) CEO's advice yesterday and went long Bitcoin, today's market has probably taught you something. So let's look at how Livermore, more than a hundred years ago, trusted the big shots and lost his money.

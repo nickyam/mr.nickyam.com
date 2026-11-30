@@ -11,7 +11,7 @@ url: "/Tech/Musk-has-arrived"
 
 Musk has arrived. Not only arrived — arrived with fanfare. And the arrival is not the story; the reception is.
 
-Which Musk? The one who builds [Tesla](/Crypto/Do_not_apply_double_standards_when_it_comes_to_carbon_emissions) cars, puts Starlink satellites in orbit, promises to send people to Mars, buys Twitter and lays off 70% of it, talks up Dogecoin at length and then calls it a scam on television.
+Which Musk? The one who builds [Tesla](/Crypto/Carbon-Double-Standards) cars, puts Starlink satellites in orbit, promises to send people to Mars, buys Twitter and lays off 70% of it, talks up Dogecoin at length and then calls it a scam on television.
 
 <!--more-->
 

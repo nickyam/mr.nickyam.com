@@ -6,7 +6,7 @@ categories:
   - "Tech"
 tags:
   - "Self-Hosting"
-url: "/Tech/Recommended-Free-and-Secure-Email-Services-without-Phone-Registration"
+url: "/Tech/Free-Email-Without-Phone-Number"
 ---
 
 An anonymous email account is worth having. It keeps your identity out of the headers, which matters when you are posting in a forum, signing up for a service, or dealing with someone you have never met. A separate address also keeps spam, solicitations and the fallout from a breach away from the mailbox that carries your real name. And it lets you move around online without the record accumulating against you.

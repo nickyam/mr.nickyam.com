@@ -7,7 +7,7 @@ categories:
 tags:
   - "AI"
   - "Apple"
-url: "/Tech/Apple-Unveils-the-Most-Powerful-Device-for-Metaverse-as-Web3-Experts-Transition-to-AI"
+url: "/Tech/Apple-Vision-Pro-as-Web3-Packed-Up"
 ---
 
 The first half of 2023 was a turning point for the metaverse, though not the one its promoters had in mind. Just as the web3 crowd was packing up, Apple announced the Vision Pro. Bill Gates had spent years telling Microsoft to go all in on the metaverse, then quietly moved to AI. Mark Zuckerberg, who renamed his company after the concept, admitted the strategy had been a mistake and cut staff to fund the pivot. The voices loudest about Web3 and the metaverse rebranded as AI people within weeks, declared AI the future, and waited for the followers to arrive.

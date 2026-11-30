@@ -7,7 +7,7 @@ categories:
   - "Tech"
 tags:
   - "AI"
-url: "/Tech/Liu-Cixin_on_ChatGPT_Human_Ineptitude_as_Humanitys_Final_Barrier"
+url: "/Tech/Liu-Cixin-on-ChatGPT-Human-Ineptitude"
 aliases:
   - "/Tech/Liu Cixin_on_ChatGPT_Human_Ineptitude_as_Humanity's_Final_Barrier.html"
 ---

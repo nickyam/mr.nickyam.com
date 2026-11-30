@@ -115,7 +115,7 @@ A pacifist will not use one poison to cure another. They propose radical reform 
 
 Pull out the bone of over-issuance, and the poison of the economic bug is cured.
 
-So they invented Bitcoin, which relies only on natural rules — [Proof of Work](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition) among them — to constrain its own creation. It cannot be over-issued at will, and the total is fixed.
+So they invented Bitcoin, which relies only on natural rules — [Proof of Work](/Crypto/PoS-vs-PoW-Security-Debate) among them — to constrain its own creation. It cannot be over-issued at will, and the total is fixed.
 
 That person was Satoshi Nakamoto.
 

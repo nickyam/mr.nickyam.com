@@ -20,7 +20,7 @@ What separates the two cases is reflexivity.
 
 In the second, voting on collective governance feeds back into the thing being governed.
 
-The Bitcoin whitepaper has Satoshi on [Proof of Work](/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition) as "one CPU, one vote", where CPU means a unit of computational power, so more power means more votes.
+The Bitcoin whitepaper has Satoshi on [Proof of Work](/Crypto/PoS-vs-PoW-Security-Debate) as "one CPU, one vote", where CPU means a unit of computational power, so more power means more votes.
 
 That is implicit voting, and it is automatic. What it decides is the system itself, above all the consensus the system needs in order to survive, and it is therefore reflexive — the system voting on its own continuation.
 

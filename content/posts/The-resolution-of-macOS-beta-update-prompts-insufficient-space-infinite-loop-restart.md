@@ -7,7 +7,7 @@ categories:
   - "Tech"
 tags:
   - "Apple"
-url: "/Tech/The-resolution-of-macOS-beta-update-prompts-insufficient-space-infinite-loop-restart"
+url: "/Tech/macOS-Beta-Update-Not-Enough-Space-Loop"
 robotsNoIndex: true
 sitemap:
   disable: true

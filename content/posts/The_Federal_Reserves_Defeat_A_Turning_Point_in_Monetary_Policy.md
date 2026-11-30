@@ -7,7 +7,7 @@ categories:
   - "World"
 tags:
   - "Macro"
-url: "/World/The_Federal_Reserves_Defeat_A_Turning_Point_in_Monetary_Policy"
+url: "/World/The-Feds-May-Hike-Was-a-Defeat"
 aliases:
   - "/World/The_Federal_Reserve's_Defeat_A_Turning_Point_in_Monetary_Policy.html"
 ---

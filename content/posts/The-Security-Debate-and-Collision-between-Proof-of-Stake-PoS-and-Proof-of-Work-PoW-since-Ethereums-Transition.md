@@ -7,7 +7,7 @@ categories:
 tags:
   - "Bitcoin"
   - "Ethereum"
-url: "/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition"
+url: "/Crypto/PoS-vs-PoW-Security-Debate"
 aliases:
   - "/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-(PoS)-and-Proof-of-Work-(PoW)-since-Ethereum's-Transition.html"
 ---

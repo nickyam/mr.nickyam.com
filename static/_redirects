@@ -222,3 +222,23 @@
 
 # HTML was being served as application/octet-stream at the extensionless path
 /World/U.S._Debt_on_the_Verge_of_Default /World/U.S._Debt_on_the_Verge_of_Default/ 301
+
+# Slug cleanup 2026-11-30: 9 over-long or misspelled article paths
+/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition /Crypto/PoS-vs-PoW-Security-Debate 301
+/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-PoS-and-Proof-of-Work-PoW-since-Ethereums-Transition/ /Crypto/PoS-vs-PoW-Security-Debate/ 301
+/Tech/Apple-Unveils-the-Most-Powerful-Device-for-Metaverse-as-Web3-Experts-Transition-to-AI /Tech/Apple-Vision-Pro-as-Web3-Packed-Up 301
+/Tech/Apple-Unveils-the-Most-Powerful-Device-for-Metaverse-as-Web3-Experts-Transition-to-AI/ /Tech/Apple-Vision-Pro-as-Web3-Packed-Up/ 301
+/Tech/The-resolution-of-macOS-beta-update-prompts-insufficient-space-infinite-loop-restart /Tech/macOS-Beta-Update-Not-Enough-Space-Loop 301
+/Tech/The-resolution-of-macOS-beta-update-prompts-insufficient-space-infinite-loop-restart/ /Tech/macOS-Beta-Update-Not-Enough-Space-Loop/ 301
+/Crypto/The-Essence-of-the-Internet-is-Marketing-and-Web3-is-Essentially-Financial-Marketing /Crypto/The-Internet-Is-Marketing-So-Is-Web3 301
+/Crypto/The-Essence-of-the-Internet-is-Marketing-and-Web3-is-Essentially-Financial-Marketing/ /Crypto/The-Internet-Is-Marketing-So-Is-Web3/ 301
+/Crypto/What_kind_of_mistakes_should_never_be_made_in_the_cryptocurrency_market /Crypto/Why-Expert-Advice-and-Insider-Tips-Fail 301
+/Crypto/What_kind_of_mistakes_should_never_be_made_in_the_cryptocurrency_market/ /Crypto/Why-Expert-Advice-and-Insider-Tips-Fail/ 301
+/Tech/Recommended-Free-and-Secure-Email-Services-without-Phone-Registration /Tech/Free-Email-Without-Phone-Number 301
+/Tech/Recommended-Free-and-Secure-Email-Services-without-Phone-Registration/ /Tech/Free-Email-Without-Phone-Number/ 301
+/Tech/Liu-Cixin_on_ChatGPT_Human_Ineptitude_as_Humanitys_Final_Barrier /Tech/Liu-Cixin-on-ChatGPT-Human-Ineptitude 301
+/Tech/Liu-Cixin_on_ChatGPT_Human_Ineptitude_as_Humanitys_Final_Barrier/ /Tech/Liu-Cixin-on-ChatGPT-Human-Ineptitude/ 301
+/Crypto/Do_not_apply_double_standards_when_it_comes_to_carbon_emissions /Crypto/Carbon-Double-Standards 301
+/Crypto/Do_not_apply_double_standards_when_it_comes_to_carbon_emissions/ /Crypto/Carbon-Double-Standards/ 301
+/World/The_Federal_Reserves_Defeat_A_Turning_Point_in_Monetary_Policy /World/The-Feds-May-Hike-Was-a-Defeat 301
+/World/The_Federal_Reserves_Defeat_A_Turning_Point_in_Monetary_Policy/ /World/The-Feds-May-Hike-Was-a-Defeat/ 301
