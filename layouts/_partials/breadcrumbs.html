@@ -1,0 +1,33 @@
+{{- /* PROJECT OVERRIDE of themes/PaperMod/layouts/_partials/breadcrumbs.html.
+     The /categories/ taxonomy index has no ancestors, so PaperMod renders no
+     breadcrumb at all. Emit a single Home crumb there so the header reads
+     "Home > Categories" on one line, matching the term pages. Every other
+     page keeps the theme output verbatim. Re-diff on PaperMod upgrades. */ -}}
+{{- if eq .RelPermalink "/categories/" }}
+<nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+  <a href="/">{{ i18n "home" | default "Home" }}</a>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+      stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+  </svg>
+</nav>
+{{- else if (.Param "ShowBreadCrumbs") -}}
+<nav class="breadcrumbs" role="navigation" aria-label="Breadcrumb">
+    {{- $ancestors := .Ancestors.Reverse -}}
+    {{- range $i, $bc := $ancestors }}
+        {{- if eq $i 0 }}
+            <a href="{{ $bc.RelPermalink }}">{{ i18n "home" | default "Home" }}</a>
+        {{- else }}
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+            <a href="{{ $bc.RelPermalink }}">{{ $bc.Title }}</a>
+        {{- end }}
+    {{- end }}
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-right">
+        <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+</nav>
+{{- end -}}

@@ -1,0 +1,35 @@
+{{- /* PROJECT OVERRIDE of themes/PaperMod/layouts/taxonomy.html — taxonomy
+     index pages (/categories/, /tags/). The theme renders no breadcrumb here.
+     2026-11-30: only /categories/ gets the Home crumb so its H1 sits on the
+     same line as the breadcrumb; /tags/ stays exactly as the theme ships.
+     Re-diff this file on PaperMod upgrades. */ -}}
+{{- define "main" }}
+
+{{- if .Title }}
+<header class="page-header">
+    {{- if eq .RelPermalink "/categories/" }}
+    {{- partial "breadcrumbs.html" . }}
+    {{- end }}
+    <h1>{{ .Title }}</h1>
+    {{- if .Description }}
+    <div class="post-description">
+        {{ .Description }}
+    </div>
+    {{- end }}
+</header>
+{{- end }}
+
+<ul class="terms-tags">
+    {{- $type := .Type }}
+        {{- range $key, $value := .Data.Terms.Alphabetical }}
+            {{- $name := .Name }}
+            {{- $count := .Count }}
+            {{- with site.GetPage (printf "/%s/%s" $type $name) }}
+            <li>
+                <a href="{{ .Permalink }}">{{ .LinkTitle }} <sup><strong><sup>{{ $count }}</sup></strong></sup> </a>
+            </li>
+        {{- end }}
+    {{- end }}
+</ul>
+
+{{- end }}{{/* end main */ -}}

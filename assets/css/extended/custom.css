@@ -154,24 +154,35 @@
   margin-bottom: 28px;
 }
 
-/* 2026-11-30: breadcrumb list pages (e.g. Home > Categories > World) used to
-   put the 40px term H1 on its own line under the 16px breadcrumb, which read as
-   two unrelated headers. Keep the H1 semantics but render it as the last
-   breadcrumb item: same 16px system font, same weight, same baseline. Pages
-   without breadcrumbs (/archives/, /tags/, /categories/) keep the big H1 +
-   description, so this is scoped to headers that actually contain one. */
-.main > .page-header:has(> .breadcrumbs) {
+/* 2026-11-30: breadcrumb headers (taxonomy lists, /categories/, /about/,
+   /privacy/) used to put a 40-42px title on its own line under the 16px
+   breadcrumb. Keep the H1 semantics but render the title as the last crumb:
+   same 16px system font, same weight, same baseline — e.g. "Home > Categories
+   > World", "Home > Categories", "Home > About".
+   ⚠ Article pages are deliberately excluded — they keep the big .post-title.
+   About/Privacy are targeted by "breadcrumb contains only one link": their
+   crumb is just Home, while every article has Home + Posts (2+ links). */
+.main > .page-header:has(> .breadcrumbs),
+.main .post-header:has(.breadcrumbs a:only-of-type) {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
   column-gap: 0.2rem;
 }
-.main > .page-header:has(> .breadcrumbs) h1 {
+.main > .page-header:has(> .breadcrumbs) h1,
+.main .post-header:has(.breadcrumbs a:only-of-type) .post-title {
   margin: 0;
   font-size: 16px;
   font-weight: 400;
   line-height: 1.5;
   color: var(--primary);
+}
+/* Description / meta are block siblings; keep them on their own line. */
+.main > .page-header:has(> .breadcrumbs) .post-description,
+.main .post-header:has(.breadcrumbs a:only-of-type) .post-description,
+.main .post-header:has(.breadcrumbs a:only-of-type) .post-meta {
+  flex: 0 0 100%;
+  margin-top: 10px;
 }
 .main > .page-header:has(> .breadcrumbs) h1 a[title="RSS"] svg {
   height: 1em;
