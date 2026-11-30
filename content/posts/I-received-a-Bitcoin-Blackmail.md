@@ -1,5 +1,5 @@
 ---
-title: "I received a Bitcoin Blackmail"
+title: "I Received a Bitcoin Blackmail"
 date: "2019-03-24T08:00:00+08:00"
 author: "Nick Yam"
 toc: true
@@ -10,15 +10,19 @@ tags:
 url: "/Crypto/I-received-a-Bitcoin-Blackmail"
 ---
 
-This evening, I received a special email from the mailbox that I haven't used for a long time, a bitcoin blackmail. The email showed me the password that I have always been familiar with. Next, the mail told me that someone had captured my camera at the same time and took my private video. I was required to pay $ 999 in the form of Bitcoin. First of all, I am convinced that I have no private photos or videos; secondly, I will not accept extortion by the other party; finally, my password was changed a long time ago, so this should be from some password database when it leaked which i was involved
+An email turned up this evening in a mailbox I had not touched for years. It was a bitcoin blackmail. It opened with a password I recognized at once — one I had used long ago. Then it claimed someone had switched on my webcam at that same moment and filmed me, and that $999 in bitcoin would keep the recording quiet.
+
+I have no such video. I have no intention of paying. And the password it quoted was changed years ago, which means the sender lifted it from some leaked database, not from my machine.
 
 <!--more-->
 
 ## Why the threat was empty
 
-So, although this email was long, the core is just a leaked password i have already changed. Anything else that breaking into my camera, and the need to transfer bitcoins just made this email look even worse. If you come across this kind of email, keep calm first, and then search for similar cases on the Internet, you can see my article, and don’t worry about it. Of course, I also checked other websites and found that there are several similar reports , and you can also refer to them.
- 
-like this:A second Bitcoin blackmail scam, based on hacked passwords
+The email was long, but underneath all of it sits one fact: an old password of mine leaked. Everything else — the webcam, the recording, the demand for bitcoin — hangs off that single leaked string, and the longer the message runs the worse it reads.
+
+If one of these lands in your inbox, don't panic. Search the wording first; you will find the same template in a dozen places, including this post.
+
+One of the write-ups I came across is titled *A second Bitcoin blackmail scam, based on hacked passwords*, and it describes the same script.
 
 ## The full text of the email
 
@@ -37,4 +41,4 @@ like this:A second Bitcoin blackmail scam, based on hacked passwords
 
 If you receive one of these, do not pay and do not panic. The whole message rests on a single leaked password — usually from an old database breach — wrapped in a story about a webcam and a keylogger that was never real. Change the password, enable two-factor authentication, and move on.
 
-It is also a reminder that most "hacks" people fear in crypto happen long before any private key is involved: the weak link is almost always a reused password or a careless click, not the cryptography itself. That theme runs through [why self-custody security is really about your own habits](/Crypto/Bitcoin-Self-Custody-PHP-Vulnerabilities) and, at the institutional scale, [how a whole platform's weakest stave decides its fate](/Crypto/Binance-Hack-Report-Barrel-Effect-Single-Point-Failure).
+It is also a reminder that most "hacks" people fear in crypto happen long before any private key is involved: the weak link is almost always a reused password or a careless click, not the cryptography itself. That theme runs through [why self-custody security is really about your own habits](/Crypto/Bitcoin-Self-Custody-PHP-Vulnerabilities) and, at the institutional scale, [how one weak point decides a whole platform's fate](/Crypto/Binance-Hack-Report-Barrel-Effect-Single-Point-Failure).
