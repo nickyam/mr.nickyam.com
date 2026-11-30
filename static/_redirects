@@ -242,3 +242,57 @@
 /Crypto/Do_not_apply_double_standards_when_it_comes_to_carbon_emissions/ /Crypto/Carbon-Double-Standards/ 301
 /World/The_Federal_Reserves_Defeat_A_Turning_Point_in_Monetary_Policy /World/The-Feds-May-Hike-Was-a-Defeat 301
 /World/The_Federal_Reserves_Defeat_A_Turning_Point_in_Monetary_Policy/ /World/The-Feds-May-Hike-Was-a-Defeat/ 301
+
+# Legacy Hugo aliases -> real 301s (2026-11-30). Article paths first.
+# These were 308 + meta-refresh two-hop chains; now they resolve in one hop.
+/Crypto/BIP-110-Fork-Fails-Who-Changes-Bitcoin.html /Crypto/BIP-110-Fork-Fails-Who-Can-Change-Bitcoin/ 301
+/Crypto/Don't_Do_Cryptocurrency_Investments_Without_10_Million_Dollars.html /Crypto/Dont_Do_Cryptocurrency_Investments_Without_10_Million_Dollars/ 301
+/Crypto/Is-Bitcoins-Fixed-Supply-a-Flaw-or-a-Feature/ /Crypto/Bitcoin-Fixed-Supply-Feature-Not-a-Flaw/ 301
+/Crypto/Is-Bitcoins-Fixed-Supply-a-Flaw-or-a-Feature /Crypto/Bitcoin-Fixed-Supply-Feature-Not-a-Flaw/ 301
+/Crypto/Reasons_for_BTC_Surpassing_$100,000_Before_the_2024_Halving.html /Crypto/Reasons_for_BTC_Surpassing_100000_Before_the_2024_Halving/ 301
+/Crypto/The-Essential-Significance-of-Hoarding%20Bitcoin.html /Crypto/The-Essential-Significance-of-Hoarding-Bitcoin/ 301
+/Crypto/The-Fed%E2%80%99s-Swan-Song.html /Crypto/The-Feds-Swan-Song/ 301
+/Crypto/The-Security-Debate-and-Collision-between-Proof-of-Stake-(PoS)-and-Proof-of-Work-(PoW)-since-Ethereum's-Transition.html /Crypto/PoS-vs-PoW-Security-Debate/ 301
+/Tech/Liu%20Cixin_on_ChatGPT_Human_Ineptitude_as_Humanity's_Final_Barrier.html /Tech/Liu-Cixin-on-ChatGPT-Human-Ineptitude/ 301
+/Tech/The_New_Trend_of_Speed%20%E2%80%8B_Dial.html /Tech/The_New_Trend_of_Speed-_Dial/ 301
+/World/Handbook-of-COVID-19-Prevention%20and%20Treatment.html /World/Handbook-of-COVID-19-Prevention-and-Treatment/ 301
+/World/The-end-of%20-2018.html /World/The-end-of-2018/ 301
+/World/The_Federal_Reserve's_Defeat_A_Turning_Point_in_Monetary_Policy.html /World/The-Feds-May-Hike-Was-a-Defeat/ 301
+
+# Pagination page/1 aliases
+/categories/crypto/page/1/ /categories/crypto/ 301
+/categories/tech/page/1/ /categories/tech/ 301
+/categories/world/page/1/ /categories/world/ 301
+/page/1/ / 301
+/posts/page/1/ /posts/ 301
+/tags/ai/page/1/ /tags/ai/ 301
+/tags/apple/page/1/ /tags/apple/ 301
+/tags/bitcoin/page/1/ /tags/bitcoin/ 301
+/tags/blockchain/page/1/ /tags/blockchain/ 301
+/tags/chips/page/1/ /tags/chips/ 301
+/tags/covid-19/page/1/ /tags/covid-19/ 301
+/tags/cryptography/page/1/ /tags/cryptography/ 301
+/tags/defi/page/1/ /tags/defi/ 301
+/tags/ethereum/page/1/ /tags/ethereum/ 301
+/tags/exchanges/page/1/ /tags/exchanges/ 301
+/tags/film/page/1/ /tags/film/ 301
+/tags/governance/page/1/ /tags/governance/ 301
+/tags/internet/page/1/ /tags/internet/ 301
+/tags/investing/page/1/ /tags/investing/ 301
+/tags/life/page/1/ /tags/life/ 301
+/tags/macro/page/1/ /tags/macro/ 301
+/tags/market-psychology/page/1/ /tags/market-psychology/ 301
+/tags/markets/page/1/ /tags/markets/ 301
+/tags/nft/page/1/ /tags/nft/ 301
+/tags/politics/page/1/ /tags/politics/ 301
+/tags/quantum/page/1/ /tags/quantum/ 301
+/tags/regulation/page/1/ /tags/regulation/ 301
+/tags/science/page/1/ /tags/science/ 301
+/tags/security/page/1/ /tags/security/ 301
+/tags/self-custody/page/1/ /tags/self-custody/ 301
+/tags/self-hosting/page/1/ /tags/self-hosting/ 301
+/tags/software/page/1/ /tags/software/ 301
+/tags/stablecoins/page/1/ /tags/stablecoins/ 301
+/tags/tesla/page/1/ /tags/tesla/ 301
+/tags/tokenization/page/1/ /tags/tokenization/ 301
+/tags/web3/page/1/ /tags/web3/ 301
