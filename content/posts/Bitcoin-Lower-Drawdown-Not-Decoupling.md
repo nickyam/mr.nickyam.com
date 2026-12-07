@@ -1,7 +1,7 @@
 ---
 title: "Lower Beta Is Not Decoupling: Bitcoin vs Tech"
 date: "2026-10-23T14:03:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

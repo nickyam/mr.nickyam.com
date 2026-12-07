@@ -1,7 +1,7 @@
 ---
 title: "Quantum Fear, Not Science, Is Capping Bitcoin"
 date: "2026-10-29T12:03:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "Some Points about the Value of BTC"
 date: "2018-09-05T20:10:00+08:00"
 toc: true

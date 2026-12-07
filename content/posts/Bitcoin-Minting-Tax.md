@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin's Minting Tax: Who Pays for New Coins"
 date: "2023-07-26T09:22:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

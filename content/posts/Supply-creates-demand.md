@@ -1,7 +1,7 @@
 ---
 title: "Supply Creates Demand: The Bitcoin Mining Case"
 date: "2023-07-29T09:22:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

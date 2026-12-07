@@ -1,7 +1,7 @@
 ---
 title: "Fortress Guarded, Yet 4,000 BTC Stolen"
 date: "2026-09-10T23:20:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

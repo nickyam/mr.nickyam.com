@@ -1,7 +1,7 @@
 ---
 title: "The end of 2018"
 date: "2019-01-01T00:00:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "World"

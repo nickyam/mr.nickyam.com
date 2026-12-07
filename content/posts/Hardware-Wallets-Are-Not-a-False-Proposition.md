@@ -1,7 +1,7 @@
 ---
 title: "Hardware Wallets Are Not a False Proposition"
 date: "2026-10-12T12:02:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

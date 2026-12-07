@@ -1,7 +1,7 @@
 ---
 title: "The Man Who Called Bitcoin Rat Poison Is Gone"
 date: "2026-12-02T12:59:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

@@ -1,7 +1,7 @@
 ---
 title: "I Received a Bitcoin Blackmail"
 date: "2019-03-24T08:00:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

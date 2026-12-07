@@ -4,7 +4,7 @@ layout: "single"
 description: "About Mr.Yam — Bitcoin, crypto and quantum-security analysis written from an Eastern perspective for a global audience."
 ---
 
-I am Nick Yam. I live in Hangzhou, on the east coast of China, and I write about Bitcoin, cryptography and the technology that surrounds them.
+I am NickYam. I live in Hangzhou, on the east coast of China, and I write about Bitcoin, cryptography and the technology that surrounds them.
 
 This site began years ago as a place for essays on culture, art and daily life. It has since become something narrower and, I think, more useful: a record of what crypto, security and emerging technology look like when viewed from inside a market most Western readers only see from the outside.
 

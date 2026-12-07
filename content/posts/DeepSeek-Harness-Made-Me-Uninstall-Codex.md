@@ -1,7 +1,7 @@
 ---
 title: "DeepSeek's Harness Made Me Uninstall Codex"
 date: "2026-08-17T18:09:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Tech"

@@ -1,7 +1,7 @@
 ---
 title: 'Out of Disk Space? Turn Telegram into a Mountable "Unlimited Cloud Drive" with CyDrive'
 date: "2026-09-13T22:45:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Tech"

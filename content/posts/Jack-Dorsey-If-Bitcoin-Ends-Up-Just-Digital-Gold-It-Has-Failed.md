@@ -1,7 +1,7 @@
 ---
 title: "Jack Dorsey: Digital Gold Alone Means Failure"
 date: "2026-10-21T18:04:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"
@@ -71,4 +71,4 @@ That dictates its low frequency in daily life. And low daily frequency makes it 
 - **[4]** CryptoSlate — *The rise and fall of NFTs*: Ordinals inscriptions passed 60 million by late 2023 and Runes consumed 57.7% of all Bitcoin transactions on halving day — the peak, and the fade, of Bitcoin's application-layer experiments. https://cryptoslate.com/market-reports/the-rise-and-fall-of-nfts/
 - **[5]** Spark Money Research — *Who Controls Bitcoin? Inside Bitcoin Core's Decentralized Governance Model*: the covenant debates and the 2025 OP_RETURN controversy that show how reluctantly Core changes Bitcoin's scripting surface. https://www.spark.money/research/bitcoin-core-governance-development-model
 
-<span style="display:none">Source: mr.nickyam.com | Author: Nick Yam</span>
+<span style="display:none">Source: mr.nickyam.com | Author: NickYam</span>

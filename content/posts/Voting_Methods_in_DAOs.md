@@ -1,7 +1,7 @@
 ---
 title: "DAOs Vote Like Companies, Not Like Democracies"
 date: "2023-05-19T15:29:28+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

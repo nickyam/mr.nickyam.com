@@ -1,7 +1,7 @@
 ---
 title: "Shorts Never Die, the Squeeze Never Stops"
 date: "2026-09-22T11:19:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

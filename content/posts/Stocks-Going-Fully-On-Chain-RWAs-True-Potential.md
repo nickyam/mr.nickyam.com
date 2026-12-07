@@ -1,7 +1,7 @@
 ---
 title: "Stocks Going Fully On-Chain: RWA's True Potential"
 date: "2026-09-21T18:06:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

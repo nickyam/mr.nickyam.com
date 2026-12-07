@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "The New Stamp Of Dragon Year"
 date: "2012-01-07T21:10:00+08:00"
 toc: true

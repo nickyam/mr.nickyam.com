@@ -1,7 +1,7 @@
 ---
 title: "Full Reserves Still Fear a Bank Run"
 date: "2026-10-13T22:01:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

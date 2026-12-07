@@ -1,7 +1,7 @@
 ---
 title: "How to Read Bitcoin's Realized Price Bands"
 date: "2023-08-16T18:22:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

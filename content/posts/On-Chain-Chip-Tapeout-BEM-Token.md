@@ -1,7 +1,7 @@
 ---
 title: "Chip Tapeout on BNB Chain: Who Gets the Value?"
 date: "2026-10-20T18:00:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

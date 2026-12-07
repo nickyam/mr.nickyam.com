@@ -1,7 +1,7 @@
 ---
 title: "Free Money Sounds Easy Until Someone Hands It Out"
 date: "2023-05-25T15:18:01+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

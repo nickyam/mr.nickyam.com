@@ -1,7 +1,7 @@
 ---
 title: "Binance Hack Report: The Barrel Effect, Explained"
 date: "2026-11-04T11:18:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

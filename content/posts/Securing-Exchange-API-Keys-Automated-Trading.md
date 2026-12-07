@@ -1,7 +1,7 @@
 ---
 title: "How to Secure Exchange API Keys for Trading Bots"
 date: "2026-10-17T10:02:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

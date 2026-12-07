@@ -1,7 +1,7 @@
 ---
 title: "One Wallet Breach, Four Custody Models"
 date: "2026-11-09T14:28:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

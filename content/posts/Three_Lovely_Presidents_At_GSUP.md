@@ -1,7 +1,7 @@
 ---
 title: "Three Lovely Presidents At GSUP"
 date: "2011-04-25T18:12:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "World"

@@ -1,7 +1,7 @@
 ---
 title: "If U cannot win a argument"
 date: "2011-12-29T10:22:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Tech"

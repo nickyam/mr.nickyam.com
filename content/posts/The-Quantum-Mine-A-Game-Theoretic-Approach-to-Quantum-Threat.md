@@ -1,7 +1,7 @@
 ---
 title: "The Quantum Mine: Game Theory Meets Quantum Risk"
 date: "2026-11-06T16:24:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

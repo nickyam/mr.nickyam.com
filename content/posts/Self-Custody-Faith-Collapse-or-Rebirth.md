@@ -1,7 +1,7 @@
 ---
 title: "Self-Custody After BTCPay: Collapse or Rebirth?"
 date: "2026-08-08T18:35:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

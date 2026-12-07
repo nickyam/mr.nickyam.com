@@ -1,7 +1,7 @@
 ---
 title: "Blockchain Games in China"
 date: "2018-08-27T19:12:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

@@ -1,7 +1,7 @@
 ---
 title: "Liu Cixin on ChatGPT: Human Ineptitude"
 date: "2023-05-27T15:00:19+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Tech"

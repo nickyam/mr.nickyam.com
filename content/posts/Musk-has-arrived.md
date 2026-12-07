@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "Musk Has Arrived — the Reception Is the Story"
 date: "2023-06-02T20:20:00+08:00"
 toc: true

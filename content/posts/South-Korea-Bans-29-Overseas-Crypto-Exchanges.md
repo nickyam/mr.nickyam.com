@@ -1,7 +1,7 @@
 ---
 title: "South Korea Bans 29 Overseas Crypto Exchanges"
 date: "2026-08-05T10:36:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

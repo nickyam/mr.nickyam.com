@@ -1,7 +1,7 @@
 ---
 title: "Midterms and the Halving Cycle: No Causation"
 date: "2026-10-22T22:10:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

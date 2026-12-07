@@ -1,7 +1,7 @@
 ---
 title: "What is value?"
 date: "2023-07-12T10:13:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

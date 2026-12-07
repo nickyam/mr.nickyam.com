@@ -1,7 +1,7 @@
 ---
 title: "What PHP's 9.2 Bugs Say About Self-Custody"
 date: "2026-10-22T22:15:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

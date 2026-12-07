@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "Handbook of COVID-19 Prevention and Treatment"
 date: "2020-04-05T21:53:32+08:00"
 toc: true

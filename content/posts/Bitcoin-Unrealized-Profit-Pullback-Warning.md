@@ -1,7 +1,7 @@
 ---
 title: "Bitcoin's Unrealized-Profit Warning: What's Real"
 date: "2026-09-30T11:27:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

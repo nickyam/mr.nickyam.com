@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "The Internet Runs on Marketing. So Does Web3."
 date: "2023-05-28T20:03:32+08:00"
 toc: true

@@ -1,7 +1,7 @@
 ---
 title: "The Quantum Sword, Honed by AI"
 date: "2026-09-11T11:48:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

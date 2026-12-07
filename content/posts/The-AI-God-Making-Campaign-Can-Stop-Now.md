@@ -1,7 +1,7 @@
 ---
 title: "The AI God-Making Campaign Can Stop Now"
 date: "2026-12-07T17:04:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

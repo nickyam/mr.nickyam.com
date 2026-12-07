@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "How to Care for Children During the Epidemic"
 date: "2020-04-01T20:00:00+08:00"
 toc: true

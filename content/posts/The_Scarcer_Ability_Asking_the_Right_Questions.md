@@ -1,7 +1,7 @@
 ---
 title: "The Harder Skill Is Asking the Right Question"
 date: "2023-07-19T18:12:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

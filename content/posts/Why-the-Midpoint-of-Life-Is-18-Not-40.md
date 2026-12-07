@@ -1,7 +1,7 @@
 ---
 title: "Why the Midpoint of Your Life Is 18, Not 40"
 date: "2026-09-16T22:42:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "World"

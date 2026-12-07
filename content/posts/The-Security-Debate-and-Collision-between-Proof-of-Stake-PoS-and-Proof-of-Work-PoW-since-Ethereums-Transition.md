@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "PoS vs PoW: Rebuilding the Security Argument"
 date: "2023-06-08T16:16:32+08:00"
 toc: true

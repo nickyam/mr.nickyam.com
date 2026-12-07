@@ -47,7 +47,7 @@ defaultContentLanguage = "en"
   # "Post Title | Mr.Yam" while the homepage carries search keywords.
   homeTitle = "Mr.Yam — Bitcoin, Crypto & Web3 Commentary"
   description = "Mr.Yam — Bitcoin, crypto, Web3 and technology commentary. East Tells West."
-  author = "Nick Yam"
+  author = "NickYam"
   keywords = ["crypto", "btc", "china", "bitcoin", "web3", "tech"]
 
   # Social share fallback (og:image / twitter:image). Per-post images are taken

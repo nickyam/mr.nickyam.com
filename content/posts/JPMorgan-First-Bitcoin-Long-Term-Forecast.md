@@ -1,7 +1,7 @@
 ---
 title: "JPMorgan's First Bitcoin Forecast: 10% a Year"
 date: "2026-10-21T12:26:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

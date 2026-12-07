@@ -1,7 +1,7 @@
 ---
 title: "FBI Agent Memorized the Seed Phrase, Stole $1M"
 date: "2026-08-06T12:27:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

@@ -1,7 +1,7 @@
 ---
 title: "Valuing UNI Through Free Cash Flow"
 date: "2026-09-30T18:01:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

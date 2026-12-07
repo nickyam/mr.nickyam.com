@@ -1,7 +1,7 @@
 ---
 title: "Carbon Double Standards: Who Gets to Pollute?"
 date: "2023-05-17T15:50:37+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

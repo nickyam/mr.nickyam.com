@@ -1,7 +1,7 @@
 ---
 title: "Wish Bitcoin a happy 15th birthday !"
 date: "2024-01-03T10:22:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

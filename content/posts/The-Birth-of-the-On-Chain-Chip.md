@@ -1,7 +1,7 @@
 ---
 title: "The Birth of the On-Chain Chip"
 date: "2026-08-18T19:31:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

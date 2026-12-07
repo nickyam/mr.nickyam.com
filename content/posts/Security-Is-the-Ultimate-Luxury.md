@@ -1,7 +1,7 @@
 ---
 title: "Security Is the Ultimate Luxury"
 date: "2026-10-12T13:03:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

@@ -1,7 +1,7 @@
 ---
 title: "The New Trend of Speed ​​Dial"
 date: "2011-12-28T20:12:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Tech"

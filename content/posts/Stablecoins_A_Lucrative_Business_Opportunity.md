@@ -1,7 +1,7 @@
 ---
 title: "Stablecoins Are Crypto's Most Profitable Business"
 date: "2023-05-19T15:47:46+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

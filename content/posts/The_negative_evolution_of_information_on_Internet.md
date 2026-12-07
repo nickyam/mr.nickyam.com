@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "The negative evolution of information on Internet"
 date: "2018-09-07T10:20:00+08:00"
 toc: true

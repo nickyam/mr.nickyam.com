@@ -1,7 +1,7 @@
 ---
 title: "$850M Out, $2.26 In: Blast and Blur Shut Down"
 date: "2026-10-20T13:50:00+08:00"
-author: "Nick Yam"
+author: "NickYam"
 toc: true
 categories:
   - "Crypto"

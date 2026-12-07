@@ -1,4 +1,5 @@
 ---
+author: "NickYam"
 title: "Hong Kong vs Beijing: One Country, Two Web3 Bets"
 date: "2023-06-06T20:11:32+08:00"
 toc: true
