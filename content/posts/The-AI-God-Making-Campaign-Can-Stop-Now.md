@@ -121,8 +121,6 @@ A model can play better than any human alive. It cannot beat the species that se
 
 ---
 
-*This is an English translation of an essay first published in Chinese on WeChat by Jiao Lian on 7 December 2026, republished here with credit to the author.*
-
 ## References
 
 - **[1]** Rolf Landauer, "Irreversibility and Heat Generation in the Computing Process," *IBM Journal of Research and Development*, 1961 — the argument that erasing one bit of information dissipates at least kT·ln2 of energy, setting a physical floor on computation.
